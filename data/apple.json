@@ -1,192 +1,396 @@
 {
- "schemaVersion": 1,
- "edition": {
-  "date": "2026-12-14",
-  "time": "08:00",
-  "label": "2026年12月14日（月）8時台（日本時間）の版。毎朝このページを新しくします。",
-  "updatedAt": "2026-12-14T08:00:00+09:00"
- },
- "point": [
-  {
-   "text": "今日もiPhoneの更新はなく、iOS 27.2.1のままで大丈夫です。iOS 27.3は早ければ日本時間あすの未明に出る見込みです。新製品はなく、サービスもすべて正常。窓口向けの新着は「iPhone Duoの電池の減りが早い」という声が増えていることです。"
-  }
- ],
- "repair": [
-  {
-   "headline": "新しい無償修理プログラムやリコールは出ていません。",
-   "detail": "修理代やAppleCareの変更もありません。",
-   "links": [
-    {
-     "label": "修理サービスプログラム",
-     "href": "https://support.apple.com/ja-jp/service-programs"
-    }
-   ]
+  "schemaVersion": 1,
+  "edition": {
+    "date": "2026-12-16",
+    "time": "08:00",
+    "label": "2026年12月16日（水）8時台（日本時間）の版。毎朝このページを新しくします。",
+    "updatedAt": "2026-12-16T08:20:00+09:00"
   },
-  {
-   "tag": "🆕",
-   "headline": "アメリカで、閉店したApple Store（タウソン店）の元スタッフ7人が、自分たちで修理のお店を開く準備を始めました。",
-   "detail": "保証が切れたApple製品の修理から始める予定です。日本の窓口への直接の影響はありません。",
-   "links": [
+  "point": [
     {
-     "label": "AppleInsider（英語）",
-     "href": "https://appleinsider.com/articles/26/12/13/ex-apple-towson-employees-prepare-to-open-their-own-repair-store"
+      "text": "iOS 27.3が出ました（日本時間12/15）。セキュリティの穴を137件ふさぐ更新なので、今日更新してOKです。ただ「hotd0g」という穴は27.3でも直っておらず、手口も公開されました（あやしいアプリを入れなければ心配なし）。新製品はなく、サービスもすべて正常です。"
     }
-   ]
-  }
- ],
- "issues": [
-  {
-   "tag": "🆕 新着",
-   "headline": "iPhone Duoの電池が「思ったより早く減る」という声が増えています（ユーザーの報告）。",
-   "detail": "Bloombergの記者ガーマン氏がXで「1日もたない」と書き、Redditでも同じ声が出ています。Appleの公称は「最大24時間」ですが、これは内側と外側の画面を半分ずつ使った場合の数字です。大きい内側の画面を長く使うほど早く減ります。Appleは不具合とは言っていません。",
-   "note": "まず「設定」→「バッテリー」で、どのアプリが電池を使っているか、画面をどれだけ使ったかを一緒に見ます。内側の画面を多く使っているなら故障ではなく使い方の差です。「設定」→「バッテリー」→「バッテリーの状態」で最大容量が正常なら、電池交換の対象ではありません。",
-   "links": [
+  ],
+  "repair": [
     {
-     "label": "Redditの報告（英語）",
-     "href": "https://www.reddit.com/r/iPhoneFold/comments/1xk7o94/anyone_noticing_poor_battery_performance_on_their/"
+      "headline": "新しい無償修理プログラムやリコールは出ていません。",
+      "short": "無償修理・リコールの新着なし",
+      "detail": "修理代やAppleCareの変更も見当たりません（12/16朝に確認）。",
+      "links": [
+        {
+          "label": "Apple 修理サービスプログラム",
+          "href": "https://support.apple.com/ja-jp/service-programs"
+        }
+      ]
     },
     {
-     "label": "Appleサポート：電池の減りが早い場合",
-     "href": "https://support.apple.com/ja-jp/120745"
-    }
-   ]
-  },
-  {
-   "tag": "更新",
-   "headline": "モバイル通信が消える、eSIMが切れて「圏外」になる（iPhone 15〜17、iOS 27.2〜27.2.1）",
-   "detail": "報告は51人→53人に増えました（この2週間で44人増）。Appleはまだ認めておらず、直してもいません。",
-   "note": "①再起動、②機内モードのオン・オフ。だめなら「設定」→「一般」→「転送またはiPhoneをリセット」→「リセット」→「ネットワーク設定をリセット」（写真などは消えません。Wi-Fiのパスワードは入れ直しです）。",
-   "links": [
-    {
-     "label": "不具合まとめ（英語）",
-     "href": "https://www.techbetweenthelines.com/cellular-service-drops-after-ios-2721/"
-    }
-   ]
-  },
-  {
-   "tag": "更新",
-   "headline": "画面をさわっても反応しない（音量ボタンは効く）（iOS 27.0.1〜27.2.1）",
-   "detail": "報告は93人→94人。Appleはまだ認めていません。",
-   "note": "強制再起動（音量を上げる→音量を下げる→側面ボタンをAppleマークが出るまで長押し）。ケースと保護フィルムを外して画面を拭く。「設定」→「アクセシビリティ」→「タッチ」で「AssistiveTouch」と「タッチ調整」がオフか確認。再起動直後から全く反応しないなら点検へ。",
-   "links": [
-    {
-     "label": "不具合まとめ（英語）",
-     "href": "https://www.techbetweenthelines.com/touchscreen-unresponsive-after-ios-27-update/"
-    }
-   ]
-  },
-  {
-   "headline": "iPhone Duoの内側の画面に折り目にそってヒビ → 変わりなし（Appleは「ごく一部」と認めています）。"
-  },
-  {
-   "headline": "メッセージで写真が送れない、Wi-Fiにつながっているのにアプリが読み込めない、着信音が鳴らない、iPhone 18 Proの受話口の「パチパチ」音 → 変わりなし。",
-   "detail": "iOS 27.3が出たら直ったか確かめます。",
-   "links": [
-    {
-     "label": "iOS 27の不具合一覧（英語）",
-     "href": "https://www.techbetweenthelines.com/ios-27-problems-and-fixes/"
-    }
-   ]
-  },
-  {
-   "headline": "更新直後に熱くなる・電池がすぐ減る → 不具合ではありません。",
-   "detail": "更新のあと裏で準備している間だけです。27.3を入れた直後の数日はこの相談が増えそうです。"
-  }
- ],
- "status": [
-  {
-   "headline": "Appleのサービスはすべて正常です。",
-   "detail": "この24時間に障害はありませんでした（12/14 8時台・日本時間に確認）。",
-   "links": [
-    {
-     "label": "システム状況",
-     "href": "https://www.apple.com/jp/support/systemstatus/"
-    }
-   ]
-  }
- ],
- "official": [
-  {
-   "headline": "iPhone・Mac・Apple Watch・AirPods・Logic Pro・GarageBand・Apple Musicに、新しい更新はありません。",
-   "detail": "今の最新はiOS／macOS／watchOSどれも27.2.1です。"
-  },
-  {
-   "headline": "iOS 27.3は「アメリカ時間の今日12/14（月）にも出る」見込みです。",
-   "detail": "いつものパターンだと、日本では明日12/15（火）の深夜〜未明になります（見込みで、Appleの発表ではありません）。Siriがアプリを操作できるようになる、新しい「ヘルスケア」アプリなどが入る、大きめの更新です。",
-   "links": [
-    {
-     "label": "MacRumors（英語）",
-     "href": "https://www.macrumors.com/2026/12/09/ios-27-3-whats-new/"
-    }
-   ]
-  }
- ],
- "buzz": [
-  {
-   "headline": "iPhoneのセキュリティの穴「hotd0g」は、まだ直っていません。",
-   "detail": "iOS 27.3のテスト版にも残っているので、27.3で直るかはまだ分かりません。Appleのコメントもまだです。",
-   "note": "お客さんには「知らない会社のアプリや、App Store以外からのアプリは入れない」「直る更新が出たらすぐ入れる」で十分です。",
-   "links": [
-    {
-     "label": "公開者の説明（英語）",
-     "href": "https://github.com/lostfnm/hotd0g"
+      "tag": "🆕",
+      "headline": "Touch ID付きMagic Keyboardなどに、新しいファームウェア（中のソフト）が出ました。",
+      "short": "Magicキーボード等に新ファーム",
+      "detail": "Magic Mouse・Trackpad・Keyboard（USB-C版や第2世代など）が対象。Touch ID付きキーボードは指紋の処理まわりが変わった可能性があります。Macなどにつないでおくと自動で入り、手動では入れられません。",
+      "note": "Touch IDキーボードの不調で来たら、まず最新のMacにつないでしばらく置き、自動更新させてから確認。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/15/magic-accessories-new-firmware/"
+        },
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/15/magic-keyboard-mouse-and-trackpad-get-new-firmware-updates/"
+        }
+      ]
     },
     {
-     "label": "解説記事（英語）",
-     "href": "https://www.privacyaffairs.com/hotd0g-ios-zero-day/"
+      "tag": "🆕",
+      "headline": "iOS 27.3のリリースノートには、今出ている通信やタッチの不具合を直したとは書かれていません。",
+      "short": "27.3は既知の不具合に触れず",
+      "detail": "「バグ修正とセキュリティの更新」とだけ書かれています。下の「窓口に来そうな不具合」は27.3でも続く前提で案内を。",
+      "note": "「更新すれば直りますか？」には「直るとは限らない。まず更新して様子を見て」と伝えるのが安全。",
+      "links": [
+        {
+          "label": "iOS 27 Problems and Fixes（TBTL）",
+          "href": "https://www.techbetweenthelines.com/ios-27-problems-and-fixes/"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "tag": "【噂】",
-   "headline": "来年3月までに、iPhone 18e・iPhone 18・安いほうのiPad・MacBook Neo・MacBook Airの新型が出るそうです（Bloomberg）。",
-   "detail": "どれも大きな進化ではない、とのこと。",
-   "links": [
+  ],
+  "issues": [
     {
-     "label": "MacRumors（英語）",
-     "href": "https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/"
-    }
-   ]
-  },
-  {
-   "tag": "【噂】",
-   "headline": "来年秋のiPhone 20 Proは、画面のふちがほぼ見えず、ガラスが四辺で曲がる「大きな作り直し」になるそうです。",
-   "links": [
-    {
-     "label": "MacRumors（英語）",
-     "href": "https://www.macrumors.com/2026/12/13/iphone-major-overhaul-next-year-rumor/"
-    }
-   ]
-  },
-  {
-   "tag": "【噂】",
-   "headline": "来年、Apple Watchが全モデルで見た目を大きく変え、watchOS 28も大きく変わるそうです。",
-   "detail": "iOS 28では、iPhone Duoのような大きい画面向けに、アプリを並べて使う仕組みが作り直されるという話もあります。",
-   "links": [
-    {
-     "label": "Apple Watchの噂（英語）",
-     "href": "https://www.macrumors.com/2026/12/13/apple-watch-full-redesign-watchos-28-rumors/"
+      "tag": "🆕 新着",
+      "headline": "iOS 27.3にしたら電池がすごく減る・熱い（ユーザーの報告、X数件）",
+      "short": "27.3後の電池減り・発熱",
+      "detail": "更新後の数日は、iPhoneが裏で写真の整理などをするため一時的に減りやすくなります。「80%から上がらない」という声もありますが、これは充電の上限設定の可能性があります。",
+      "note": "まず2〜3日様子見を案内。80%で止まるなら「設定」→「バッテリー」→「充電」で充電上限を確認。1週間たっても減りが早いなら「バッテリーの状態」を見て診断へ。",
+      "links": [
+        {
+          "label": "X（ユーザー投稿）",
+          "href": "https://x.com/i/status/2132841777958965271"
+        },
+        {
+          "label": "X（80%で止まる報告）",
+          "href": "https://x.com/i/status/2132975432555524394"
+        }
+      ]
     },
     {
-     "label": "iOS 28の噂（英語）",
-     "href": "https://www.macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor/"
+      "tag": "🆕 新着",
+      "headline": "iOS 27.3で、日本語キーボードの「再変換」がうまくいかない（ユーザーの報告、X 1件）",
+      "short": "日本語の再変換がおかしい",
+      "detail": "間違えて変換した文字を選んで変換し直しても反映されない、という声。まだ1件だけで、Appleは何も言っていません。",
+      "note": "来たら再起動→「設定」→「一般」→「キーボード」でキーボードを一度削除して追加し直す、を試す。",
+      "links": [
+        {
+          "label": "X（ユーザー投稿）",
+          "href": "https://x.com/i/status/2132936367185485945"
+        }
+      ]
+    },
+    {
+      "tag": "更新",
+      "headline": "モバイル通信が消える、eSIMが切れて「圏外」になる（iPhone 15〜17、iOS 27.2〜27.2.1）",
+      "short": "圏外・eSIMが切れる",
+      "detail": "この2週間の報告は53人、「自分も」は58人に。Appleはまだ認めておらず、27.3で直ったかは不明です。",
+      "note": "再起動→機内モードのオン・オフ→「設定」→「モバイル通信」で回線がオンか確認→「ネットワーク設定をリセット」（データは消えない、Wi-Fiのパスワードは消える）。それでもダメなら修理前にキャリア側も確認。",
+      "links": [
+        {
+          "label": "TBTL",
+          "href": "https://www.techbetweenthelines.com/cellular-service-drops-after-ios-2721/"
+        }
+      ]
+    },
+    {
+      "tag": "更新",
+      "headline": "画面をさわっても反応しない（音量ボタンは効く）（iOS 27.0.1〜27.2.1）",
+      "short": "タッチが反応しない",
+      "detail": "報告は94人→100人に。Appleはまだ認めていません。",
+      "note": "強制再起動（音量上→音量下→サイドボタン長押し）→ケースとフィルムを外す→「設定」→「アクセシビリティ」→「タッチ」でAssistiveTouchと「タッチ調整」をオフ。再起動直後から反応しないなら本体の故障を疑う。",
+      "links": [
+        {
+          "label": "TBTL",
+          "href": "https://www.techbetweenthelines.com/touchscreen-unresponsive-after-ios-27-update/"
+        }
+      ]
+    },
+    {
+      "headline": "Wi-Fiにつながっているのにアプリが読み込めない、5Gが遅い → 変わりなし",
+      "short": "Wi-Fi接続中なのにオフライン",
+      "detail": "iPhone 15〜17など。Appleはまだ認めていません。",
+      "note": "機内モードのオン・オフ→VPNとiCloudプライベートリレーを一時オフ→Wi-Fi名の横のⓘで「IPアドレスのトラッキングを制限」をオフ→最後に「ネットワーク設定をリセット」。",
+      "links": [
+        {
+          "label": "TBTL",
+          "href": "https://www.techbetweenthelines.com/ios-27-problems-and-fixes/"
+        }
+      ]
+    },
+    {
+      "headline": "iPhone Duoの電池が思ったより早く減る（ユーザーの報告）→ 変わりなし",
+      "short": "iPhone Duoの電池減り",
+      "detail": "大きい内側の画面を長く使うほど減ります。Appleは不具合とは言っていません。",
+      "links": [
+        {
+          "label": "Reddit",
+          "href": "https://www.reddit.com/r/iPhoneFold/comments/1xk7o94/anyone_noticing_poor_battery_performance_on_their/"
+        }
+      ]
+    },
+    {
+      "headline": "iPhone Duoの内側の画面に折り目にそってヒビ、メッセージで写真が送れない、着信音が鳴らない、iPhone 18 Proの受話口の「パチパチ」音 → 変わりなし",
+      "short": "その他の続いている不具合",
+      "detail": "どれもiOS 27.3のリリースノートには出てきません。",
+      "links": [
+        {
+          "label": "TBTL",
+          "href": "https://www.techbetweenthelines.com/ios-27-problems-and-fixes/"
+        }
+      ]
     }
-   ]
-  }
- ],
- "world": [],
- "topPicks": [
-  {
-   "target": "official-1",
-   "label": "iOS 27.3は、早ければ日本時間あすの未明に出る見込み"
-  },
-  {
-   "target": "issues-0",
-   "label": "🆕 新着　iPhone Duoの電池が「思ったより早く減る」という声が増えている"
-  },
-  {
-   "target": "buzz-0",
-   "label": "iPhoneのセキュリティの穴「hotd0g」は、まだ直っていない"
-  }
- ]
+  ],
+  "status": [
+    {
+      "headline": "Appleのサービスはすべて正常です。",
+      "detail": "今起きている障害や作業はありません（12/16 8時台・日本時間に確認）。",
+      "links": [
+        {
+          "label": "Apple システム状況",
+          "href": "https://www.apple.com/jp/support/systemstatus/"
+        }
+      ]
+    }
+  ],
+  "official": [
+    {
+      "tag": "🆕",
+      "important": true,
+      "headline": "iOS 27.3が出ました（日本時間12/15）。iPad・Mac・Apple Watch・Apple TV・Vision Proも27.3に。",
+      "short": "iOS 27.3 配信開始",
+      "detail": "Siri AIがメールや写真を一度にまとめて整理できるように（iPhone 15 Pro・16以降）。「ヘルスケア」アプリが新しくなり、Safariには縦に並ぶタブが追加。セキュリティの穴を137件ふさいでいるので、更新がおすすめです。",
+      "note": "更新後の数日は電池減り・発熱の相談が増えそう。",
+      "links": [
+        {
+          "label": "Apple Newsroom",
+          "href": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
+        },
+        {
+          "label": "SBAPP（日本語）",
+          "href": "https://sbapp.net/appnews/iphone/ios27/ios273-update-190523"
+        },
+        {
+          "label": "Appleのセキュリティ情報",
+          "href": "https://support.apple.com/ja-jp/100100"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "headline": "Apple Musicに「Selfie Sing」。自分が歌う姿を撮って、歌詞つき動画で送れるように。",
+      "short": "Apple Music「Selfie Sing」",
+      "detail": "歌詞画面のボタンで前のカメラが開き、本人の声の大きさを調整したり、エフェクトをかけたりして録画・共有できます。iOS 27.3が入ったiPhone 16 Pro以降・iPhone Air・iPhone Duoが対象。",
+      "links": [
+        {
+          "label": "Apple Newsroom",
+          "href": "https://www.apple.com/newsroom/2026/12/apple-music-introduces-selfie-sing/"
+        },
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/15/apple-musics-latest-feature-in-ios-27-3-requires-newer-iphone-model/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "headline": "古い機種向けに、iOS 26.7.4・macOS Tahoe 26.7.4・macOS Sequoia 15.8.4も出ました。",
+      "short": "旧OS向けセキュリティ更新",
+      "detail": "最新OSにしていない人向けの、セキュリティの穴をふさぐ更新です。",
+      "links": [
+        {
+          "label": "Appleのセキュリティ情報",
+          "href": "https://support.apple.com/ja-jp/100100"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "headline": "開発者向けにiOS 27.4などのテスト版（ベータ1）が出ました。",
+      "short": "iOS 27.4 ベータ1",
+      "detail": "Safariで画像を使って検索できる機能などが入っています。一般の人向けの配信はまだ先です。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/15/first-ios-27-4-beta-now-available/"
+        },
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/15/everything-new-in-ios-27-4-beta-1-so-far/"
+        }
+      ]
+    },
+    {
+      "headline": "AppleがLogic ProやFinal Cut Proの使い方を紹介する新しい動画シリーズを公開しました。",
+      "short": "Logic Proの新しい解説動画",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/15/apple-creator-studio-tutorial-videos/"
+        },
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/15/apple-launches-new-creators-call-video-series-to-showcase-its-creative-apps/"
+        }
+      ]
+    }
+  ],
+  "buzz": [
+    {
+      "tag": "更新",
+      "headline": "iPhoneのセキュリティの穴「hotd0g」は27.3でも直らず、見つけた人が手口を公開しました。",
+      "short": "hotd0gの手口が公開",
+      "detail": "iOS 15〜27.3が対象。悪いアプリを入れて開くと、他のアプリのデータや写真を読み書きされるおそれ。パスワードやヘルスケアのデータには届かず、Webサイトやメッセージ経由ではうつりません。研究者は7月にAppleへ報告したそうです。",
+      "note": "「怖い」と言われたら、App Store以外からアプリを入れない・知らないアプリは消す、で十分と案内。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/15/ios-zero-day-exploit-shared/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "headline": "iOS 27.3で、iCloudプライベートリレーの「本当の居場所（IPアドレス）がサイトに見える」不具合が復活した、と研究者が指摘。",
+      "short": "プライベートリレーの穴が復活？",
+      "detail": "8月に見つかって一度直ったものが、また出ているそうです。Appleはまだコメントしていません。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/15/icloud-private-relay-privacy-failure-is-back-in-ios-27-3/"
+        }
+      ]
+    },
+    {
+      "tag": "【噂】",
+      "headline": "Apple MusicとApp Storeで、話しかけるように探せるAI検索をテスト中だそうです。",
+      "short": "Apple MusicにAI検索？",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/15/apple-testing-new-ai-search-experience-for-apple-music-and-app-store/"
+        },
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/15/apple-music-app-store-conversational-ai-search/"
+        }
+      ]
+    },
+    {
+      "tag": "【噂】",
+      "headline": "来年のiPhone 20 Proは、SIMカードの差し込み口がなくなるかも。20周年モデルではセラミックの部品もテスト中とのこと。",
+      "short": "iPhone 20 ProはSIMなし？",
+      "links": [
+        {
+          "label": "MacRumors（SIM）",
+          "href": "https://www.macrumors.com/2026/12/15/apple-could-ditch-physical-sim-on-iphone-20-pro/"
+        },
+        {
+          "label": "MacRumors（セラミック）",
+          "href": "https://www.macrumors.com/2026/12/15/apple-testing-anniversary-iphone-with-ceramic/"
+        }
+      ]
+    }
+  ],
+  "world": [
+    {
+      "headline": "ロシアとウクライナ、開戦以来最大の捕虜交換を開始",
+      "detail": "15日にベラルーシで双方500人ずつが交換され、16日も続く予定。全体では3,000人を超える見込み。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
+        }
+      ]
+    },
+    {
+      "headline": "G20マイアミ・サミット、高市首相はトランプ氏との正式会談できず",
+      "detail": "短い立ち話にとどまる一方、中国の習近平主席とは握手を交わした。",
+      "links": [
+        {
+          "label": "The Japan Times",
+          "href": "https://www.japantimes.co.jp/news/2026/12/15/japan/politics/takaichi-trump-xi-g20/"
+        }
+      ]
+    },
+    {
+      "headline": "トランプ氏、G20で習主席を特別扱い",
+      "detail": "会議や記念撮影で習氏を隣に置くなど厚くもてなしたが、会談の中身は乏しかったとAPは伝えている。",
+      "links": [
+        {
+          "label": "AP通信",
+          "href": "https://apnews.com/article/trump-xi-g20-ai-trade-8c93a32c9f9637ec74d31b4d4e047150"
+        }
+      ]
+    },
+    {
+      "headline": "アメリカ、インド・ベトナムと暫定の貿易合意",
+      "detail": "G20の場で署名。インドとの合意はトランプ氏いわく「少なくとも5,000億ドル」規模で、ボーイング機の購入も含む。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o"
+        }
+      ]
+    },
+    {
+      "headline": "日本、防衛費の追加財源に約16兆円を確保へ",
+      "detail": "予算の見直しや予想より多い税収、支出削減で5年間にまかなう案。2027年度からの5年間の防衛費は66.3兆円に増える計画。",
+      "links": [
+        {
+          "label": "ロイター（Investing.com掲載）",
+          "href": "https://www.investing.com/news/economy-news/japan-eyes-funding-of-nearly-100-billion-for-fiveyear-defence-buildup-5086579"
+        }
+      ]
+    },
+    {
+      "headline": "Anthropic共同創業者「AIが人間を超える段階はもう始まった」",
+      "detail": "ジャック・クラーク氏がロンドンで発言。AIによる数学の大発見が、ほかの科学分野にも広がると述べた。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo"
+        }
+      ]
+    },
+    {
+      "headline": "テスラの自動運転支援、EU全体で承認",
+      "detail": "これまで12か国で使えていた機能がEU全域に広がる。安全面を心配する声も出ている。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo"
+        }
+      ]
+    },
+    {
+      "headline": "ヨーロッパ、NASAやSpaceXに頼らない有人宇宙計画へ前進",
+      "detail": "各国の大臣が計画づくりを承認。約100億ユーロの計画を実行するかは2年後に最終判断する。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go"
+        }
+      ]
+    }
+  ],
+  "topPicks": [
+    {
+      "target": "official-0",
+      "label": "🆕 iOS 27.3が配信開始。セキュリティの穴137件を修正"
+    },
+    {
+      "target": "buzz-0",
+      "label": "「hotd0g」は27.3でも直らず、手口が公開"
+    },
+    {
+      "target": "issues-0",
+      "label": "🆕 27.3後の電池減り・発熱の相談に備えて"
+    }
+  ]
 }
