@@ -9,13 +9,12 @@ C.getJSON("data/apple.json").then(function(d){
   (d.point || []).forEach(function(p){ root.appendChild(C.lead(p.heading || "今日のポイント", p.text)); });
   if (d.topPicks && d.topPicks.length) {
     C.add(root, C.sec("picks", "いちばん大事な3本"));
-    var ol = el("ol", {class: "picks card"});
-    d.topPicks.forEach(function(p){ ol.appendChild(el("li", null, [el("a", {href: "#" + p.target, text: p.label, onclick: ""})])); });
+    var ol = el("ol", {class: "picks"});
+    d.topPicks.forEach(function(p){ ol.appendChild(el("li", null, [el("a", {href: "#" + p.target}, [el("span", {class: "pt"}, C.pickLabel(p.label))])])); });
     root.appendChild(ol);
     [].forEach.call(ol.querySelectorAll("a"), function(a){ a.addEventListener("click", function(e){ var t = document.getElementById(a.getAttribute("href").slice(1)); if (!t) return; e.preventDefault(); if (t.tagName === "DETAILS") t.setAttribute("open", ""); t.scrollIntoView({block: "start"}); }); });
   }
   root.appendChild(C.toolbar(function(){ return [].slice.call(root.querySelectorAll("details.item")); }));
-  var chips = [["point-top","ポイント"]];
   function section(id, title, items, cap){
     C.add(root, C.sec(id, title, cap));
     if (items && items.length) root.appendChild(C.itemList(items, id, picked));

@@ -4,16 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#3474ce">
+<meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101113" media="(prefers-color-scheme: dark)">
 <meta name="robots" content="noindex">
 <title>世界トレンドTOP10｜毎朝ニュース</title>
 <link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="css/style.css">
 <script>try{document.documentElement.setAttribute("data-fs",localStorage.getItem("fs")||"m")}catch(e){}</script>
 </head>
 <body>
 <header class="site-header">
-  <div class="bar"><a class="logo" href="index.html">毎朝ニュース<small>林さんの朝刊</small></a><button id="fsbtn" class="fsbtn" type="button">文字 中</button></div>
+  <div class="bar"><a class="logo" href="index.html">毎朝ニュース</a><span class="today" id="today"></span><button id="fsbtn" class="fsbtn" type="button">文字 中</button></div>
   <nav class="tabs">
     <a href="index.html">トップ</a>
     <a href="apple.html">Apple・修理</a>
