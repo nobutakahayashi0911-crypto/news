@@ -1,0 +1,513 @@
+Canvas "世界トレンドTOP10" (https://cursor.com/canvas/store-05ab25ce-f035-4a36-bfc0-630923b524b1/b3951016-6aee-44b1-a7ff-f9c1791f7349):
+
+import { Page, Section, Text, Table, BulletList, LinkCards, Image, Callout, TableOfContents } from "grok/canvas";
+
+type Item = [string, string];
+type Topic = {
+  id: string; heading: string; inv: number; imp: number; conf: string;
+  img?: { src: string; alt: string; ratio: string; caption: string };
+  what: Item[]; cols: string[]; rows: string[][]; why: Item[]; invest: Item[];
+  links: { title: string; site: string; href: string }[];
+};
+
+const stars = (n: number) => "★".repeat(n) + "☆".repeat(5 - n);
+const li = (items: Item[]) => items.map(([l, t]) => ({ text: <><strong>{l}</strong>　{t}</> }));
+
+const topics: Topic[] = [
+  {
+    id: "t1", heading: "① 🇯🇵 食料品の消費税1%法案、参院で「逆転可決」し成立", inv: 4, imp: 5, conf: "🟢高い",
+    img: { src: "asset:tax.jpg", alt: "国会議事堂の外観", ratio: "1200/675", caption: "写真：国会議事堂（読売新聞）" },
+    what: [
+      ["前回の続報", "昼の版では「午後に参院で採決、結果は不明」やったけど、可決・成立した"],
+      ["結果", "14日午後の参院本会議で、自民・維新と日本保守党などの賛成多数で可決・成立"],
+      ["票数", "賛成126票、反対117票の僅差"],
+      ["47年ぶり", "委員会で否決された政府提出法案が本会議で可決されるのは1979年以来"],
+      ["中身", "2027年4月から2年間、食料品の消費税率を8%→1%に下げる"],
+      ["支援金", "中低所得者向けの「就業者負担軽減支援金」を2029年度から本格導入することも盛り込まれた"],
+      ["高市首相", "訪米中のXで「来年4月の施行に向けて準備を加速する」と投稿"],
+    ],
+    cols: ["項目", "数字"],
+    rows: [
+      ["採決", "賛成126・反対117（投票総数243）"],
+      ["税率", "食料品 8% → 1%"],
+      ["期間", "2027年4月から2年間"],
+      ["税収減", "国と地方で年4.3兆円（日経）"],
+    ],
+    why: [
+      ["買い物に直結", "成立したので、来年4月からスーパーやコンビニの食品が安くなる"],
+      ["初めての減税", "消費税が始まってから税率が下がるのは初めて"],
+      ["財源が課題", "税収減の穴埋めをどうするかは、まだ議論が続く"],
+    ],
+    invest: [
+      ["小売・食品", "食品の値下がりで買う量が増える期待。関連株の反応はこれから 🟡"],
+      ["国債・円", "財源への不安が強まれば、長期金利の上昇や円安につながる可能性 🟡"],
+      ["金利", "日本の長期金利は14日16時15分に2.535% 🟢"],
+    ],
+    links: [
+      { title: "消費税減税関連法 参院本会議で可決・成立", site: "NHK", href: "https://news.web.nhk/newsweb/na/nd-20261214de91368" },
+      { title: "消費税減税法、47年ぶり「逆転可決」で成立", site: "読売新聞", href: "https://www.yomiuri.co.jp/politics/20261214-GYT1T00282/" },
+    ],
+  },
+  {
+    id: "t2", heading: "② 🇯🇵 日経平均、1118円高の5万8683円で大引け", inv: 5, imp: 4, conf: "🟢高い",
+    img: { src: "asset:nikkei.jpg", alt: "日本取引所グループの看板", ratio: "1200/675", caption: "写真：読売新聞" },
+    what: [
+      ["前回の続報", "昼の版の「急反発」はそのまま続き、大幅高で取引を終えた"],
+      ["終値", "前週末比1118円95銭（1.94%）高の5万8683円56銭"],
+      ["高値", "午前に上げ幅が1400円を超え、高値は5万9053円59銭（10:05）"],
+      ["上値の重さ", "AI投資が続くかへの懸念は根強く、5万9000円付近で戻り待ちの売りが出た"],
+      ["TOPIX", "36.12ポイント（0.96%）高の3815.36で引けた"],
+      ["夜間", "日経平均先物は20:33に5万8890円（50円安）"],
+    ],
+    cols: ["項目", "数字", "時点"],
+    rows: [
+      ["日経平均 終値", "58,683.56円（+1,118.95／+1.94%）", "14日 15:30"],
+      ["TOPIX 終値", "3,815.36（+36.12／+0.96%）", "14日 15:30"],
+      ["アドバンテスト", "26,585円（+4.25%）", "14日 終値"],
+      ["ソフトバンクG", "3,512円（+5.85%）", "14日 終値"],
+      ["日経平均先物（夜間）", "58,890円（−50）", "14日 20:33"],
+    ],
+    why: [
+      ["AI株の買い戻し", "前週末の米市場で半導体などAI関連が買い戻された流れを引き継いだ"],
+      ["幅広く上昇", "原油安も追い風で、東証プライムの8割超が値上がり（読売）"],
+    ],
+    invest: [
+      ["主役はAI・半導体", "アドテストやソフトバンクGが指数を押し上げた 🟢"],
+      ["次の試金石", "日本時間15日朝のオラクル決算で、AI株の反発が続くか決まる 🟡"],
+      ["5万9000円", "このあたりが上値の壁になっている 🟡"],
+    ],
+    links: [
+      { title: "日経平均大引け 反発 1118円高の5万8683円", site: "日本経済新聞", href: "https://www.nikkei.com/article/DGXZQOFL132I90T11C26A2000000/" },
+      { title: "日経平均 日々の値", site: "日経平均プロフィル", href: "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261214&idx=nk225" },
+    ],
+  },
+  {
+    id: "t3", heading: "③ 🇺🇸 OpenAI、新モデル「GPT-6.3 Astra」を発表", inv: 4, imp: 4, conf: "🟢高い",
+    what: [
+      ["発表", "OpenAIが新しい主力モデル「GPT-6.3 Astra」を発表（14日）"],
+      ["新機能", "音声と動画を直接読み取れるようになった"],
+      ["持続モード", "1つの課題に数時間〜1日以上、自分で検証と改善を繰り返す機能をCodexなどに追加"],
+      ["速さ", "APIの提供速度は従来より25%向上、有料プランの利用枠はGPT-6.2の3倍"],
+      ["提供", "ChatGPTとCodexの有料プラン向けに順次提供"],
+    ],
+    cols: ["項目", "内容"],
+    rows: [
+      ["API料金（100万トークン）", "入力8ドル（約1,296円）／出力40ドル（約6,478円）"],
+      ["API速度", "従来比+25%"],
+      ["利用枠", "GPT-6.2 Astraの3倍"],
+    ],
+    why: [
+      ["AIの競争", "大手のAI競争が続いていて、仕事のやり方や企業のコストに影響する"],
+      ["自律作業", "人が張り付かなくてもAIが長時間作業する方向に進んでいる"],
+    ],
+    invest: [
+      ["AI需要", "高性能なAIが広がるほど、計算用の半導体やデータセンターの需要につながる 🟡"],
+      ["競争相手", "GoogleやAnthropicなど他社との差がどうなるかは不明"],
+    ],
+    links: [
+      { title: "OpenAI、音声と動画を直接認識する新モデル「GPT-6.3 Astra」", site: "AI Watch", href: "https://ai.watch.impress.co.jp/docs/news/2164540.html" },
+      { title: "ニュースリリース", site: "OpenAI", href: "https://openai.com/ja-JP/index/introducing-gpt-6-3-astra/" },
+    ],
+  },
+  {
+    id: "t4", heading: "④ 🇺🇸 G20は日本時間15日未明から、高市首相は日米会談を模索", inv: 4, imp: 5, conf: "🟢高い",
+    img: { src: "asset:g20.jpg", alt: "政府専用機から降りる高市首相", ratio: "1200/675", caption: "写真：米山要撮影（読売新聞）" },
+    what: [
+      ["前回の続報", "高市首相は日本時間14日朝にマイアミに到着した"],
+      ["開幕", "高市首相は日本時間15日未明からG20に臨む"],
+      ["日米会談", "ホワイトハウスが12日に出したトランプ氏の日程には、日本との首脳会談は入っていない"],
+      ["接触", "立ち話での接触になる可能性があると報道。21時時点で日米の接触の報道は見当たらない"],
+      ["欧州", "高市首相はEUのフォンデアライエン委員長、イタリアのメローニ首相と会談する方向"],
+      ["背景", "EUのEV優遇策で、日本で組み立てた車が対象から外れる恐れがあるため"],
+      ["米中", "トランプ・習の夕食会は日本時間16日午前。大きな発表は見込まれていない"],
+    ],
+    cols: ["予定", "日時（日本時間）"],
+    rows: [
+      ["G20", "15日未明から（米国時間14〜15日）"],
+      ["高市首相とEU・イタリア", "日本時間15日（方向）"],
+      ["トランプ・習 夕食会", "16日午前"],
+    ],
+    why: [
+      ["関税の行方", "米中の貿易休戦（2027年1月上旬まで）が延びるかで、世界の企業の利益が変わる"],
+      ["日本の車", "EUのルール次第で、日本の自動車メーカーの欧州販売に影響する"],
+    ],
+    invest: [
+      ["米中", "休戦延長なら中国関連や半導体株に安心感 🟡"],
+      ["自動車", "EUのEV優遇策の扱いが、トヨタなど日本の自動車株の材料になる可能性 🟡"],
+    ],
+    links: [
+      { title: "高市首相の訪米", site: "読売新聞", href: "https://www.yomiuri.co.jp/politics/20261214-GYT1T00062/" },
+      { title: "ホワイトハウスの日程と日米会談", site: "産経新聞", href: "https://www.sankei.com/article/20261214-LQTZFHXCPFL7BKGRE6UR76NTU4/?outputType=asynd" },
+    ],
+  },
+  {
+    id: "t5", heading: "⑤ 🇯🇵 「ルフィ事件」の渡辺優樹被告に死刑判決", inv: 1, imp: 4, conf: "🟢高い",
+    img: { src: "asset:luffy.jpg", alt: "渡辺優樹被告", ratio: "1200/675", caption: "写真：読売新聞" },
+    what: [
+      ["判決", "東京地裁は14日、強盗致死罪などに問われた渡辺優樹被告（42）に求刑通り死刑を言い渡した"],
+      ["初めて", "殺意が認められない強盗致死罪での死刑は、裁判員裁判では初めて"],
+      ["事件", "フィリピンを拠点にした特殊詐欺グループが「ルフィ」などと名乗り、強盗を指示したとされる事件"],
+      ["被害", "起訴された強盗事件7件で死者1人、財産の被害は約1億円"],
+      ["話題", "Xの日本トレンドで「死刑判決」が約3.8万件"],
+    ],
+    cols: ["項目", "内容"],
+    rows: [
+      ["判決", "死刑（求刑通り）"],
+      ["強盗事件", "7件"],
+      ["財産被害", "約1億300万円（朝日）"],
+    ],
+    why: [
+      ["社会的な影響", "海外から指示する匿名の犯罪グループへの対応が注目されている"],
+      ["裁判の前例", "強盗致死罪で死刑が出たことは、今後の裁判にも影響しうる"],
+    ],
+    invest: [
+      ["市場への影響", "株式市場への直接の影響はほぼないと考えられる 🟡"],
+    ],
+    links: [
+      { title: "「ルフィ」事件、グループ幹部に死刑判決 強盗致死罪で初めて", site: "朝日新聞", href: "https://www.asahi.com/articles/ASVDC2HWQVDCUTIL026M.html" },
+      { title: "「ルフィ事件」首謀者の渡辺優樹被告に死刑判決", site: "読売新聞", href: "https://www.yomiuri.co.jp/national/incident/20261214-GYT1T00316/" },
+    ],
+  },
+  {
+    id: "t6", heading: "⑥ 🇮🇷 ホルムズ海峡、イランは14日も「タンカーが機雷で炎上」と主張", inv: 4, imp: 4, conf: "🟡中くらい",
+    img: { src: "asset:hormuz.jpg", alt: "ホルムズ海峡で燃える船の衛星画像", ratio: "1280/720", caption: "衛星画像（2026年11月28日撮影）：Handout via Reuters（The Jerusalem Post掲載）" },
+    what: [
+      ["前回の続報", "昼の版の「イランと米軍の主張が食い違う」状態が続いている"],
+      ["イランの主張", "革命防衛隊の海軍が、14日にタンカー4隻が機雷に触れて炎上したと主張"],
+      ["米軍の否定", "米中央軍は「国際航路を通る船が機雷に触れたことは一度もない」と否定"],
+      ["確認できず", "船名は示されておらず、独立した確認はできていない"],
+      ["別の報告", "英国の海事機関UKMTOは、14日9時すぎにオマーン沖でタンカーに飛翔体が当たり炎上と報告"],
+      ["原油", "WTIは20:25に78.27ドル（約1万2676円）で、前日比1.07ドル高"],
+    ],
+    cols: ["項目", "内容"],
+    rows: [
+      ["イランが14日に主張した被害", "4隻"],
+      ["イランが13日に主張した被害", "5隻"],
+      ["WTI", "78.27ドル（約1万2676円）、+1.07ドル", ],
+    ],
+    why: [
+      ["日本のエネルギー", "日本が輸入する原油の多くが通る海峡で、ガソリン代や電気代に響く"],
+      ["情報が錯綜", "どちらが正しいかはまだわからない（続報待ち）"],
+    ],
+    invest: [
+      ["原油は小幅に戻す", "先週末の急落から持ち直している 🟢"],
+      ["振れやすい", "海峡の不安が強まれば原油高、落ち着けば供給過剰で下げやすい 🟡"],
+    ],
+    links: [
+      { title: "Four tankers ablaze after hitting naval mines in Strait of Hormuz, Iran's navy says", site: "The Jerusalem Post（Reuters）", href: "https://www.jpost.com/middle-east/iran-news/article-918096" },
+      { title: "WTI原油 時系列", site: "投資の森", href: "https://nikkeiyosoku.com/comm/wti/data/" },
+    ],
+  },
+  {
+    id: "t7", heading: "⑦ 🇯🇵 日産、新型スカイラインを披露　2013年以来の全面刷新", inv: 3, imp: 3, conf: "🟢高い",
+    img: { src: "asset:skyline.jpg", alt: "披露された新型スカイラインの後ろ姿（丸型4灯テール）", ratio: "640/335", caption: "写真：金居達朗撮影（朝日新聞）" },
+    what: [
+      ["披露", "日産が14日午後5時から東京高速道路（KK線）で新型スカイラインを披露"],
+      ["刷新", "全面刷新は2013年発表の13代目以来"],
+      ["開発期間", "55カ月から26カ月に短縮。中国メーカーの速い開発を意識"],
+      ["仕様", "これまでの丸型4灯テールを受け継ぎ、6速マニュアル車も用意"],
+      ["未定", "発売時期や価格は今後公表"],
+      ["話題", "Xの日本トレンドで「スカイライン」が約3.6万件"],
+    ],
+    cols: ["項目", "内容"],
+    rows: [
+      ["前回の全面刷新", "2013年"],
+      ["開発期間", "55カ月 → 26カ月"],
+      ["正式な発売", "不明（今後公表）"],
+    ],
+    why: [
+      ["日産の立て直し", "新車投入の遅れが経営悪化の一因とされてきた日産の巻き返し策"],
+      ["人気車種", "1957年生まれの日産を代表する車"],
+    ],
+    invest: [
+      ["開発の速さ", "新しい開発手法をほかの車種にも広げられれば、競争力回復につながる 🟡"],
+      ["株価への影響", "発売時期・価格が未定で、影響は不明"],
+    ],
+    links: [
+      { title: "日産が新型スカイライン発表 13年以来の刷新、開発期間は半分に", site: "朝日新聞", href: "https://www.asahi.com/articles/ASVDG0DFBVDGULFA004M.html" },
+      { title: "日産、新型スカイライン", site: "日本経済新聞", href: "https://www.nikkei.com/article/DGXZQOUC141SP0U6A211C2000000/" },
+    ],
+  },
+  {
+    id: "t8", heading: "⑧ 🇯🇵 ANAの会員サービス停止が続く、貨物の遅れも", inv: 2, imp: 3, conf: "🟢高い",
+    img: { src: "asset:ana.jpg", alt: "羽田空港のANA機", ratio: "1200/675", caption: "写真：産経新聞" },
+    what: [
+      ["前回の続報", "昼の版の時点から状況は変わらず、夜も会員サービスは停止したまま"],
+      ["公式", "ANAのお知らせは「安全性の確認とサービス再開に向けた作業を進めております」のまま"],
+      ["期間", "12日午前から停止が続いている"],
+      ["貨物", "ANAカーゴは国内の全空港で貨物の受け付けを止め、日本郵便と佐川急便は配達の遅れを発表"],
+      ["注意", "14日以降に初めて航空券の手続きをする人は、事前にブラウザのキャッシュ削除が必要"],
+      ["ほかの企業", "GMOの「お名前.comレンタルサーバー」と「ConoHa WING」も、不正アクセスの可能性で13日から全サーバーを停止"],
+    ],
+    cols: ["項目", "状況"],
+    rows: [
+      ["会員サービス", "停止中（再開時期は不明）"],
+      ["旅客便の運航", "影響なし（産経）"],
+      ["情報漏れの有無", "不明"],
+    ],
+    why: [
+      ["年末の移動", "帰省シーズン前で利用者への影響が大きい"],
+      ["サイバー攻撃", "大企業のシステム停止が相次いでいる"],
+    ],
+    invest: [
+      ["株価への影響", "情報漏れが確認されるかどうか次第で、現時点では不明"],
+    ],
+    links: [
+      { title: "【重要】会員向けサービスの一時利用停止について", site: "ANA公式", href: "https://www.ana.co.jp/ja/jp/special-notice/001661.html?p1=top&p2=ja&p3=global" },
+      { title: "全日空、会員サービス停止　日本郵便、佐川は配達遅れ", site: "産経新聞", href: "https://www.sankei.com/article/20261214-EH6Q5OIA6BORTLPKND5NARVCYU/" },
+    ],
+  },
+  {
+    id: "t9", heading: "⑨ 🇺🇸 AIデータセンターの資金不安、日本時間あす朝にオラクル決算", inv: 5, imp: 4, conf: "🟢高い",
+    what: [
+      ["前回の続報", "昼の版で伝えたAIデータセンターの資金不安は続いている"],
+      ["Nscale", "エヌビディアが出資する英Nscaleは、大きな契約を抱えながら建設資金が足りていないと報道"],
+      ["エヌビディア", "12/7〜11の週で8.13%下落。一方ブロードコムは同じ週に10.60%上昇"],
+      ["先物", "米国株の先物は夜に小幅高。オラクルは時間外で約3%高との報道"],
+      ["Anthropic", "12月15日に株式の売却制限（ロックアップ）が終わるのを控え、関連の動きに注目"],
+    ],
+    cols: ["項目", "数字"],
+    rows: [
+      ["エヌビディア 週間（12/7〜11）", "−8.13%"],
+      ["ブロードコム 週間", "+10.60%"],
+      ["オラクル決算", "日本時間15日朝"],
+    ],
+    why: [
+      ["AIブームの土台", "AI用の巨大施設を建てるお金が集まるかどうかが、AI株全体の流れを左右する"],
+    ],
+    invest: [
+      ["オラクル決算", "データセンター投資と資金繰りの説明次第でAI株が動く 🟡"],
+      ["日本株への波及", "東京のAI・半導体株にも影響しやすい 🟡"],
+    ],
+    links: [
+      { title: "NscaleとAIデータセンターの資金", site: "Forbes JAPAN", href: "https://forbesjapan.com/articles/detail/109691" },
+      { title: "エヌビディアとブロードコムの週間騰落", site: "BigGo Finance", href: "https://finance.biggo.jp/news/d1854748-760a-4a86-bf6b-67d27e5276dc" },
+    ],
+  },
+  {
+    id: "t10", heading: "⑩ 🇯🇵 大阪の空飛ぶクルマ、官民6者の組織が発足", inv: 2, imp: 3, conf: "🟢高い",
+    img: { src: "asset:flying.jpg", alt: "空飛ぶクルマのデモ飛行を撮影する人々", ratio: "1200/630", caption: "写真：日本経済新聞" },
+    what: [
+      ["前回の続報", "昼の版で伝えた組織について、参加者が明らかになった"],
+      ["参加", "大阪メトロ、SkyDrive、Soracle、丸紅、大阪府、大阪市の6者でコンソーシアムを設立"],
+      ["拠点", "大阪港の離着陸場（バーティポート）を、複数の運航会社が共用する拠点にする"],
+      ["予定", "2027年度から試験飛行、2028年度以降に乗客を乗せた有料運航をめざす"],
+    ],
+    cols: ["項目", "内容"],
+    rows: [
+      ["参加", "6者（民間4社＋大阪府市）"],
+      ["試験飛行", "2027年度から"],
+      ["商用運航", "2028年度以降"],
+    ],
+    why: [
+      ["地元の話", "大阪港エリアが、空の移動の出発点になるかもしれない"],
+    ],
+    invest: [
+      ["関連企業", "参加企業の業績への影響は現時点で不明"],
+      ["時期", "法律づくりが追いつかず、ずれるリスクがある 🟡"],
+    ],
+    links: [
+      { title: "空飛ぶクルマのコンソーシアム設立", site: "大阪メトロ", href: "https://www.osakametro.co.jp/news/news/other/20261214_sorakuru_consortium.php" },
+      { title: "大阪港バーティポート", site: "日本経済新聞", href: "https://www.nikkei.com/article/DGXZQOUF142WO0U6A211C2000000/" },
+    ],
+  },
+];
+
+export default function App() {
+  return (
+    <Page
+      title="世界トレンドTOP10"
+      summary="2026年12月14日（月）夜21時の版（日本時間）。きょう朝7時ごろから夜までの大きな動き。"
+      width="wide"
+      lang="ja"
+    >
+      <TableOfContents items={[
+        { label: "冒頭：結論3点", id: "top" },
+        { label: "世界トレンドTOP10", id: "top10" },
+        { label: "注目セクター", id: "sectors" },
+        { label: "災害・気象", id: "disaster" },
+        { label: "マーケット", id: "market" },
+        { label: "5〜10年後に効く技術", id: "future" },
+        { label: "一番おもろいニュース＋まとめ", id: "fun" },
+        { label: "話題・急上昇", id: "trends" },
+      ]} />
+
+      <Section id="top" heading="冒頭：結論3点">
+        <BulletList items={li([
+          ["消費減税が成立", "食料品の消費税1%法案が参院で47年ぶりの「逆転可決」。2027年4月から2年間 🟢"],
+          ["東京株は大幅高で終了", "日経平均は1118円高の5万8683円。AI・半導体株の買い戻しが主役 🟢"],
+          ["夜のAIニュース", "OpenAIが新モデル「GPT-6.3 Astra」を発表。日本時間あす朝はオラクル決算 🟢"],
+        ])} />
+        <Text>確度の見かた</Text>
+        <BulletList items={[
+          "🟢 高い＝公式発表や複数の大手報道",
+          "🟡 中くらい＝大手1社のみや続報待ち",
+          "🔴 低い＝SNSや未確認情報",
+        ]} />
+        <Table
+          columns={["順位", "見出し", "投資", "重要度", "確度"]}
+          rows={topics.map((t, i) => [String(i + 1), t.heading.slice(2), stars(t.inv), stars(t.imp), t.conf])}
+        />
+      </Section>
+
+      <Section id="top10" heading="世界トレンドTOP10">
+        {topics.map((t) => (
+          <Section key={t.id} id={t.id} heading={t.heading}>
+            <Text>{"投資" + stars(t.inv) + "｜重要度" + stars(t.imp) + "｜確度" + t.conf}</Text>
+            {t.img ? <Image src={t.img.src} alt={t.img.alt} ratio={t.img.ratio} caption={t.img.caption} /> : null}
+            <Text>何が起きたか</Text>
+            <BulletList items={li(t.what)} />
+            <Table columns={t.cols} rows={t.rows} />
+            <Text>なぜ重要？</Text>
+            <BulletList items={li(t.why)} />
+            <Text>投資の視点</Text>
+            <BulletList items={li(t.invest)} />
+            <LinkCards links={t.links.map((l) => ({ title: "🔗 " + l.title, site: l.site, href: l.href }))} />
+          </Section>
+        ))}
+      </Section>
+
+      <Section id="sectors" heading="注目セクター">
+        <BulletList items={li([
+          ["AI", "OpenAIが「GPT-6.3 Astra」を発表（TOP10③） 🟢"],
+          ["AI", "AIデータセンターの資金不安は続き、オラクル決算は日本時間15日朝（TOP10⑨） 🟢"],
+          ["Apple", "【噂】iPhone 18e・18、iPad、MacBook Neo・Airを2027年3月までに発表とガーマン氏 🟡"],
+          ["Apple", "アップル株は12/11終値338.65ドル（約5万4844円）、−0.81% 🟢"],
+          ["NVIDIA", "12/11終値127.53ドル（約2万653円）。週間では8%超の下落 🟢"],
+          ["NVIDIA", "サムスンが韓国のAI半導体企業Rebellionsへの出資を検討と報道。サムスンは認めていない 🟡"],
+          ["Tesla", "EU向けの運転支援（FSD）は、12月15日のEU委員会で採決される可能性 🟡"],
+          ["Tesla", "FSDの月額契約の対象地域に中国を追加 🟡"],
+          ["Amazon", "EUは12月8日、AWSをデジタル市場法（DMA）の「ゲートキーパー」に指定。14日の新しい動きは見当たらない 🟢"],
+          ["半導体", "東京でアドバンテスト+4.25%、レーザーテック+6.49%。日経半導体株指数は+2.47% 🟢"],
+          ["ロボ", "午後以降の大きな新ニュースは見当たらない"],
+          ["宇宙", "スターシップの16回目の飛行は、早くても12月20日との見方。スペースXは公式に確認していない 🔴"],
+          ["EV", "国のEV補助金は2027年1月登録分から再開する方向で調整中（上限78万円の見通し）。正式決定はまだ 🟡"],
+          ["EV", "EUのEV優遇策で日本製の車が外れる恐れがあり、高市首相がEUと会談する方向（TOP10④） 🟡"],
+          ["関西", "香港系ファンドのオアシスが、ニデックの永守氏ら旧経営陣3人に約4416億円の支払いを求めて株主代表訴訟 🟢"],
+        ])} />
+        <LinkCards links={[
+          { title: "🔗 Apple Reportedly Plans to Release These New Products by March", site: "MacRumors", href: "https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/" },
+          { title: "🔗 Samsung weighs investment in Rebellions", site: "Yonhap", href: "https://en.yna.co.kr/view/AEN20261213001800320" },
+          { title: "🔗 テスラFSDのEU採決", site: "Pasquale Pillitteri", href: "https://pasqualepillitteri.it/ja/news/42509/tesla-fsd-eu-vote-ja" },
+          { title: "🔗 Tesla adds China to FSD subscription regions", site: "CnEVPost", href: "https://cnevpost.com/2026/12/14/tesla-site-adds-china-fsd-subscription-regions/" },
+          { title: "🔗 Commission designates Amazon's and Microsoft's cloud services under the DMA", site: "欧州委員会", href: "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act" },
+          { title: "🔗 Starship 16th flight targeting December 20", site: "Behind The Black", href: "https://behindtheblack.com/behind-the-black/points-of-information/all-preflight-tests-for-16th-starship-superheavy-orbital-test-flight-now-completed-launch-targeting-december-20-2026/" },
+          { title: "🔗 CEV補助金、2027年1月以降の再開で最終調整", site: "日刊自動車新聞", href: "https://www.netdenjd.com/archives/717426" },
+          { title: "🔗 ニデックの株主代表訴訟", site: "読売新聞", href: "https://www.yomiuri.co.jp/economy/20261214-GYT1T00160/" },
+        ]} />
+      </Section>
+
+      <Section id="disaster" heading="災害・気象">
+        <BulletList items={li([
+          ["九州南部", "鹿児島県（奄美を除く）の土砂災害注意報は14日4:14に解除 🟢"],
+          ["鹿児島", "南大隅町で14日未明に公民館が全焼。落雷の可能性が調べられている 🟡"],
+          ["北日本の雪", "札幌周辺で雪が強まり、12時間の降雪量は小樽22cm、札幌12cm。14日夜から15日朝にさらに強まる見込み 🟢"],
+          ["大阪", "あす15日は「くもり昼過ぎから時々晴れ」、最低10℃・最高13℃の予報 🟢"],
+        ])} />
+        <LinkCards links={[
+          { title: "🔗 鹿児島県の土砂災害注意報の解除", site: "防災情報", href: "https://bosai.ne.jp/w/i/VPWW56_20261214041455_6781269d2e" },
+          { title: "🔗 南大隅町の公民館火災", site: "KKB鹿児島放送", href: "https://www.kkb.co.jp/news_move/movie_detail.php?start=202612135311&update=20261213" },
+          { title: "🔗 札幌周辺の雪", site: "日テレNEWS（STV）", href: "https://news.ntv.co.jp/n/stv/category/weather/stc41fee31f34a49e7862a1e7bef8e22bc" },
+          { title: "🔗 大阪のあすの天気", site: "FNN（関西テレビ）", href: "https://www.fnn.jp/articles/-/1171066" },
+        ]} />
+      </Section>
+
+      <Section id="market" heading="マーケット" caption="ドルの円換算は 1ドル＝161.95円（14日20:43の日経、161.94〜95円）で計算。米国株は日本時間23:30に取引開始のため、12/11の終値と先物を掲載">
+        <Table
+          columns={["指標", "値", "前日比", "円換算", "時点（日本時間）"]}
+          rows={[
+            ["日経平均", "58,683.56円", "+1,118.95（+1.94%）", "—", "14日 15:30 終値"],
+            ["TOPIX", "3,815.36", "+36.12（+0.96%）", "—", "14日 15:30 終値"],
+            ["日経平均先物（夜間）", "58,890円", "−50（−0.08%）", "—", "14日 20:33"],
+            ["NYダウ", "48,993.88ドル", "−154.71（−0.31%）", "—", "12/11 終値"],
+            ["S&P500", "7,066.17", "+19.60", "—", "12/11 終値"],
+            ["NASDAQ総合", "23,587.96", "+253.62", "—", "12/11 終値"],
+            ["ダウ先物", "49,242ドル", "+210（+0.43%）", "—", "14日 20:34"],
+            ["S&P500先物", "7,095.00", "+26.25（+0.37%）", "—", "14日 20:35"],
+            ["ナスダック100先物", "26,368.25", "+45.75（+0.17%）", "—", "14日 20:35"],
+            ["ドル円", "161.94〜95円", "+0.71円（円安）", "—", "14日 20:43"],
+            ["WTI原油", "78.27ドル", "+1.07（+1.39%）", "約1万2676円／バレル", "14日 20:25"],
+            ["ビットコイン", "46,823ドル", "24時間で−1.75%", "約758万3370円", "14日 夜（CoinGecko）"],
+            ["エヌビディア", "127.53ドル", "+1.56%", "約2万653円", "12/11 終値"],
+            ["テスラ", "349.17ドル", "+0.37%", "約5万6548円", "12/11 終値"],
+            ["アップル", "338.65ドル", "−0.81%", "約5万4844円", "12/11 終値"],
+            ["アドバンテスト", "26,585円", "+1,085（+4.25%）", "—", "14日 終値"],
+            ["ソフトバンクG", "3,512円", "+194（+5.85%）", "—", "14日 終値"],
+          ]}
+        />
+        <BulletList items={li([
+          ["円安", "ドル円は昼の161.39円台から161.9円台へ。米利上げ観測が円の重荷（日経） 🟢"],
+          ["長期金利", "日本の長期金利は2.535%、米国債10年は4.887% 🟢"],
+          ["日銀", "日銀は17〜18日の会合で利上げする方向と報道。短観は大企業製造業+27で35年ぶり高水準 🟡"],
+        ])} />
+        <LinkCards links={[
+          { title: "🔗 為替・金利（日経平均、ドル円、先物）", site: "日本経済新聞", href: "https://www.nikkei.com/markets/currencies/" },
+          { title: "🔗 TOPIX", site: "株探", href: "https://kabutan.jp/stock/?code=0010" },
+          { title: "🔗 米国株 12/11 終値", site: "松井証券", href: "https://finance.matsui.co.jp/news/648868/index" },
+          { title: "🔗 米国株先物", site: "MONEY BOX", href: "https://moneybox.jp/futures/list.php?t=2" },
+          { title: "🔗 WTI原油 時系列", site: "投資の森", href: "https://nikkeiyosoku.com/comm/wti/data/" },
+          { title: "🔗 ビットコイン価格", site: "CoinGecko", href: "https://www.coingecko.com/ja/coins/bitcoin" },
+          { title: "🔗 アドバンテスト", site: "時事エクイティ", href: "https://equity.jiji.com/stocks/6857" },
+          { title: "🔗 ソフトバンクグループ", site: "時事エクイティ", href: "https://equity.jiji.com/stocks/9984" },
+          { title: "🔗 日銀の12月利上げ観測", site: "Yahoo!ニュース", href: "https://news.yahoo.co.jp/articles/53977f361fb632402492cd3c298c8b0cd252c7bd" },
+        ]} />
+      </Section>
+
+      <Section id="future" heading="5〜10年後に効く技術">
+        <BulletList items={li([
+          ["自分で長く働くAI", "GPT-6.3 Astraの「持続モード」は、1つの課題に数時間〜1日以上、自分で検証と改善を繰り返す 🟢"],
+          ["仕事の変化", "数学の未解決問題や専用ハード向けの開発で成果が出ており、研究や開発の進め方が変わる可能性 🟡"],
+          ["空飛ぶクルマ", "大阪で2028年度以降の有料運航に向け、複数の会社が拠点を共用する仕組みづくりが始まった 🟢"],
+        ])} />
+        <LinkCards links={[
+          { title: "🔗 OpenAI「GPT-6.3 Astra」", site: "AI Watch", href: "https://ai.watch.impress.co.jp/docs/news/2164540.html" },
+          { title: "🔗 空飛ぶクルマのコンソーシアム設立", site: "大阪メトロ", href: "https://www.osakametro.co.jp/news/news/other/20261214_sorakuru_consortium.php" },
+        ]} />
+      </Section>
+
+      <Section id="fun" heading="一番おもろいニュース＋まとめ">
+        <Image src="asset:kanji.jpg" alt="今年の漢字「嵐」を揮毫する森清範貫主" ratio="1200/675" caption="写真：永尾泰史撮影（読売新聞）" />
+        <BulletList items={li([
+          ["今年の漢字は「嵐」", "京都・清水寺で14日、日本漢字能力検定協会が発表。森清範貫主が大きな和紙に書いた 🟢"],
+          ["理由", "国民的グループ「嵐」の活動終了や、豪雨・台風など自然災害が反映された 🟢"],
+          ["票数", "応募総数21万8570票のうち4万5473票で1位。2位は「高」、3位は「雨」 🟢"],
+          ["おまけ", "今夜はふたご座流星群が極大（14日23時ごろ） 🟢"],
+        ])} />
+        <Callout lead="きょうのまとめ">
+          食料品の消費減税が成立し、日経平均は大幅高で引けた。夜はOpenAIの新モデル発表。日本時間あす朝のオラクル決算と、G20・米中会談の行方に注目。
+        </Callout>
+        <LinkCards links={[
+          { title: "🔗 【速報】今年の漢字は「嵐」 京都・清水寺で発表", site: "京都新聞", href: "https://www.kyoto-np.co.jp/articles/-/1843918" },
+          { title: "🔗 ふたご座流星群", site: "国立天文台", href: "https://www.nao.ac.jp/astro/sky/2026/12-topics02.html" },
+        ]} />
+      </Section>
+
+      <Section id="trends" heading="話題・急上昇" caption="Xは14日20:45ごろ、Googleトレンドは同20:43ごろの日本の一覧">
+        <Table
+          columns={["場所", "ワード", "件数・検索数", "なぜ話題？"]}
+          rows={[
+            ["X（日本）", "消費税減税", "178,890件", "食料品の消費税減税法案が成立（TOP10①）"],
+            ["X（日本）", "GOOD DAY", "114,955件", "理由は未確認"],
+            ["X（日本）", "#CDTVライブライブ", "70,390件", "テレビ番組名だが、詳しい理由は未確認"],
+            ["X（日本）", "HANA", "66,311件", "理由は未確認"],
+            ["X（日本）", "死刑判決", "38,171件", "「ルフィ事件」の判決（TOP10⑤）"],
+            ["X（日本）", "スカイライン", "35,893件", "日産の新型公開（TOP10⑦）"],
+            ["X（日本）", "ふたご座流星群", "20,273件", "今夜が極大"],
+            ["X（大阪）", "渡辺優樹", "9,921件", "「ルフィ事件」の判決"],
+            ["X（大阪）", "大阪市長選", "4,937件", "元四條畷市長の東修平氏が来春の大阪市長選に立候補する方向と報道"],
+            ["X（大阪）", "VCR STORY", "49,091件", "理由は未確認"],
+            ["Google", "漢字／今年の漢字", "20,000+", "今年の漢字「嵐」の発表"],
+            ["Google", "瑛太", "1,000+", "理由は未確認"],
+            ["Google", "投資家", "500+", "理由は未確認"],
+            ["Google", "みちょぱ", "200+", "息子との写真を公開した投稿への反響（関連記事より）"],
+            ["Google", "バーミヤン クーポン", "100+", "半額クーポン祭りの記事が関連表示"],
+          ]}
+        />
+        <LinkCards links={[
+          { title: "🔗 Googleトレンド 急上昇（日本）", site: "Google", href: "https://trends.google.co.jp/trending?geo=JP" },
+          { title: "🔗 東修平氏と大阪市長選", site: "産経新聞", href: "https://www.sankei.com/article/20261214-4GS6NKRC6RNMFLJOKZ3OKBSXTA/?outputType=asynd" },
+        ]} />
+      </Section>
+    </Page>
+  );
+}

@@ -1,0 +1,200 @@
+Canvas "毎朝のまとめ" (https://cursor.com/canvas/store-05ab25ce-f035-4a36-bfc0-630923b524b1/d1a3bb26-adac-4d0f-8da6-84938ebfb340):
+
+import { Page, Section, Text, Callout, Segmented, NumberedList, useState, useGrokTheme } from "grok/canvas";
+import type { ReactNode } from "grok/canvas";
+
+// ============================================================
+// 毎朝の差し替えデータ（レイアウトはそのまま、ここだけ入れ替える）
+// ============================================================
+
+// 版の日付（ページ上部の説明文）
+const edition = "2026年12月14日（月）8時台（日本時間）の版。毎朝このページを新しくします。";
+
+// 今日のポイント：{ text } か { heading, text }（新製品がある日は heading: "新製品"）
+type PointItem = { heading?: string; text: string };
+const point: PointItem[] = [
+  { text: "今日もiPhoneの更新はなく、iOS 27.2.1のままで大丈夫です。iOS 27.3は早ければ日本時間あすの未明に出る見込みです。新製品はなく、サービスもすべて正常。窓口向けの新着は「iPhone Duoの電池の減りが早い」という声が増えていることです。" },
+];
+
+// 記事の形（repair / issues / status / official / buzz / world 共通）
+// tag:      "🆕" "🆕 新着" "更新" "【噂】" など（なければ省略）
+// headline: 見出し。links があれば見出し自体が1つ目の記事へのリンクになる
+// detail:   見出しの下の説明（1〜数文）
+// note:     窓口メモ（「窓口メモ：」付きで表示）
+// links:    出典 [{ label: 表示名, href: URL }]
+type LinkRef = { label: string; href: string };
+type NewsItem = { tag?: string; headline: string; detail?: string; note?: string; links?: LinkRef[] };
+
+// 修理・サポート
+const repair: NewsItem[] = [
+  { headline: "新しい無償修理プログラムやリコールは出ていません。", detail: "修理代やAppleCareの変更もありません。", links: [{ label: "修理サービスプログラム", href: "https://support.apple.com/ja-jp/service-programs" }] },
+  { tag: "🆕", headline: "アメリカで、閉店したApple Store（タウソン店）の元スタッフ7人が、自分たちで修理のお店を開く準備を始めました。", detail: "保証が切れたApple製品の修理から始める予定です。日本の窓口への直接の影響はありません。", links: [{ label: "AppleInsider（英語）", href: "https://appleinsider.com/articles/26/12/13/ex-apple-towson-employees-prepare-to-open-their-own-repair-store" }] },
+];
+
+// 窓口に来そうな不具合
+const issues: NewsItem[] = [
+  { tag: "🆕 新着", headline: "iPhone Duoの電池が「思ったより早く減る」という声が増えています（ユーザーの報告）。", detail: "Bloombergの記者ガーマン氏がXで「1日もたない」と書き、Redditでも同じ声が出ています。Appleの公称は「最大24時間」ですが、これは内側と外側の画面を半分ずつ使った場合の数字です。大きい内側の画面を長く使うほど早く減ります。Appleは不具合とは言っていません。", note: "まず「設定」→「バッテリー」で、どのアプリが電池を使っているか、画面をどれだけ使ったかを一緒に見ます。内側の画面を多く使っているなら故障ではなく使い方の差です。「設定」→「バッテリー」→「バッテリーの状態」で最大容量が正常なら、電池交換の対象ではありません。", links: [{ label: "Redditの報告（英語）", href: "https://www.reddit.com/r/iPhoneFold/comments/1xk7o94/anyone_noticing_poor_battery_performance_on_their/" }, { label: "Appleサポート：電池の減りが早い場合", href: "https://support.apple.com/ja-jp/120745" }] },
+  { tag: "更新", headline: "モバイル通信が消える、eSIMが切れて「圏外」になる（iPhone 15〜17、iOS 27.2〜27.2.1）", detail: "報告は51人→53人に増えました（この2週間で44人増）。Appleはまだ認めておらず、直してもいません。", note: "①再起動、②機内モードのオン・オフ。だめなら「設定」→「一般」→「転送またはiPhoneをリセット」→「リセット」→「ネットワーク設定をリセット」（写真などは消えません。Wi-Fiのパスワードは入れ直しです）。", links: [{ label: "不具合まとめ（英語）", href: "https://www.techbetweenthelines.com/cellular-service-drops-after-ios-2721/" }] },
+  { tag: "更新", headline: "画面をさわっても反応しない（音量ボタンは効く）（iOS 27.0.1〜27.2.1）", detail: "報告は93人→94人。Appleはまだ認めていません。", note: "強制再起動（音量を上げる→音量を下げる→側面ボタンをAppleマークが出るまで長押し）。ケースと保護フィルムを外して画面を拭く。「設定」→「アクセシビリティ」→「タッチ」で「AssistiveTouch」と「タッチ調整」がオフか確認。再起動直後から全く反応しないなら点検へ。", links: [{ label: "不具合まとめ（英語）", href: "https://www.techbetweenthelines.com/touchscreen-unresponsive-after-ios-27-update/" }] },
+  { headline: "iPhone Duoの内側の画面に折り目にそってヒビ → 変わりなし（Appleは「ごく一部」と認めています）。" },
+  { headline: "メッセージで写真が送れない、Wi-Fiにつながっているのにアプリが読み込めない、着信音が鳴らない、iPhone 18 Proの受話口の「パチパチ」音 → 変わりなし。", detail: "iOS 27.3が出たら直ったか確かめます。", links: [{ label: "iOS 27の不具合一覧（英語）", href: "https://www.techbetweenthelines.com/ios-27-problems-and-fixes/" }] },
+  { headline: "更新直後に熱くなる・電池がすぐ減る → 不具合ではありません。", detail: "更新のあと裏で準備している間だけです。27.3を入れた直後の数日はこの相談が増えそうです。" },
+];
+
+// サービスの状況
+const status: NewsItem[] = [
+  { headline: "Appleのサービスはすべて正常です。", detail: "この24時間に障害はありませんでした（12/14 8時台・日本時間に確認）。", links: [{ label: "システム状況", href: "https://www.apple.com/jp/support/systemstatus/" }] },
+];
+
+// 公式アップデート
+const official: NewsItem[] = [
+  { headline: "iPhone・Mac・Apple Watch・AirPods・Logic Pro・GarageBand・Apple Musicに、新しい更新はありません。", detail: "今の最新はiOS／macOS／watchOSどれも27.2.1です。" },
+  { headline: "iOS 27.3は「アメリカ時間の今日12/14（月）にも出る」見込みです。", detail: "いつものパターンだと、日本では明日12/15（火）の深夜〜未明になります（見込みで、Appleの発表ではありません）。Siriがアプリを操作できるようになる、新しい「ヘルスケア」アプリなどが入る、大きめの更新です。", links: [{ label: "MacRumors（英語）", href: "https://www.macrumors.com/2026/12/09/ios-27-3-whats-new/" }] },
+];
+
+// ネットで話題（噂は tag: "【噂】"）
+const buzz: NewsItem[] = [
+  { headline: "iPhoneのセキュリティの穴「hotd0g」は、まだ直っていません。", detail: "iOS 27.3のテスト版にも残っているので、27.3で直るかはまだ分かりません。Appleのコメントもまだです。", note: "お客さんには「知らない会社のアプリや、App Store以外からのアプリは入れない」「直る更新が出たらすぐ入れる」で十分です。", links: [{ label: "公開者の説明（英語）", href: "https://github.com/lostfnm/hotd0g" }, { label: "解説記事（英語）", href: "https://www.privacyaffairs.com/hotd0g-ios-zero-day/" }] },
+  { tag: "【噂】", headline: "来年3月までに、iPhone 18e・iPhone 18・安いほうのiPad・MacBook Neo・MacBook Airの新型が出るそうです（Bloomberg）。", detail: "どれも大きな進化ではない、とのこと。", links: [{ label: "MacRumors（英語）", href: "https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/" }] },
+  { tag: "【噂】", headline: "来年秋のiPhone 20 Proは、画面のふちがほぼ見えず、ガラスが四辺で曲がる「大きな作り直し」になるそうです。", links: [{ label: "MacRumors（英語）", href: "https://www.macrumors.com/2026/12/13/iphone-major-overhaul-next-year-rumor/" }] },
+  { tag: "【噂】", headline: "来年、Apple Watchが全モデルで見た目を大きく変え、watchOS 28も大きく変わるそうです。", detail: "iOS 28では、iPhone Duoのような大きい画面向けに、アプリを並べて使う仕組みが作り直されるという話もあります。", links: [{ label: "Apple Watchの噂（英語）", href: "https://www.macrumors.com/2026/12/13/apple-watch-full-redesign-watchos-28-rumors/" }, { label: "iOS 28の噂（英語）", href: "https://www.macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor/" }] },
+];
+
+// 世界のニュース（情報収集担当の /workspace/shared/morning-digest/world-news-YYYY-MM-DD.md から）
+// 空の日は「世界」タブと「世界のニュース」の段を出しません
+const world: NewsItem[] = [];
+
+// いちばん大事な3本（既存の記事への案内。target は "official-1" のように「配列名-番号（0始まり）」）
+type TopPick = { target: string; label: string };
+const topPicks: TopPick[] = [
+  { target: "official-1", label: "iOS 27.3は、早ければ日本時間あすの未明に出る見込み" },
+  { target: "issues-0", label: "🆕 新着　iPhone Duoの電池が「思ったより早く減る」という声が増えている" },
+  { target: "buzz-0", label: "iPhoneのセキュリティの穴「hotd0g」は、まだ直っていない" },
+];
+
+// ============================================================
+// ここから下は見た目（毎日変えない）
+// ============================================================
+
+type Cat = "all" | "apple" | "repair" | "status" | "buzz" | "world";
+
+function NewsRow({ it, id, compact }: { it: NewsItem; id: string; compact?: boolean }) {
+  const theme = useGrokTheme();
+  const first = it.links && it.links.length > 0 ? it.links[0] : undefined;
+  const rest = it.links ? it.links.slice(1) : [];
+  const headlineStyle = { fontSize: theme.font.body1.fontSize, lineHeight: theme.font.body1.lineHeight, fontWeight: theme.weight.semibold, color: theme.text.primary, textDecoration: "none" };
+  return (
+    <div id={id} style={{ padding: compact ? "10px 0" : "14px 0", borderBottom: "1px solid " + theme.border.default }}>
+      <div>
+        {it.tag ? <span style={{ fontSize: theme.font.label.fontSize, fontWeight: theme.weight.semibold, color: theme.text.secondary, marginRight: 6 }}>{it.tag}</span> : null}
+        {first ? (
+          <a href={first.href} target="_blank" rel="noreferrer" style={headlineStyle}>{it.headline}</a>
+        ) : (
+          <span style={headlineStyle}>{it.headline}</span>
+        )}
+      </div>
+      {it.detail ? (
+        <div style={{ marginTop: 4, fontSize: theme.font.body2.fontSize, lineHeight: theme.font.body2.lineHeight, color: theme.text.secondary }}>{it.detail}</div>
+      ) : null}
+      {it.note ? (
+        <div style={{ marginTop: 6, fontSize: theme.font.body2.fontSize, lineHeight: theme.font.body2.lineHeight, color: theme.text.primary }}>窓口メモ：{it.note}</div>
+      ) : null}
+      {first ? (
+        <div style={{ marginTop: 6, fontSize: theme.font.caption.fontSize, lineHeight: theme.font.caption.lineHeight, color: theme.text.tertiary }}>
+          <span>出典：{first.label}</span>
+          {rest.map((l) => (
+            <span key={l.href}>　・　<a href={l.href} target="_blank" rel="noreferrer" style={{ color: theme.text.accent }}>{l.label}</a></span>
+          ))}
+        </div>
+      ) : null}
+    </div>
+  );
+}
+
+function NewsList({ items, prefix, compact }: { items: NewsItem[]; prefix: string; compact?: boolean }) {
+  return <div>{items.map((it, i) => <NewsRow key={prefix + i} id={prefix + "-" + i} it={it} compact={compact} />)}</div>;
+}
+
+export default function App() {
+  const theme = useGrokTheme();
+  const [cat, setCat] = useState<Cat>("all");
+  const hasWorld = world.length > 0;
+  const options: { value: Cat; label: string; count?: number }[] = [
+    { value: "all", label: "すべて" },
+    { value: "apple", label: "Apple", count: official.length },
+    { value: "repair", label: "修理・窓口", count: repair.length + issues.length },
+    { value: "status", label: "サービス状況", count: status.length },
+    { value: "buzz", label: "噂・話題", count: buzz.length },
+  ];
+  if (hasWorld) options.push({ value: "world", label: "世界", count: world.length });
+  const show = (c: Cat) => cat === "all" || cat === c;
+  const picks = topPicks.filter((p) => {
+    const [arr, idx] = p.target.split("-");
+    const map: Record<string, NewsItem[]> = { repair, issues, status, official, buzz, world };
+    return map[arr] !== undefined && map[arr][Number(idx)] !== undefined;
+  });
+
+  const picksBlock: ReactNode = picks.length > 0 ? (
+    <Section heading="いちばん大事な3本">
+      <NumberedList
+        items={picks.map((p) => ({
+          text: <a href={"#" + p.target} style={{ color: theme.text.primary }}>{p.label}</a>,
+        }))}
+      />
+    </Section>
+  ) : null;
+
+  return (
+    <Page lang="ja" width="wide" title="毎朝のまとめ" summary={edition}>
+      {point.length > 0 ? (
+        <Section heading="今日のポイント">
+          {point.map((p, i) => (
+            <Callout key={"p" + i} lead={p.heading}>{p.text}</Callout>
+          ))}
+        </Section>
+      ) : null}
+
+      <Section heading="カテゴリ">
+        <Segmented<Cat> options={options} value={cat} onChange={(v: Cat) => setCat(v)} />
+      </Section>
+
+      {cat === "all" ? picksBlock : null}
+
+      {show("apple") && official.length > 0 ? (
+        <Section heading="公式アップデート">
+          <NewsList items={official} prefix="official" />
+        </Section>
+      ) : null}
+
+      {show("repair") && repair.length > 0 ? (
+        <Section heading="修理・サポート">
+          <NewsList items={repair} prefix="repair" />
+        </Section>
+      ) : null}
+
+      {show("repair") && issues.length > 0 ? (
+        <Section heading="窓口に来そうな不具合" caption="人数は海外の不具合まとめサイトへの報告数です">
+          <NewsList items={issues} prefix="issues" compact />
+        </Section>
+      ) : null}
+
+      {show("status") && status.length > 0 ? (
+        <Section heading="サービスの状況">
+          <NewsList items={status} prefix="status" />
+        </Section>
+      ) : null}
+
+      {show("buzz") && buzz.length > 0 ? (
+        <Section heading="ネットで話題">
+          <NewsList items={buzz} prefix="buzz" />
+        </Section>
+      ) : null}
+
+      {show("world") && hasWorld ? (
+        <Section heading="世界のニュース">
+          <NewsList items={world} prefix="world" />
+        </Section>
+      ) : null}
+    </Page>
+  );
+}
