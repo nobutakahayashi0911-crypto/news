@@ -14,48 +14,14 @@ C.getJSON = function(path){
 };
 C.stars = function(n){ n = Math.max(0, Math.min(5, n|0)); return "★".repeat(n) + "☆".repeat(5 - n); };
 C.fail = function(root, e){ root.innerHTML = ""; root.appendChild(el("div", {class: "err", text: "データを読み込めませんでした。時間をおいて再読み込みしてください。（" + e.message + "）"})); };
-C.sec = function(id, title, cap){
-  return el("h2", {class: "sec", id: id}, [title, cap ? el("span", {class: "cap", text: cap}) : null]);
-};
+C.sec = function(id, title, cap){ var h = [el("h2", {class: "sec", id: id, text: title})]; if (cap) h.push(el("div", {class: "cap", text: cap})); return h; };
+C.add = function(root, list){ [].concat(list).forEach(function(x){ if (x) root.appendChild(x); }); };
 C.tag = function(t){
   if (!t) return null;
-  var cls = "tag" + (t.indexOf("🆕") >= 0 ? " new" : (t.indexOf("噂") >= 0 ? " rumor" : ""));
+  var cls = "tag" + (t.indexOf("🆕") >= 0 ? " new" : (t.indexOf("噂") >= 0 ? " rumor" : (t.indexOf("更新") >= 0 ? " upd" : "")));
   return el("span", {class: cls, text: t});
 };
-C.news = function(it, id){
-  var first = it.links && it.links[0];
-  var hd = el("div", {class: "hd"}, [C.tag(it.tag), first ? el("a", {href: C.safeHref(first.href), target: "_blank", rel: "noopener"}, [it.headline]) : it.headline]);
-  var kids = [hd];
-  if (it.detail) kids.push(el("div", {class: "dt", text: it.detail}));
-  if (it.note) kids.push(el("div", {class: "note", text: "窓口メモ：" + it.note}));
-  if (first) {
-    var src = el("div", {class: "src"}, ["出典： "]);
-    it.links.forEach(function(l, i){ src.appendChild(el("a", {href: C.safeHref(l.href), target: "_blank", rel: "noopener", text: (i === 0 ? "" : "・") + l.label})); });
-    kids.push(src);
-  }
-  return el("div", {class: "news", id: id}, kids);
-};
-C.newsList = function(items, prefix){
-  var card = el("div", {class: "card"});
-  items.forEach(function(it, i){ card.appendChild(C.news(it, prefix + "-" + i)); });
-  return card;
-};
-C.table = function(columns, rows, opts){
-  opts = opts || {};
-  var thead = el("thead", null, [el("tr", null, columns.map(function(c){ return el("th", {text: c}); }))]);
-  var tbody = el("tbody", null, rows.map(function(r, ri){
-    return el("tr", null, r.map(function(c, ci){
-      var content = (opts.cell && opts.cell(c, ci, ri, r)) || c;
-      return el("td", {class: opts.nowrap && opts.nowrap.indexOf(ci) >= 0 ? "nw" : null}, [content]);
-    }));
-  }));
-  return el("div", {class: "tbl"}, [el("table", null, [thead, tbody])]);
-};
-C.bullets = function(items){
-  var ul = el("ul", {class: "b"});
-  items.forEach(function(it){ ul.appendChild(el("li", null, [el("b", {text: it.label}), "　" + it.text])); });
-  return ul;
-};
+C.firstSentence = function(s){ if (!s) return ""; var m = s.match(/^[^。]*。/); return m ? m[0] : s; };
 C.links = function(links){
   var w = el("div", {class: "links"});
   (links || []).forEach(function(l){
@@ -63,6 +29,141 @@ C.links = function(links){
   });
   return w;
 };
+C.bullets = function(items){
+  var ul = el("ul", {class: "b"});
+  (items || []).forEach(function(it){ ul.appendChild(el("li", null, [el("b", {text: it.label}), it.text])); });
+  return ul;
+};
 C.edition = function(text){ return el("div", {class: "edition", text: text}); };
-C.pad = function(n){ return String(n).length < 2 ? "0" + n : String(n); };
+// short "12/14（月）8:00 更新" built from edition.date / edition.time (falls back to label)
+C.editionShort = function(e, prefix){
+  var s = "";
+  try { var m = String(e.date).match(/^(\d{4})-(\d{2})-(\d{2})$/); if (m) { var wd = "日月火水木金土"[new Date(Date.UTC(+m[1], +m[2]-1, +m[3])).getUTCDay()]; var tm = String(e.time || "").match(/^(\d{1,2}):(\d{2})$/); s = (+m[2]) + "/" + (+m[3]) + "（" + wd + "）" + (tm ? (+tm[1]) + ":" + tm[2] : "") + " 更新"; } } catch (x) {}
+  return el("div", {class: "edition", title: e.label || ""}, [prefix ? el("span", {text: prefix + "　"}) : null, el("b", {text: s || e.label || "", style: "font-size:14px;color:var(--text)"})]);
+};
+// 既読（読んだ見出しをうすく）。版ごとに記録し、版が変わると自動で消える
+C.read = {key: "read:", set: {}};
+C.readInit = function(key){ C.read.key = "read:" + key; try { C.read.set = JSON.parse(localStorage.getItem(C.read.key) || "{}"); } catch (e) { C.read.set = {}; } };
+C.readMark = function(id, node){ C.read.set[id] = 1; try { localStorage.setItem(C.read.key, JSON.stringify(C.read.set)); } catch (e) {} if (node) node.classList.add("read"); };
+C.readWire = function(node, id){
+  if (C.read.set[id]) node.classList.add("read");
+  if (node.tagName === "DETAILS") node.addEventListener("toggle", function(){ if (node.open) C.readMark(id, node); });
+  node.addEventListener("click", function(e){ if (e.target.closest && e.target.closest("a")) C.readMark(id, node); });
+};
+C.lead = function(label, text){ return el("div", {class: "lead"}, [el("span", {class: "lb", text: label}), el("div", {text: text})]); };
+// news item: opens to show detail / 窓口メモ / sources. Items with nothing to expand are a plain row linking out.
+C.item = function(it, id, opts){
+  opts = opts || {};
+  var badges = [C.tag(it.tag)];
+  if (opts.picked) badges.push(el("span", {class: "bd pick", text: "注目"}));
+  if (it.important) badges.push(el("span", {class: "bd hot", text: "重要"}));
+  var first = it.links && it.links[0];
+  var expandable = !!(it.detail || it.note || (it.links && it.links.length > 1));
+  if (!expandable) {
+    var h = el("div", {class: "hd"}, badges.concat([first ? el("a", {href: C.safeHref(first.href), target: "_blank", rel: "noopener", text: it.headline}) : it.headline]));
+    var kids = [h];
+    if (first) kids.push(el("div", {class: "src"}, [el("a", {href: C.safeHref(first.href), target: "_blank", rel: "noopener", text: "記事を読む：" + first.label + " ›"})]));
+    var plain = el("div", {class: "item", id: id}, [el("div", {class: "row"}, kids)]); C.readWire(plain, id); return plain;
+  }
+  var sum = el("summary", null, [el("div", {class: "hd"}, badges.concat([it.short || it.headline])), it.detail ? el("div", {class: "pv", text: C.firstSentence(it.detail)}) : null]);
+  var body = el("div", {class: "bd2"});
+  if (it.short && it.short !== it.headline) body.appendChild(el("div", {class: "hd", text: it.headline, style: "margin-bottom:6px"}));
+  if (it.detail) body.appendChild(el("div", {class: "dt", text: it.detail}));
+  if (it.note) body.appendChild(el("div", {class: "note"}, [el("b", {text: "窓口メモ"}), it.note]));
+  if (first) {
+    var src = el("div", {class: "src"});
+    it.links.forEach(function(l, i){ src.appendChild(el("a", {class: i === 0 ? "main" : "", href: C.safeHref(l.href), target: "_blank", rel: "noopener", text: (i === 0 ? "記事を読む：" : "") + l.label + " ›"})); });
+    body.appendChild(src);
+  }
+  var d = el("details", {class: "item", id: id}, [sum, body]);
+  if (opts.open || (it.tag && it.tag.indexOf("🆕") >= 0)) d.setAttribute("open", "");
+  C.readWire(d, id);
+  return d;
+};
+C.itemList = function(items, prefix, picked){
+  var card = el("div", {class: "card"});
+  items.forEach(function(it, i){ card.appendChild(C.item(it, prefix + "-" + i, {picked: picked && picked.indexOf(prefix + "-" + i) >= 0})); });
+  return card;
+};
+C.toolbar = function(scope){
+  var b = el("button", {class: "tbtn", type: "button", text: "すべて開く"});
+  var open = false;
+  b.onclick = function(){ open = !open; scope().forEach(function(d){ if (open) d.setAttribute("open", ""); else d.removeAttribute("open"); }); b.textContent = open ? "すべて閉じる" : "すべて開く"; };
+  return el("div", {class: "toolbar"}, [b]);
+};
+C.deltaClass = function(s){ s = String(s || "").trim(); if (/^[+＋]/.test(s)) return "up"; if (/^[−\-－ー]/.test(s)) return "dn"; return ""; };
+C.marketRows = function(columns, rows){
+  var card = el("div", {class: "card"});
+  rows.forEach(function(r){
+    var dcls = C.deltaClass(r[2]);
+    var yen = r[3] && r[3] !== "—" ? "　円換算 " + r[3] : "";
+    card.appendChild(el("div", {class: "mk"}, [
+      el("div", {class: "n", text: r[0]}), el("div", {class: "v", text: r[1]}),
+      el("div", {class: "c", text: (r[4] || "") + yen}), el("div", {class: "d " + dcls, text: r[2] && r[2] !== "—" ? r[2] : ""})
+    ]));
+  });
+  return card;
+};
+C.kv = function(columns, rows){
+  var w = el("div", {class: "kv"});
+  rows.forEach(function(r){ w.appendChild(el("div", null, [el("span", {text: r[0]}), el("span", {text: r.slice(1).join("　")})])); });
+  return w;
+};
+C.table = function(columns, rows){
+  if (columns.length === 2) return C.kv(columns, rows);
+  var thead = el("thead", null, [el("tr", null, columns.map(function(c){ return el("th", {text: c}); }))]);
+  var tbody = el("tbody", null, rows.map(function(r){ return el("tr", null, r.map(function(c){ return el("td", {text: c}); })); }));
+  return el("div", {style: "overflow-x:auto"}, [el("table", {style: "border-collapse:collapse;font-size:14px;width:100%"}, [thead, tbody])]);
+};
+// collapsible section card
+C.fold = function(id, title, count, bodyKids, open){
+  var d = el("details", {class: "sec-d", id: id}, [el("summary", null, [title, count ? el("small", {text: count}) : null]), el("div", {class: "bd3"}, bodyKids)]);
+  if (open) d.setAttribute("open", "");
+  return d;
+};
+// sticky chip nav with section jump + active highlight
+C.chipnav = function(items){
+  var nav = el("nav", {class: "chipnav"}); var inn = el("div", {class: "in"}); nav.appendChild(inn);
+  var map = {};
+  items.forEach(function(x){
+    var a = el("a", {href: "#" + x[0], text: x[1]});
+    a.onclick = function(e){ var t = document.getElementById(x[0]); if (!t) return; e.preventDefault(); if (t.tagName === "DETAILS") t.setAttribute("open", ""); t.scrollIntoView({block: "start"}); history.replaceState(null, "", "#" + x[0]); };
+    inn.appendChild(a); map[x[0]] = a;
+  });
+  var header = document.querySelector(".site-header");
+  header.parentNode.insertBefore(nav, header.nextSibling);
+  C.layout();
+  function update(){
+    var best = null, y = nav.offsetHeight + 40;
+    items.forEach(function(x){ var t = document.getElementById(x[0]); if (t && t.getBoundingClientRect().top <= y) best = x[0]; });
+    Object.keys(map).forEach(function(k){ map[k].classList.toggle("on", k === best); });
+    if (best && map[best]) { var p = map[best].parentNode; var l = map[best].offsetLeft - 12; if (Math.abs(p.scrollLeft - l) > 80) p.scrollTo({left: l, behavior: "smooth"}); }
+  }
+  window.addEventListener("scroll", update, {passive: true}); update();
+};
+C.layout = function(){
+  var h = document.querySelector(".site-header"); var n = document.querySelector(".chipnav");
+  document.documentElement.style.setProperty("--hh", (h ? h.offsetHeight : 90) + "px");
+  document.documentElement.style.setProperty("--chip", (n ? n.offsetHeight : 0) + "px");
+};
+C.openHash = function(){
+  if (!location.hash) return;
+  var t = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (!t) return;
+  var p = t; while (p) { if (p.tagName === "DETAILS") p.setAttribute("open", ""); p = p.parentElement; }
+  setTimeout(function(){ t.scrollIntoView({block: "start"}); }, 50);
+};
+C.chrome = function(){
+  var btn = document.getElementById("fsbtn");
+  var order = ["m", "l", "s"], names = {s: "文字 小", m: "文字 中", l: "文字 大"};
+  var cur = "m"; try { cur = localStorage.getItem("fs") || "m"; } catch (e) {}
+  function apply(){ document.documentElement.setAttribute("data-fs", cur); if (btn) btn.textContent = names[cur]; C.layout(); }
+  if (btn) btn.onclick = function(){ cur = order[(order.indexOf(cur) + 1) % 3]; try { localStorage.setItem("fs", cur); } catch (e) {} apply(); };
+  apply();
+  var top = el("button", {class: "totop", type: "button", "aria-label": "ページの先頭へ", text: "↑"});
+  top.onclick = function(){ window.scrollTo({top: 0, behavior: "smooth"}); };
+  document.body.appendChild(top);
+  window.addEventListener("scroll", function(){ top.classList.toggle("show", window.scrollY > 900); }, {passive: true});
+  window.addEventListener("resize", C.layout);
+};
+document.addEventListener("DOMContentLoaded", C.chrome);
 })();
