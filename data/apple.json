@@ -1,23 +1,48 @@
 {
   "schemaVersion": 1,
   "edition": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "time": "08:15",
-    "label": "2026年12月18日（金）8時台（日本時間）の版。毎朝このページを新しくします。",
-    "updatedAt": "2026-12-18T08:15:00+09:00"
+    "label": "2026年12月19日（土）8時台（日本時間）の版。毎朝このページを新しくします。",
+    "updatedAt": "2026-12-19T08:15:00+09:00"
   },
   "point": [
     {
-      "text": "iPhone XS MaxとiPhone 6s Plusが「オブソリート製品」になり、Appleでの修理受付が完全に終了しました（XSと6sは部品があればまだ対応可）。新製品や一般向けOSの新しい配信はありませんが、不具合直しとみられる「iOS 27.3.1」のテスト開始が確認されています。サービスはすべて正常です。"
+      "text": "新製品の発表や一般向けの新しいOS配信はなく、Appleのサービスもすべて正常です。窓口向けの新着では、iOS 27.3の新しい「ヘルスケア」アプリはiPhone 15 Pro以降かつApple Intelligenceオンが必要であることと、iOS 27.3でiCloudプライベートリレーのIPアドレス漏れが再発したとの報告が出ています。世界のニュースでは、日銀が今年3回目の利上げで金利を1.5%に引き上げました。"
     }
   ],
   "repair": [
     {
       "tag": "🆕",
       "important": true,
-      "short": "XS Max・6s Plus修理終了",
-      "headline": "iPhone XS MaxとiPhone 6s Plusが「オブソリート製品」に追加、Appleでの修理が完全に終了",
-      "detail": "販売終了から7年がたち、Apple Storeや正規サービスプロバイダでの修理・部品供給が終わりました。なお、ひと回り小さいiPhone XSとiPhone 6sはまだ「ビンテージ製品」扱いのため、部品の在庫があれば修理できます。",
+      "short": "新ヘルスケアは15 Pro以降",
+      "headline": "iOS 27.3の新しい「ヘルスケア」アプリはiPhone 15 Pro以降が必要（「変わっていない」の相談に注意）",
+      "detail": "iOS 27.3で新しくなったヘルスケアアプリ（インサイトや長寿タブ、動画解説など）はApple Intelligenceを使う仕組みのため、iPhone 15 Pro以降の対応機種で、かつApple Intelligenceをオンにしている必要があります（対応言語も当初は一部のみ）。古い機種やオフのままでは画面が変わりません。",
+      "note": "「iOS 27.3にしたのにヘルスケアが変わらない」と持ち込まれても故障や更新失敗ではありません。対応機種（15 Pro以降）かと、「設定」→「Apple IntelligenceとSiri」がオンかを確認して案内できます。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "27.3でプライベートリレー漏れ",
+      "headline": "iOS 27.3で「iCloudプライベートリレー」のIPアドレス漏れが再発との報告（セキュリティ研究者の指摘）",
+      "detail": "セキュリティ研究者のMysk氏が、iOS 27.3でWebTransport通信を使った際にiCloudプライベートリレー（通信元の住所にあたるIPアドレスを隠す機能）をすり抜けて元のIPアドレスが見えてしまう不具合が再発していると報告しました。Appleはまだ公式にコメントしていません。",
+      "note": "プライバシー機能や通信まわりの相談があった場合、本体故障ではなくiOS側の問題として共有できます。修正版（テスト中のiOS 27.3.1など）の配信待ちを案内する形になります。",
+      "links": [
+        {
+          "label": "The Next Web",
+          "href": "https://thenextweb.com/news/ios-27-3-private-relay-ip-leak-hotd0g-zero-day"
+        }
+      ]
+    },
+    {
+      "short": "XS Max・6s Plus修理終了（継続）",
+      "headline": "iPhone XS MaxとiPhone 6s PlusのApple修理受付が完全終了（昨日からの重要変更）",
+      "detail": "販売終了から7年がたち「オブソリート製品」になったため、Apple Storeや正規サービスプロバイダでの修理・部品供給が終了しています。ひと回り小さいiPhone XSと6sはまだ「ビンテージ製品」扱いのため、部品在庫があれば対応できます。",
       "note": "XS Max・6s Plusの持ち込みは修理受付できないため、買い替えやデータ移行の案内になります。XS・6sとは扱いが違う点に注意。",
       "links": [
         {
@@ -27,63 +52,16 @@
         {
           "label": "MacRumors",
           "href": "https://www.macrumors.com/2026/12/17/iphone-6s-plus-xs-max-obsolete/"
-        },
-        {
-          "label": "gori.me",
-          "href": "https://gori.me/iphone/iphone-news/173979"
         }
       ]
     },
     {
-      "tag": "🆕",
-      "short": "新iPad mini分解、修理しやすく",
-      "headline": "新しいiPad mini（A20 Pro）をiFixitが分解、修理のしやすさは10点中5点に改善",
-      "detail": "これまでのiPadより分解しやすく、画面の接着剤がはがれやすいタイプになり、中のネジも一般的なプラスネジに統一されました。バッテリーやUSB-C端子などにも手が届きやすくなった一方、画面から開ける構造のため破損リスクは残り、交換部品の価格も課題とされています。",
-      "note": "従来モデルより内部作業がしやすい作りです。画面を外すときの内側ケーブル（マイクなど）の傷には引き続き注意。",
-      "links": [
-        {
-          "label": "9to5Mac",
-          "href": "https://9to5mac.com/2026/12/17/ifixit-tears-down-the-new-ipad-mini-finds-welcome-repairability-improvements/"
-        }
-      ]
-    },
-    {
-      "tag": "🆕",
-      "short": "iOS 27.3.1をテスト開始",
-      "headline": "Appleが「iOS 27.3.1」の社内テストを開始、不具合やセキュリティ修正の小さな更新が来る見込み",
-      "detail": "MacRumorsのアクセス記録から未公開のiOS 27.3.1が確認されました。年末の休みに入るため、年内に出るか1月になるかは不明ですが、iOS 27.3の細かい不具合直しになる見通しです。",
-      "note": "iOS 27.3後の不具合（変換バグや電池の減りなど）を気にしているお客様には、「小さな修正版が近く出る可能性がある」と伝えられます。",
-      "links": [
-        {
-          "label": "MacRumors",
-          "href": "https://www.macrumors.com/2026/12/17/apple-testing-ios-27-3-1/"
-        },
-        {
-          "label": "気になる、記になる…",
-          "href": "https://taisy0.com/2026/12/18/232126.html"
-        }
-      ]
-    },
-    {
-      "tag": "🆕",
-      "short": "セルフサービス修理がインド拡大",
-      "headline": "自分で純正部品を買って直せる「セルフサービス修理」がインドでも開始（日本はまだ未対応）",
-      "detail": "一部のiPhone・iPad・Mac・Studio Displayの純正部品や工具を一般の人が買える仕組みがインドに広がりました。日本ではまだ始まっていません。",
-      "note": "日本の窓口対応にすぐ変化はありませんが、「自分で部品を買って直せるの？」と聞かれたら日本は未対応と案内できます。",
-      "links": [
-        {
-          "label": "MacRumors",
-          "href": "https://www.macrumors.com/2026/12/17/apple-expands-self-service-repair-to-india/"
-        }
-      ]
-    },
-    {
-      "short": "無償修理・リコール新着なし",
+      "short": "無償修理・リコール変化なし",
       "headline": "新しい無償修理プログラムやリコールは出ていません。",
-      "detail": "Apple公式のサービスプログラム一覧に変更はありません（2026/12/18確認）。なお、最後に残っていたフランス語・ドイツ語版のAppleサポートコミュニティは本日12/18で終了します。",
+      "detail": "日本向けのサービスプログラム一覧や修理料金の変更、日本国内での部品不足・配送修理の遅延・ジーニアスバー予約の大きな異変は、この24時間確認されていません。",
       "links": [
         {
-          "label": "Apple公式",
+          "label": "Apple修理プログラム一覧",
           "href": "https://support.apple.com/ja-jp/service-programs"
         }
       ]
@@ -91,10 +69,22 @@
   ],
   "issues": [
     {
-      "tag": "更新",
-      "short": "27.3後の電池減り・発熱",
-      "headline": "iOS 27.3にしたら電池がすごく減る・熱い（ユーザーの報告、Xで継続）",
-      "detail": "配信から数日たっても、Xでは「電池の減りが心配で27.3に上げるのを迷っている」「入れて直後は裏でデータ整理をするので減りやすい」といった声が続いています。Appleは公式な不具合とは認めていません。",
+      "tag": "🆕",
+      "short": "27.3でショートカット不具合",
+      "headline": "iPadOS 27.3で「ショートカット」アプリの操作に支障との声（ユーザーの報告、Xで1件）",
+      "detail": "日本のX上で「27.3に更新してからiPadのショートカットアプリがまともに操作できなくなった」との投稿が出ています（現時点では少数報告）。Appleは公式に認めていません。",
+      "note": "アプリの再起動や本体再起動、iCloud同期を確認したうえでショートカットアプリの再インストールを案内。本体の故障ではありません。",
+      "links": [
+        {
+          "label": "X",
+          "href": "https://x.com/autowalk/status/2133902522914165180"
+        }
+      ]
+    },
+    {
+      "short": "27.3で電池消費・発熱",
+      "headline": "iOS 27.3にしたら電池がすごく減る・熱い（ユーザーの報告、継続）",
+      "detail": "配信直後からXなどで報告が続いていますが、大規模な広がりやAppleの公式認定は出ていません。更新直後は裏でデータ整理をするため電池が減りやすくなります。",
       "note": "まず数日〜1週間様子見を案内。80%で止まるなら「設定」→「バッテリー」→「充電」で充電上限を確認。1週間たっても減りが早ければ「バッテリーの状態」を見て診断へ。",
       "links": [
         {
@@ -108,11 +98,10 @@
       ]
     },
     {
-      "tag": "更新",
-      "short": "日本語キーボードの再変換",
-      "headline": "iOS 27.3で日本語キーボードの「再変換」がうまくいかない（ユーザーの報告、Xで新たに報告あり）",
-      "detail": "「変換ミスした文字を選び直して別の変換に直せない」「横画面のキーボード不具合が27.3でも直らない」といった投稿が引き続き出ています。Appleは何も発表していません。",
-      "note": "再起動→「設定」→「一般」→「キーボード」で日本語キーボードを削除して追加し直す。改善しなければiOS 27.3.1での修正待ちを案内。",
+      "short": "27.3で日本語再変換エラー",
+      "headline": "iOS 27.3で日本語キーボードの「再変換」がうまくいかない（ユーザーの報告、継続）",
+      "detail": "変換ミスした文字を選び直せない、横画面キーボードの不具合が直らないといった声がXで続いています（少数〜中規模）。Appleは何も発表していません。",
+      "note": "再起動→「設定」→「一般」→「キーボード」で日本語キーボードを削除して追加し直す。改善しなければテスト中のiOS 27.3.1での修正待ちを案内。",
       "links": [
         {
           "label": "X",
@@ -121,19 +110,23 @@
       ]
     },
     {
-      "short": "ドコモメール返信不能（27.3で修正）",
-      "headline": "ドコモメールで返信・転送が送れない不具合（iOS 27〜27.2.1）→ iOS 27.3で修正済み、ニュースで拡散中",
-      "detail": "CNET JapanやYahoo!ニュースでも取り上げられ、気づいたお客様の問い合わせが増える可能性があります。",
+      "short": "ドコモメール送信不可は27.3で解決",
+      "headline": "ドコモメールで返信・転送が送れない不具合（iOS 27〜27.2.1）→ iOS 27.3で修正済み",
+      "detail": "9月から続いていた不具合ですが、iOS 27.3で直ったことがニュースやXで引き続き共有されています。",
       "note": "本体の故障ではないため、「設定」→「一般」→「ソフトウェアアップデート」からiOS 27.3への更新を案内できます。",
       "links": [
         {
           "label": "SBAPP",
           "href": "https://sbapp.net/appnews/iphone/ios27/docomo-mail-reply-190588"
+        },
+        {
+          "label": "X",
+          "href": "https://x.com/digikotsu/status/2133759165478666559"
         }
       ]
     },
     {
-      "short": "圏外・eSIMが切れる",
+      "short": "eSIM圏外・通信切れ",
       "headline": "モバイル通信が消える、eSIMが切れて「圏外」になる（iPhone 15〜17、iOS 27.2〜27.2.1）→ 変わりなし",
       "detail": "10人以上の読者が確認済み。Appleは認めておらず、27.3で直ったかは不明です。",
       "note": "再起動→機内モードのオン・オフ→「設定」→「モバイル通信」で回線がオンか確認→「設定」→「一般」→「転送またはiPhoneをリセット」→「リセット」→「ネットワーク設定をリセット」（データは消えない、Wi-Fiのパスワードは消える）。それでもダメなら修理前にキャリア側も確認。",
@@ -145,7 +138,7 @@
       ]
     },
     {
-      "short": "画面が反応しない",
+      "short": "画面タッチ無反応",
       "headline": "画面をさわっても反応しない（音量ボタンは効く）（iOS 27.0.1〜27.2.1）→ 変わりなし",
       "detail": "報告は約100人。Appleはまだ認めていません。",
       "note": "強制再起動（音量上→音量下→サイドボタン長押し）→ケースとフィルムを外す→「設定」→「アクセシビリティ」→「タッチ」でAssistiveTouchと「タッチ調整」をオフ。再起動直後から反応しないなら本体の故障を疑う。",
@@ -157,21 +150,10 @@
       ]
     },
     {
-      "short": "Wi-Fi・5Gでアプリが読めない",
+      "short": "Wi-Fi読み込み不可・5G遅延",
       "headline": "Wi-Fiにつながっているのにアプリが読み込めない、5Gが遅い、Wi-Fi通話が使えない → 変わりなし",
       "detail": "iPhone 15〜17など。Appleはまだ認めていません。",
       "note": "機内モードのオン・オフ→VPNとiCloudプライベートリレーを一時オフ→Wi-Fi名の横のⓘで「IPアドレスのトラッキングを制限」をオフ→最後に「ネットワーク設定をリセット」。",
-      "links": [
-        {
-          "label": "TBTL",
-          "href": "https://www.techbetweenthelines.com/ios-27-problems-and-fixes/"
-        }
-      ]
-    },
-    {
-      "short": "その他の続いている不具合",
-      "headline": "メッセージで写真が送れない、着信音が鳴らない、更新が「後でやり直してください」で失敗、iPhone Duoの電池の減り → 変わりなし",
-      "detail": "どれもiOS 27.3の公式な修正一覧には出てきません。",
       "links": [
         {
           "label": "TBTL",
@@ -182,12 +164,12 @@
   ],
   "status": [
     {
-      "short": "Appleのサービスはすべて正常",
-      "headline": "Appleのサービスはすべて正常です。",
-      "detail": "66のサービスすべてに障害やメンテナンスの記録はありません（2026/12/18 8時台・日本時間確認）。",
+      "short": "全66サービス正常稼働",
+      "headline": "Appleのサービスはすべて正常です",
+      "detail": "日本向けのAppleシステム状況ページ（全66サービス）を確認したところ、現在発生中の障害・メンテナンスや過去24時間の大きな障害はありません。",
       "links": [
         {
-          "label": "Appleシステム状況",
+          "label": "Apple システム状況",
           "href": "https://www.apple.com/jp/support/systemstatus/"
         }
       ]
@@ -195,50 +177,41 @@
   ],
   "official": [
     {
-      "tag": "🆕",
-      "short": "新製品・一般向けOSの新配信なし",
-      "headline": "この24時間、新製品の発表や一般向けの新しいOS配信はありませんでした。",
-      "detail": "最新の一般向けOSは引き続きiOS 27.3・macOS Golden Gate 27.3です。Apple NewsroomではMLSカップ2026の生中継案内のみ公開されました。",
+      "short": "新製品・新OS配信なし",
+      "headline": "この24時間、新製品の発表や一般向けの新しいOS・ファームウェア配信はありませんでした。",
+      "detail": "iOS・iPadOS・macOS・watchOS・visionOS・tvOSの一般向け最新は27.3のまま、お試し版（ベータ）も27.4ベータ1のまま動きはありません。AirPodsのファームウェアやLogic Pro・GarageBandの更新もありませんでした。",
       "links": [
         {
-          "label": "Apple Newsroom",
+          "label": "Apple Newsroom（日本）",
           "href": "https://www.apple.com/jp/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/"
+        },
+        {
+          "label": "Apple Developer Releases",
+          "href": "https://developer.apple.com/news/releases/"
         }
       ]
     },
     {
       "tag": "🆕",
-      "short": "iOS 27.4などパブリックベータ1",
-      "headline": "iOS 27.4・macOS 27.4などの一般向けお試し版（パブリックベータ1）が配信開始",
-      "detail": "開発者向けに続いて一般登録者も試せるようになりました。Safariで写真やファイルから直接画像検索できる機能などが入る小規模な更新です。あわせて古いMac向けの「macOS Sequoia 15.8.5」「macOS Tahoe 26.7.5」の最終候補版（RC・セキュリティ修正）も出ています。",
+      "short": "Apple Musicカラオケ邦楽対応",
+      "headline": "Apple Musicの新カラオケ機能「Selfie Sing」、YOASOBIなど邦楽の一部にも対応を確認",
+      "detail": "iOS 27.3で追加された、歌詞を見ながら歌う自分の姿を録画し、歌声にエフェクトをかけて共有できる新機能（iPhone 16 Pro／16 Pro Max、iPhone 17以降対応）。専用プレイリストは洋楽中心ですが、国内の実機検証でYOASOBI「アイドル」、HANA「Drop」、ちゃんみな「SAD SONG」なども使えることが分かりました。",
       "links": [
         {
-          "label": "MacRumors",
-          "href": "https://www.macrumors.com/2026/12/17/apple-seeds-first-ios-27-4-public-beta/"
-        },
+          "label": "iPhone Mania",
+          "href": "https://iphone-mania.jp/ios-610465/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "iOS 27.4の新機能手がかり",
+      "headline": "iOS 27.4の内部コードからiPhone Duoの高速パスワード自動入力やHomePod（第2世代）のSiri AI対応準備が判明",
+      "detail": "配信中のiOS 27.4ベータ1の内部コードから、iPhone Duoでパスワード候補が出たらすぐTouch IDで認証できる時短機能や、HomePod（第2世代）でもSiri AIを使えるようにする準備が進んでいることが見つかりました。",
+      "links": [
         {
           "label": "9to5Mac",
-          "href": "https://9to5mac.com/2026/12/17/first-macos-sequoia-15-8-5-and-macos-tahoe-26-7-5-rcs-rolling-out/"
-        },
-        {
-          "label": "gori.me",
-          "href": "https://gori.me/ios/ios-news/173975"
-        }
-      ]
-    },
-    {
-      "tag": "🆕",
-      "short": "Apple Sports更新・Safariお試し版",
-      "headline": "Apple Sportsアプリが4.7に更新（試合会場の天気をリアルタイム表示）、Safari Technology Preview 259も配信",
-      "detail": "Apple Sportsでは気温・風速・雨などをリアルタイムで確認できるようになりました（日本未提供）。このほか、メキシコでAirPods Proの補聴器機能も始まっています。",
-      "links": [
-        {
-          "label": "MacRumors（Sports）",
-          "href": "https://www.macrumors.com/2026/12/17/apple-sports-app-updated-with-these-new-features/"
-        },
-        {
-          "label": "MacRumors（Safari）",
-          "href": "https://www.macrumors.com/2026/12/17/apple-releases-safari-technology-preview-259/"
+          "href": "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/"
         }
       ]
     }
@@ -246,147 +219,151 @@
   "buzz": [
     {
       "tag": "🆕",
-      "short": "iPhone Duo、年間最優秀スマホに",
-      "headline": "人気YouTuber・MKBHDが「今年の最優秀スマホ」にiPhone Duoを選出、日本でも翌日配送に",
-      "detail": "折りたたみ部門の1位はGalaxy Z Fold 8だったものの、全体の「Phone of the Year」にiPhone Duoが選ばれ賛否両論で話題に。なお国内でもApple Storeの当日受取や翌日配送が増え、発売当初の品薄が解消してきています。",
+      "short": "特許賠償170億円→約300円に",
+      "headline": "Appleへの特許賠償金「1億1070万ドル（約170億円）」が裁判所の判断で「わずか2ドル（約300円）」に減額",
+      "detail": "2025年にスペイン企業TOT Power Controlとの3G無線チップ特許訴訟で命じられていた約1億1070万ドルの賠償について、米裁判官が「元の算定は推測に基づく」として賠償額を2ドルに大幅減額しました。海外のAppleファンの間で話題になっています。",
       "links": [
         {
-          "label": "9to5Mac",
-          "href": "https://9to5mac.com/2026/12/17/iphone-duo-takes-home-mkbhds-phone-of-the-year-award/"
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/18/apple-ordered-to-pay-2-dollars-in-legal-dispute/"
         },
         {
-          "label": "iPhone Mania",
-          "href": "https://iphone-mania.jp/iphone18-610339/"
-        }
-      ]
-    },
-    {
-      "tag": "🆕",
-      "short": "カメラ緑ランプなしで盗撮できた穴",
-      "headline": "「緑のランプを光らせずにカメラをのぞけた」iPhoneのセキュリティの穴の詳細が公開（iOS 27.2で修正済み）",
-      "detail": "本来カメラ使用中に画面右上に出る緑色の目印を光らせずに映像を見られた問題（CVE-2026-86990）の研究内容が公開されました。すでにiOS 27.2以降でふさがれているため、最新OSにしていれば安心です。",
-      "links": [
-        {
-          "label": "AppleInsider",
-          "href": "https://appleinsider.com/articles/26/12/17/patched-iphone-flaw-let-apps-access-the-camera-without-the-privacy-indicator"
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/18/apple-now-owes-just-2-rather-than-110-7-million-in-patent-dispute/"
         }
       ]
     },
     {
       "tag": "【噂】",
-      "short": "iPhone 20にセラミック・チタン案",
-      "headline": "20周年記念の「iPhone 20」はセラミック部品やチタン＋ガラスのデザインをテスト中とのリーク",
-      "detail": "中国SNSのリーク情報によると、試作機でセラミック部品が使われており、Pro系はチタンを使った新デザインを検討しているとのこと。まだ噂の段階です。",
+      "short": "カメラ付きAirPods Ultraの噂",
+      "headline": "カメラ搭載「AirPods Pro 4／Ultra」は2027年後半登場？本体上部にカメラ配置のイメージ動画が公開",
+      "detail": "リーカーのジョン・プロッサー氏が、次世代H3チップと赤外線カメラを搭載すると噂される新型AirPodsのイメージ動画を公開しました。カメラは棒の部分（ステム）ではなくイヤホン本体の上部に付くとの予想です。",
+      "links": [
+        {
+          "label": "iPhone Mania",
+          "href": "https://iphone-mania.jp/airpods-610494/"
+        }
+      ]
+    },
+    {
+      "tag": "【噂】",
+      "short": "iPhone Air 2は2眼で少し厚く？",
+      "headline": "次期「iPhone Air 2」は2眼カメラ搭載のかわりに少し厚くなる？ダミー模型が流出",
+      "detail": "薄型モデルの後継とされる「iPhone Air 2」の実寸見本とされる画像が出回り、カメラを2つに増やすかわりに初代よりわずかに厚みが増す可能性が報じられています。",
       "links": [
         {
           "label": "AppleInsider",
-          "href": "https://appleinsider.com/articles/26/12/17/apples-iphone-20-could-bring-ceramic-components-and-a-titanium-redesign"
+          "href": "https://appleinsider.com/articles/26/12/18/iphone-air-2-will-gain-dual-cameras-at-the-cost-of-becoming-thicker"
+        },
+        {
+          "label": "iPhone Mania",
+          "href": "https://iphone-mania.jp/iphone-air-610400/"
         }
       ]
     },
     {
       "tag": "🆕",
-      "short": "2026年に販売終了したApple製品",
-      "headline": "「2026年に販売終了した主なApple製品」まとめが話題、Mac Proは20年の歴史に幕",
-      "detail": "MacRumorsやgori.meが今年の販売終了製品を振り返る記事を公開し、SNSで注目を集めています。",
+      "short": "CarPlayでAIアプリ対応拡大",
+      "headline": "Apple CarPlayで「Grok Bot」などのAIチャットアプリ対応が拡大",
+      "detail": "Apple Watchに続き、車載画面のCarPlayでもGrok BotなどのAIチャットアプリが使えるようになったと海外Appleメディアが伝えています。",
       "links": [
         {
-          "label": "MacRumors",
-          "href": "https://www.macrumors.com/2026/12/17/six-apple-products-discontinued-this-year/"
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/18/grok-bot-apple-carplay/"
         },
         {
-          "label": "gori.me",
-          "href": "https://gori.me/iphone/173977"
+          "label": "AppleInsider",
+          "href": "https://appleinsider.com/articles/26/12/18/apple-carplay-users-can-now-put-grok-bot-to-work"
         }
       ]
     }
   ],
   "world": [
     {
-      "short": "米議会、エプスタイン文書公開法を成立",
-      "headline": "米議会、トランプ氏の拒否権を覆しエプスタイン関連文書の公開法を成立",
-      "detail": "米上下両院が圧倒的多数（下院415対5、上院98対1）で大統領の拒否権を覆し、故ジェフリー・エプスタイン氏に関する追加文書の公開を政権に求める法案が成立しました。第2次トランプ政権で拒否権が覆されたのは初めてです。",
+      "short": "日銀、今年3回目利上げで1.5%に",
+      "headline": "日銀、今年3回目の利上げで金利を1.5%に引き上げ",
+      "detail": "日本銀行は基準となる金利を1.25%から1.5%に引き上げました。年3回の利上げは1989年以来37年ぶりで、物価高を抑える狙いがあり、低金利の円を使ってきた世界の投資マネーへの影響も注目されています。",
       "links": [
         {
           "label": "BBC",
-          "href": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
+          "href": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo"
         }
       ]
     },
     {
-      "short": "EU、TikTokに過去最大の制裁金",
-      "headline": "EU、TikTokに過去最大の19.1億ユーロの制裁金",
-      "detail": "欧州連合（EU）の欧州委員会が、無限スクロールなど依存を招く機能の削除を命じ、IT大手規制法の下で過去最大となる19.1億ユーロの制裁金を科しました。TikTok側は決定に強く反発し、不服を申し立てる方針です。",
+      "short": "ウクライナ、クリミア橋を再び攻撃",
+      "headline": "ウクライナ、クリミアとロシアを結ぶ橋を再び攻撃",
+      "detail": "ロシア側によると、ウクライナが無人機でクリミア橋を再び攻撃し、鉄道が一時止まったがその後再開しました。ロシア側は大きな被害やけが人は出ていないとしていますが、先月にも道路部分が壊されたばかりでした。",
       "links": [
         {
           "label": "BBC",
-          "href": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
+          "href": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
         }
       ]
     },
     {
-      "short": "インドとEU、貿易協定に署名",
-      "headline": "インドとEU、約20年越しの貿易協定に署名",
-      "detail": "インドとEUがブリュッセルで貿易協定に正式署名しました。米国の関税政策や中国への供給網の偏りで世界の貿易環境が揺れる中、二大経済圏が結びつきを強めます。",
+      "short": "仮想通貨盗難90億ドル超で最悪",
+      "headline": "2026年の仮想通貨の盗難額が90億ドル超で過去最悪に",
+      "detail": "暗号資産（仮想通貨）の盗難被害が2026年は前年の2倍超となる少なくとも90億ドルに達し、過去最悪となったと調査会社が発表しました。10月に取引所バイナンスから63億ドルが奪われた事件などが大きく、北朝鮮に関係するハッカーが80億ドル近くに関わったとみられています。",
       "links": [
         {
           "label": "BBC",
-          "href": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do"
+          "href": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o"
         }
       ]
     },
     {
-      "short": "米議会、中国車販売を2042年まで禁止",
-      "headline": "米議会、中国車の販売を2042年まで禁じる法案を可決",
-      "detail": "中国製の自動車や関連技術の輸入・製造・販売を少なくとも2042年まで禁止する法案が与野党の支持で可決され、トランプ大統領に送付されました。高関税で中国車は実質すでに締め出されており、象徴的な一手となります。",
+      "short": "米国、約70年ぶりに人口流出超過",
+      "headline": "米国、約70年ぶりに人口が「出ていく人の方が多い」状態に",
+      "detail": "米国勢調査局は、2026年7月までの1年間で、米国に移り住んだ人の数が国外へ移住した人を下回り、約70年ぶりに流出超過になったと発表しました。背景には移民を制限する政策があると報じられています。",
       "links": [
         {
-          "label": "BBC",
-          "href": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko"
+          "label": "NHK",
+          "href": "https://news.web.nhk/newsweb/na/nd-20261218de93768"
         }
       ]
     },
     {
-      "short": "比上院、ドゥテルテ副大統領を罷免",
-      "headline": "フィリピン上院、ドゥテルテ副大統領を罷免・公職追放",
-      "detail": "フィリピン上院が、出所不明の資産を築いたとしてサラ・ドゥテルテ副大統領の罷免と今後の公職禁止を決めました。議会の弾劾裁判による副大統領の罷免は同国初で、2028年の大統領選へ大きな打撃となります。",
+      "short": "独、極右AfD禁止の検討委を設置へ",
+      "headline": "ドイツ、極右政党AfDの禁止を検討する委員会を設置へ",
+      "detail": "ドイツの連邦参議院（上院）は、反移民を掲げる極右政党「ドイツのための選択肢（AfD）」を法的に禁止できるか調べる委員会の設置を、16州中12州の賛成で決めました。東部ザクセン・アンハルト州でAfDが州政権を握ったことを受けた動きで、2027年11月1日までに結論をまとめます。",
       "links": [
         {
           "label": "BBC",
-          "href": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o"
+          "href": "https://www.bbc.co.uk/news/articles/cm7022219kl4o"
         }
       ]
     },
     {
-      "short": "米商務長官、半導体密輸で辞任要求に反論",
-      "headline": "米商務長官、Nvidia半導体チップの中国密輸問題で辞任要求に反論",
-      "detail": "ラトニック米商務長官が上院の公聴会で3時間超にわたり追及を受け、先端AIチップの中国密輸をめぐる責任論や辞任要求を否定しました。密輸の存在は認めつつ、抜け穴対策を進めたと主張しました。",
+      "short": "米アンソロピック、AIの生物発見候補を公開",
+      "headline": "米アンソロピック、AIが見つけた生物学の発見候補を公開",
+      "detail": "米AI企業アンソロピックは、自社のAI「Claude」に公開されている遺伝子データを2カ月間調べさせて見つけた数百件の発見候補を公開しました。医療研究などに役立つ可能性があり、検証する科学者向けに最大1億ドルの研究助成金も用意しますが、誤りが含まれる可能性もあるとしています。",
       "links": [
         {
           "label": "BBC",
-          "href": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o"
+          "href": "https://www.bbc.co.uk/news/articles/cq8e00j065nro"
         }
       ]
     },
     {
-      "short": "ゼレンスキー氏、トランプ氏発言に反発",
-      "headline": "ゼレンスキー氏、トランプ氏の「和平を望んでいない」発言に反発",
-      "detail": "ウクライナのゼレンスキー大統領は、トランプ大統領が「ロシアは合意を望んでいるがウクライナは違う」と述べたことに対し「ナンセンスだ」と批判し、ロシア側に立っていると反発しました。",
+      "short": "米メタ、英国SNS安全規制の裁判で敗訴",
+      "headline": "米メタ、英国のSNS安全規制をめぐる裁判で敗訴",
+      "detail": "英国のオンライン安全法に違反した企業に「世界売上高の最大10%または1800万ポンド」の罰金を科せる仕組みをめぐり、米メタが重すぎると訴えていた裁判で、英高等法院がメタ側の訴えを退けました。英国の規制当局が世界の売上をもとに罰金や運営費を決める権限が認められました。",
       "links": [
         {
           "label": "BBC",
-          "href": "https://www.bbc.co.uk/news/articles/ckj0552m0816o"
+          "href": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo"
         }
       ]
     },
     {
-      "short": "英中銀、金利据え置きも2月利上げ含み",
-      "headline": "英中央銀行、金利を4%に据え置きも2月の利上げに含み",
-      "detail": "イングランド銀行は5対4の僅差で基準となる金利を4%に据え置きました。11月の物価上昇率が3.6%と高止まりする中、早ければ2月の利上げもあり得ると警告しています。",
+      "short": "プーチン氏、兵士定員を今年5回目増",
+      "headline": "プーチン大統領、ロシア軍の兵士定員を今年5回目の引き上げ",
+      "detail": "ロシアのプーチン大統領は18日、軍の兵士の定員を約2000人増やして155万2700人とする大統領令に署名しました。兵士定員の引き上げは今年に入って5回目となります。",
       "links": [
         {
-          "label": "BBC",
-          "href": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o"
+          "label": "NHK",
+          "href": "https://news.web.nhk/newsweb/na/nd-20261219de94144"
         }
       ]
     }
@@ -394,15 +371,15 @@
   "topPicks": [
     {
       "target": "repair-0",
-      "label": "iPhone XS Maxと6s Plusが修理対象外に"
-    },
-    {
-      "target": "repair-2",
-      "label": "AppleがiOS 27.3.1のテスト開始"
+      "label": "新ヘルスケアは15 Pro以降が必要"
     },
     {
       "target": "repair-1",
-      "label": "新iPad miniの分解で修理しやすさ改善"
+      "label": "iOS 27.3でプライベートリレー漏れ報告"
+    },
+    {
+      "target": "official-1",
+      "label": "Apple Music新カラオケが邦楽対応"
     }
   ]
 }
