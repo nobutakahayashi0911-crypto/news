@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 1,
+  "edition": {
+    "date": "2026-12-17",
+    "time": "08:20",
+    "label": "2026年12月17日（木）8時台（日本時間）の版。毎朝このページを新しくします。",
+    "updatedAt": "2026-12-17T08:20:00+09:00"
+  },
+  "point": [
+    {
+      "text": "大きな新製品やOSの新しい配信はなし。iOS 27.3で「ドコモメールの返信が送れない」不具合が直ったとドコモが発表したので、ドコモメールで困っている人には27.3への更新を案内できます。iPhone Duoの「開いたら内側の画面が割れた」話がエハラマサヒロさんの投稿で話題になっていて、窓口の相談が増えそうです。サービスはすべて正常です。"
+    }
+  ],
+  "repair": [
+    {
+      "tag": "🆕",
+      "important": true,
+      "short": "ドコモメールの不具合、27.3で解消",
+      "headline": "iOS 27〜27.2.1で起きていた「ドコモメールの返信・転送が送れない」不具合が、iOS 27.3で直りました（ドコモが発表）。",
+      "detail": "返信・転送が送信エラーになる、送信中のまま残る、添付が送れない、下書きが消えるなどの症状。9月のiOS 27から続いていました。",
+      "note": "ドコモメールの送信エラーで来たら、まずiOS 27.3に更新を案内。回避のために「メッセージR/S」をオフにしていた人は、更新後に「設定」→メールのアカウントでオンに戻すよう伝える。",
+      "links": [
+        {
+          "label": "SBAPP",
+          "href": "https://sbapp.net/appnews/iphone/ios27/docomo-mail-reply-190588"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "important": true,
+      "short": "Duoの内側画面割れが日本でも話題に",
+      "headline": "エハラマサヒロさんが「iPhone Duoを開いた瞬間に内側の画面が割れた（設定前）」とXに投稿し、ニュースに。",
+      "detail": "折り目付近のヒビ。Appleは以前から内側の画面の「問題」を認め、該当者に連絡するよう案内しています（海外報道）。Xでは「店で5時間待って結局交換になった」というユーザーの声も。Duoの修理部品不足の報道は続いていて、新しい公式情報はありません。",
+      "note": "芸能人の話題で「自分のDuoも大丈夫？」の来店が増えそう。折り目のヒビは落下などの跡がないか確認のうえ、修理か交換かを早めに判断すると待ち時間を減らせる。",
+      "links": [
+        {
+          "label": "日刊スポーツ",
+          "href": "https://www.nikkansports.com/entertainment/news/202612160000431.html"
+        },
+        {
+          "label": "The Verge（英語）",
+          "href": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs"
+        },
+        {
+          "label": "iPhone Mania",
+          "href": "https://iphone-mania.jp/iphone18-609545/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "Appleのサポートコミュニティが完全終了へ",
+      "headline": "Appleのユーザー同士の質問掲示板（サポートコミュニティ）が、最後に残ったフランス語・ドイツ語版も12/18で終わります。",
+      "detail": "英語ほかの言語版は先月すでに終了。discussions.apple.comを開くとAppleのサポートページに移ります。",
+      "note": "ネットで解決策を探せる場所が減るので、電話・チャット・来店の相談が増えるかも。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/16/final-apple-support-community-shutdowns/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "新Apple TV 4Kの一部に音の不具合",
+      "headline": "新しいApple TV 4Kの一部で、テレビにつないだゲーム機などの音がHomePodから出ない不具合。AppleInsiderは本体の故障とみています。",
+      "detail": "eARC（テレビの音をHomePodなどに送る機能）で、Apple TV以外の入力の音が出ない。メニュー操作音が出ない・まとめて鳴る、「このコンテンツは利用できません」が出るなども目安。数は少ないそうです。Appleはコメントしていません。",
+      "note": "症状が同じなら設定より本体の不良を疑い、交換の相談へ。",
+      "links": [
+        {
+          "label": "AppleInsider",
+          "href": "https://appleinsider.com/articles/26/12/16/some-apple-tv-4k-models-have-an-earc-breaking-hardware-defect"
+        }
+      ]
+    },
+    {
+      "short": "修理プログラム・料金の変更なし",
+      "headline": "新しい無償修理プログラムやリコールは出ていません。",
+      "detail": "修理代やAppleCareの変更も見当たりません（12/17朝に確認）。",
+      "links": [
+        {
+          "label": "Apple 修理サービスプログラム",
+          "href": "https://support.apple.com/ja-jp/service-programs"
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "tag": "更新",
+      "short": "27.3後の電池減り・発熱",
+      "headline": "iOS 27.3にしたら電池がすごく減る・熱い（ユーザーの報告、Xで増加中）",
+      "detail": "主に夜の間の減りと本体の温かさ。更新後にiPhoneが裏で写真やSiri AI用のデータを整理するためと言われ、「4日以上かかることも、1週間は様子見」という声。逆に「待機中の減りがほぼゼロに改善」という報告もあります。",
+      "note": "まず数日〜1週間様子見を案内。80%で止まるなら「設定」→「バッテリー」→「充電」で充電上限を確認。1週間たっても減りが早ければ「バッテリーの状態」を見て診断へ。",
+      "links": [
+        {
+          "label": "X（英語）",
+          "href": "https://x.com/i/status/2133237187957449073"
+        },
+        {
+          "label": "X（日本語）",
+          "href": "https://x.com/i/status/2133306180839645289"
+        }
+      ]
+    },
+    {
+      "short": "日本語キーボードの再変換",
+      "headline": "iOS 27.3で日本語キーボードの「再変換」がうまくいかない（ユーザーの報告、X数件）→ 変わりなし",
+      "detail": "Appleは何も言っていません。",
+      "note": "再起動→「設定」→「一般」→「キーボード」でキーボードを削除して追加し直す。",
+      "links": [
+        {
+          "label": "X",
+          "href": "https://x.com/i/status/2133260404453437588"
+        }
+      ]
+    },
+    {
+      "short": "圏外・eSIMが切れる",
+      "headline": "モバイル通信が消える、eSIMが切れて「圏外」になる（iPhone 15〜17、iOS 27.2〜27.2.1）→ 変わりなし",
+      "detail": "10人以上の読者が確認済み。Appleは認めておらず、27.3で直ったかは不明です。",
+      "note": "再起動→機内モードのオン・オフ→「設定」→「モバイル通信」で回線がオンか確認→「ネットワーク設定をリセット」（データは消えない、Wi-Fiのパスワードは消える）。それでもダメなら修理前にキャリア側も確認。",
+      "links": [
+        {
+          "label": "TBTL",
+          "href": "https://www.techbetweenthelines.com/cellular-service-drops-after-ios-2721/"
+        }
+      ]
+    },
+    {
+      "short": "画面が反応しない",
+      "headline": "画面をさわっても反応しない（音量ボタンは効く）（iOS 27.0.1〜27.2.1）→ 変わりなし",
+      "detail": "報告は約100人。Appleはまだ認めていません。",
+      "note": "強制再起動（音量上→音量下→サイドボタン長押し）→ケースとフィルムを外す→「設定」→「アクセシビリティ」→「タッチ」でAssistiveTouchと「タッチ調整」をオフ。再起動直後から反応しないなら本体の故障を疑う。",
+      "links": [
+        {
+          "label": "TBTL",
+          "href": "https://www.techbetweenthelines.com/touchscreen-unresponsive-after-ios-27-update/"
+        }
+      ]
+    },
+    {
+      "short": "Wi-Fi・5Gでアプリが読めない",
+      "headline": "Wi-Fiにつながっているのにアプリが読み込めない、5Gが遅い、Wi-Fi通話が使えない → 変わりなし",
+      "detail": "iPhone 15〜17など。Appleはまだ認めていません。",
+      "note": "機内モードのオン・オフ→VPNとiCloudプライベートリレーを一時オフ→Wi-Fi名の横のⓘで「IPアドレスのトラッキングを制限」をオフ→最後に「ネットワーク設定をリセット」。",
+      "links": [
+        {
+          "label": "TBTL",
+          "href": "https://www.techbetweenthelines.com/ios-27-problems-and-fixes/"
+        }
+      ]
+    },
+    {
+      "short": "その他の続いている不具合",
+      "headline": "メッセージで写真が送れない、着信音が鳴らない、更新が「後でやり直してください」で失敗、iPhone Duoの電池の減り → 変わりなし",
+      "detail": "どれもiOS 27.3のリリースノートには出てきません。",
+      "links": [
+        {
+          "label": "TBTL",
+          "href": "https://www.techbetweenthelines.com/ios-27-problems-and-fixes/"
+        }
+      ]
+    }
+  ],
+  "status": [
+    {
+      "short": "サービスはすべて正常",
+      "headline": "Appleのサービスはすべて正常です。",
+      "detail": "今起きている障害や作業はありません（12/17 8時台・日本時間に確認）。",
+      "links": [
+        {
+          "label": "Apple システム状況",
+          "href": "https://www.apple.com/jp/support/systemstatus/"
+        }
+      ]
+    }
+  ],
+  "official": [
+    {
+      "tag": "🆕",
+      "short": "新しいOS配信・新製品はなし",
+      "headline": "この24時間、新しいOSの配信や新製品の発表はありませんでした。",
+      "detail": "最新は12/15に出たiOS 27.3です（セキュリティの穴を137件修正、更新がおすすめ）。",
+      "links": [
+        {
+          "label": "Apple セキュリティアップデート",
+          "href": "https://support.apple.com/ja-jp/100100"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "古いMacの更新、穴200件超を修正",
+      "headline": "12/15に出た古いMac向けの更新（macOS Tahoe 26.7.4・Sequoia 15.8.4）は、セキュリティの穴を200件以上ふさいでいたと判明。",
+      "detail": "最新のmacOSが入らないIntel搭載のMacの人には特に大事な更新です。悪用された報告はありません。",
+      "note": "古いIntel Macの人には、この更新を入れるよう案内を。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/16/apple-fixes-security-vulnerabilities-on-older-macs/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "Beats Solo Budsに新ファームウェア",
+      "headline": "Beats Solo Budsに約2年ぶりの新しいファームウェア（中のソフト、3B326）。",
+      "detail": "中身は非公開。充電中にiPhoneなどの近くに置くと自動で入ります。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/16/beats-solo-buds-firmware-3b326/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "Apple Home Collection発売（米国）",
+      "headline": "AppleとLGが一緒に作ったスマートホーム機器「Apple Home Collection」が、アメリカのApple Storeで発売。新しくスマートロックも。",
+      "detail": "ドアホン・カメラ・温度調節など7製品。Apple製の新製品ではなく、日本での発売は案内されていません。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/16/seven-apple-home-collection-products-now-available-including-smart-lock/"
+        }
+      ]
+    }
+  ],
+  "buzz": [
+    {
+      "short": "Vision Pro、売り切り終了か",
+      "headline": "Vision Proが米国でほぼ買えない状態に。補充の予定もなく「在庫限りで販売終了では」と報道。",
+      "detail": "米国の269店のうち受け取りできるのは3店だけで、それも2月以降。Bloombergの調べで、店員は「もう終わった製品みたい」と話しているそうです。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores/"
+        }
+      ]
+    },
+    {
+      "short": "プライベートリレーの穴、引き続き話題",
+      "headline": "iOS 27.3でiCloudプライベートリレーの「本当の居場所（IPアドレス）が見える」不具合が復活、の話題が日本語でも広がっています。",
+      "detail": "Appleはまだコメントしていません。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/15/icloud-private-relay-privacy-failure-is-back-in-ios-27-3/"
+        }
+      ]
+    },
+    {
+      "short": "Macのカメラで暗証番号を推測する研究",
+      "headline": "MacBookのカメラに映った親指の動きから、AIでiPhoneのパスコードを当てる研究が発表されました。",
+      "detail": "研究段階の話です。人前でパスコードを入れるときは手元を隠すと安心。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/16/ai-model-used-macbook-webcam-to-work-out-iphone-passcodes-from-thumb-movements/"
+        }
+      ]
+    },
+    {
+      "short": "Apple、米国でメモリ生産に大型投資",
+      "headline": "AppleがMicronと組み、未来の通信チップ用のメモリをアメリカで作る約85億ドルの契約。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/"
+        }
+      ]
+    },
+    {
+      "tag": "【噂】",
+      "short": "AirPods Max 3の予想",
+      "headline": "次のAirPods Max 3で期待されていることのまとめ記事が出ました。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/16/airpods-max-3-everything-to-expect/"
+        }
+      ]
+    }
+  ],
+  "world": [
+    {
+      "headline": "G20サミット閉幕、「輸出制限を避けよう」と宣言",
+      "detail": "米マイアミでのG20首脳会議が閉幕。重要な鉱物などの不要な輸出制限を避けるよう呼びかけ、日本の提案で盛り込まれた。AIは安全に使うことも確認。",
+      "links": [
+        {
+          "label": "毎日新聞（共同）",
+          "href": "https://mainichi.jp/english/articles/20261216/p2g/00m/0in/039000c"
+        }
+      ]
+    },
+    {
+      "headline": "高市首相とトランプ大統領が会談",
+      "detail": "G20の合間に約35分会談し、日本の安全保障の方針見直しを説明。ロシアで拘束されている北海道新聞の記者の解放への協力も求めた。",
+      "links": [
+        {
+          "label": "毎日新聞（共同）",
+          "href": "https://mainichi.jp/english/articles/20261216/p2g/00m/0in/006000c"
+        }
+      ]
+    },
+    {
+      "headline": "ロシアとウクライナ、過去最大の捕虜交換",
+      "detail": "ベラルーシで2日間にわたり計2004人を交換。アメリカの特使も立ち会った。トランプ氏はG20後「プーチン氏は合意を望んでいるが、ゼレンスキー氏は違う」と発言。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o"
+        }
+      ]
+    },
+    {
+      "headline": "シリア南部で国連の平和維持部隊4人死亡",
+      "detail": "ゴラン高原でイスラエル軍の砲撃が国連の拠点に当たり、ネパール出身の隊員4人が死亡。イスラエルは「意図しない攻撃」として遺憾の意を示した。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/c6j9mkke711no"
+        }
+      ]
+    },
+    {
+      "headline": "米4州、AI大手を一斉に提訴",
+      "detail": "ケンタッキーなど4州が、OpenAI・Anthropic・Google親会社などを「非常に危険なAI」を作っているとして訴え、外部の監視や被害への責任を求めた。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o"
+        }
+      ]
+    },
+    {
+      "headline": "Google、子どもへのAI押しつけで過去最高10億ドル支払い",
+      "detail": "親の同意なく子どもにAI機能を使わせたとして、米当局と和解。学校向けにAIなしの検索も用意し、親がAI機能を切れるようにする。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cr782p8756ggo"
+        }
+      ]
+    },
+    {
+      "headline": "Nvidiaのフアン氏、議会の非公開の場で新たな告白",
+      "detail": "中国のスパイとされる女性との不倫で一時辞任し、その後復帰したCEOが、外国人との関係がほかにもあったと認めたと報道。AI半導体最大手への視線がさらに厳しくなりそう。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo"
+        }
+      ]
+    },
+    {
+      "headline": "キューバ、クリスマス前に709人を釈放へ",
+      "detail": "アメリカとバチカンの仲介による取り組みの一環で、今年3回目の早期釈放。2021年の反政府デモ参加者も含まれる。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cqvg200n0877o"
+        }
+      ]
+    }
+  ],
+  "topPicks": [
+    {
+      "target": "repair-0",
+      "label": "🆕 ドコモメールが送れない不具合、iOS 27.3で解消"
+    },
+    {
+      "target": "repair-1",
+      "label": "🆕 iPhone Duoの内側画面割れ、日本でも話題に"
+    },
+    {
+      "target": "issues-0",
+      "label": "27.3後の電池減り・発熱の声が増加中"
+    }
+  ]
+}

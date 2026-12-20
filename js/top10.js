@@ -6,10 +6,9 @@ function listSection(id, title, d, open){
   if (d.links && d.links.length) body.push(C.links(d.links));
   return C.fold(id, title, d.items && d.items.length ? d.items.length + "件" : "", body, open);
 }
-C.getJSON("data/top10.json").then(function(d){
-  root.innerHTML = "";
+C.archivePage({kind: "top10", param: "edition", render: function(d, ctx){
   C.readInit("top10|" + d.edition.date + "|" + d.edition.time);
-  C.add(root, [el("h1", {text: "世界トレンドTOP10"}), C.editionShort(d.edition), d.edition.summary ? C.edition(d.edition.summary) : null]);
+  C.add(root, [el("h1", {text: "世界トレンドTOP10"}), C.editionShort(d.edition, ctx.isArchive ? "過去の版" : ""), d.edition.summary ? C.edition(d.edition.summary) : null]);
   // 結論3点 first
   C.add(root, C.sec("top", "結論3点"));
   var ol = el("ol", {class: "picks long"});
@@ -63,5 +62,6 @@ C.getJSON("data/top10.json").then(function(d){
   root.appendChild(C.links(d.trends.links));
   C.chipnav([["top","結論"],["top10","TOP10"],["sectors","セクター"],["disaster","災害・気象"],["market","マーケット"],["future","未来技術"],["fun","おもろい"],["trends","急上昇"]]);
   C.layout(); C.openHash();
-}).catch(function(e){ C.fail(root, e); });
+}
+});
 })();

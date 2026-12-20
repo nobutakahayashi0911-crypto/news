@@ -1,9 +1,8 @@
 (function(){
 var el = C.el, root = document.getElementById("root");
-C.getJSON("data/apple.json").then(function(d){
-  root.innerHTML = "";
+C.archivePage({kind: "apple", param: "date", tools: function(tools, state){ C.issueSearch(tools, state); }, render: function(d, ctx){
   C.readInit("apple|" + d.edition.date + "|" + d.edition.time);
-  C.add(root, [el("h1", {text: "毎朝のまとめ（Apple・修理）"}), C.editionShort(d.edition)]);
+  C.add(root, [el("h1", {text: "毎朝のまとめ（Apple・修理）"}), C.editionShort(d.edition, ctx.isArchive ? "過去の版" : "")]);
   var picked = (d.topPicks || []).map(function(p){ return p.target; });
   // key point first
   (d.point || []).forEach(function(p){ root.appendChild(C.lead(p.heading || "今日のポイント", p.text)); });
@@ -28,5 +27,6 @@ C.getJSON("data/apple.json").then(function(d){
   section("world", "世界のニュース", d.world);
   C.chipnav([["repair","修理"],["issues","窓口の不具合"],["status","サービス"],["official","公式"],["buzz","話題"],["world","世界"]]);
   C.layout(); C.openHash();
-}).catch(function(e){ C.fail(root, e); });
+}
+});
 })();

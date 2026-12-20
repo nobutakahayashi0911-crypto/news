@@ -115,6 +115,9 @@ cd /workspace/news-site
 # JSON の文法チェック（失敗したら push しない）
 for f in data/*.json; do node -e 'JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"))' "$f" || exit 1; done
 
+# 過去アーカイブと不具合検索インデックスを更新（7章。push 前に必ず1行実行）
+python3 scripts/sync_archive.py all
+
 git add -A data img
 git -c user.name="grokbot" -c user.email="nobutakahayashi0911-crypto@users.noreply.github.com" \
     commit -m "update $(date +%Y-%m-%d_%H%M) JST" || echo "変更なし"
@@ -167,3 +170,33 @@ git -c credential.helper='!f() { echo "username=x-access-token"; echo "password=
 - トップページ: TOP10 の1位は大きな写真つきの特集枠、2〜5位は小さな写真つきの行で出る。写真は image が無ければ自動で省かれる。
 - 動き: 押したとき・開くときの動きは 0.2 秒前後だけ（端末の「視差効果を減らす」設定がオンなら無効）。
 - ファイル: css/style.css の先頭の :root に色・フォント・余白の変数がまとまっている。
+
+
+## 7. 過去アーカイブと Apple 不具合検索（2026-12-21 追加）
+
+過去の版を日付で遡って読める機能と、Apple の「窓口に来そうな不具合」を過去分まとめてキーワード検索できる機能を追加した。**data/*.json のスキーマは今まで通り（変更なし・100%後方互換）**。
+
+### 毎回やること（push 前に1行）
+
+- Apple を更新したとき（data/apple.json を書き換えたあと）: `python3 scripts/sync_archive.py apple`
+- TOP10 を更新したとき（data/top10.json を書き換えたあと）: `python3 scripts/sync_archive.py top10`
+- 両方更新したとき: `python3 scripts/sync_archive.py all`
+
+そのあと 3章のとおり `git add -A data img` してコミット・push する（アーカイブは data/ の中なので一緒に追加される）。
+実行し忘れても、ページは最新の data/apple.json / data/top10.json を「最新」として表示する。ただしその版はアーカイブ一覧に残らないので、次の更新時に `python3 scripts/sync_archive.py --backfill-git` を実行すれば git 履歴から取り戻せる。
+
+### スクリプトの動き（scripts/sync_archive.py・Python 3 標準ライブラリのみ）
+
+- `apple`: 現在の data/apple.json を `data/archive/apple/{edition.date}.json` に保存（同じ日の再更新は上書き）。
+- `top10`: 現在の data/top10.json を `data/archive/top10/{edition.date}-{slot}.json` に保存。slot は edition.slot（morning / night）、無ければ時刻が14時より前なら morning。
+- どちらも `data/archive/index.json`（版の一覧・新しい順）と `data/apple-issues-index.json`（不具合検索インデックス）を作り直す。
+- `--backfill-git`: git 履歴にある data/apple.json / data/top10.json の全版を復元する（同じ日・同じ slot は新しいコミットを優先）。
+- 不具合検索インデックスは、連日「→ 変わりなし」などで載る同じ不具合を1件にまとめる（見出しの「→ …」以降や記号を除いた正規化キー、見出しの似ぐあい、short の一致、継続記事の特徴語で判定）。各不具合に最新の状態（headline / detail / note / tag / links）と、初出日・最終掲載日・掲載日一覧を持たせる。
+
+### ページ側の動き
+
+- apple.html / top10.html の上部に「◀ 前の版 ／ 日付・版の選択 ／ 次の版 ▶」。過去の版を表示中は「過去アーカイブ表示中」と「最新に戻る」が出る。
+- URL で直接開ける: `apple.html?date=2026-12-18`、`top10.html?edition=2026-12-19-night`（top10 は `?date=2026-12-19` ならその日の新しいほうの版）。
+- apple.html の検索欄: スペース区切りの AND 検索、全角半角・大文字小文字は区別しない。「バッテリー」と「電池」は同じものとして探す。`apple.html?q=電池` でも開ける。
+- 過去の TOP10 が参照する画像が img/ から消えていても、画像の読み込みに失敗した枠は自動で非表示になる（壊れた画像アイコンは出ない）。
+- ファイル: js/archive.js（アーカイブ切り替えと検索）、css/style.css 末尾の「v3d」以降。CSS / JS の読み込みは `?v=v3d`。フォントは今まで通りシステムフォント（Hiragino Sans など）。
