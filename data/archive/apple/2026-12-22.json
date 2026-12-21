@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "edition": {
+    "date": "2026-12-22",
+    "time": "08:15",
+    "label": "2026年12月22日（火）8時台（日本時間）の版。",
+    "updatedAt": "2026-12-22T08:15:00+09:00"
+  },
+  "point": [
+    {
+      "text": "今朝（日本時間12月22日）、iPhone・iPad・Macなど全Apple製品向けに「iOS 27.3.1」などの緊急セキュリティ更新が配信されました。特定の標的への攻撃に悪用されたおそれがある弱点や、iOS 27.3で再発したプライベートリレーのIPアドレス漏れを修正しているため、今日は早めのアップデートがおすすめです。"
+    }
+  ],
+  "repair": [
+    {
+      "tag": "🆕",
+      "important": true,
+      "short": "iOS 27.3.1配信、更新相談・旧機種対応に注意",
+      "headline": "iOS 27.3.1など全OSの緊急更新が配信開始、古いiPhone/iPad/Macにも同時提供",
+      "detail": "iPhone 11以降のiOS 27.3.1だけでなく、iPhone XS/XR向けのiOS 18.7.13や古いiPad・Mac（macOS 26.7.5 / 15.8.5 / 14.8.10）・Apple Watch向けのセキュリティ更新も一斉に出ました。なお、iOS 27.3で起きていたiCloudプライベートリレー利用時のIPアドレス漏れも27.3.1で直っています。",
+      "note": "「アップデートすべきか」「古い機種だが大丈夫か」という相談が増えそう。バックアップを確認したうえで最新版への更新を案内でき、iOS 27.3のままの不調もまず27.3.1への更新で様子見が可能。",
+      "links": [
+        {
+          "label": "Apple公式（セキュリティリリース一覧）",
+          "href": "https://support.apple.com/ja-jp/100100"
+        },
+        {
+          "label": "Apple公式（iOS 27.3.1詳細）",
+          "href": "https://support.apple.com/ja-jp/150281"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "年末のApple Store修理、当日対応不可の声",
+      "headline": "年末に向けApple Storeでの修理が混み合い、当日直せず数日後案内の声（ユーザーの報告）",
+      "detail": "日本のXで、電源が入らなくなったスマホを予約してApple Storeに持ち込んだところ「当日は直せないため12月25日に再来店」と案内されたとの報告がありました。年末の帰省・連休前で修理予約や部品手配が混み合いやすい時期に入っています。",
+      "note": "電源が入らない症状や部品取り寄せが必要な案件では、年内の仕上がり見込みと再来店・配送修理の日数を早めに共有するとトラブルを防ぎやすい。",
+      "links": [
+        {
+          "label": "X（ユーザーの報告）",
+          "href": "https://x.com/lr8sy/status/2135047575049015393"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "元Apple Store店員7人が独立修理店「ACORE」設立",
+      "headline": "米国初の労組Apple Store閉店を受け、元店員7人が独立修理店「ACORE」を2027年1月開店へ",
+      "detail": "2026年6月に閉店した米メリーランド州Apple Towson Town Centerの元店員7人が、労働者協同組合の修理店「ACORE」を設立すると報じられ日本のXでも話題に。まずは保証切れのiPhone・MacBookの修理から始め、将来的にApple承認の保証内修理も目指す方針です。",
+      "note": "海外ニュースだが、正規修理と独立修理（保証切れ端末の受け皿）をめぐる「修理する権利」の流れとして押さえておきたい話題。",
+      "links": [
+        {
+          "label": "ゴリミー",
+          "href": "https://gori.me/apple/apple-news/174087"
+        },
+        {
+          "label": "X（Baltimore Beat）",
+          "href": "https://x.com/baltbeat/status/2134801209902969230"
+        }
+      ]
+    },
+    {
+      "short": "無償修理プログラム・修理料金の変更なし",
+      "headline": "新しい無償修理プログラム・リコールや修理料金の変更は出ていません",
+      "detail": "今朝時点のApple公式「サービスプログラム」一覧に新規追加や終了・条件変更はなく、AppleCare+や日本向け修理料金の改定も確認されていません。",
+      "note": "従来のサービスプログラム案内や保証料金表のまま対応して問題なし。",
+      "links": [
+        {
+          "label": "Apple公式（サービスプログラム）",
+          "href": "https://support.apple.com/ja-jp/service-programs"
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "tag": "🆕",
+      "important": true,
+      "short": "iOS 27.3のプライベートリレー漏れは27.3.1で修正",
+      "headline": "iOS 27.3でiCloudプライベートリレー使用中にIPアドレスが漏れる不具合 → iOS 27.3.1で修正済み",
+      "detail": "iOS 26.6.1で一度直っていたWebKitの不具合がiOS 27.3で再発し、Xでも話題になっていましたが、今朝配信のiOS 27.3.1で修正されました。なお、先週話題になった「hotd0g」と呼ばれるセキュリティの穴は今回の修正一覧には含まれていません。",
+      "note": "プライベートリレーや安全性について質問されたら、まず「設定」→「一般」→「ソフトウェアアップデート」からiOS 27.3.1への更新を案内。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/"
+        },
+        {
+          "label": "TBTL",
+          "href": "https://www.techbetweenthelines.com/apple-releases-ios-27-3-1/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "iOS 27.3で絵文字変換・横画面キーボードの不具合声",
+      "headline": "iOS 27.3で「一部の絵文字が変換候補に出ない」「横画面キーボードが崩れる」との声（ユーザーの報告、Xで各1件）",
+      "detail": "日本のXで、iOS 27.3更新後に一部の絵文字が変換候補に出ない、横画面キーボードがバグるといった報告がありました（いずれも少数、Apple未公表）。継続中の「文字の再変換ができない」報告と同じくキーボード周りの相談です。",
+      "note": "再起動→「設定」→「一般」→「キーボード」で日本語キーボードを一度削除して追加し直す→「設定」→「一般」→「転送またはiPhoneをリセット」→「リセット」→「キーボードの変換学習をリセット」を試す。まずiOS 27.3.1への更新も案内。",
+      "links": [
+        {
+          "label": "X（絵文字の報告）",
+          "href": "https://x.com/_clu/status/2134967609695351205"
+        },
+        {
+          "label": "X（キーボード周りの報告）",
+          "href": "https://x.com/PEKETTER_TECH/status/2135006471792595329"
+        }
+      ]
+    },
+    {
+      "tag": "更新",
+      "short": "iOS 27.3の電池消費、充電が溜まらない声も",
+      "headline": "iOS 27.3更新後の電池減り、「充電しても溜まらない」声と「持ちが良くなった」声が混在（ユーザーの報告）",
+      "detail": "配信から1週間たっても日本のXで「電池消費が激しく充電が溜まらない」との声が出る一方、「電池持ちが良くなった」との報告も続いています（Apple未公表）。iOS 27.3.1適用直後も一時的に電池消費が増える場合があります。",
+      "note": "「設定」→「バッテリー」でバックグラウンド処理の表示や最大容量、充電ケーブル・アダプタを確認。27.3.1へ更新した場合は数日様子見を案内し、1週間以上異常な減りや充電不良が続くならバッテリー・充電口の診断へ。",
+      "links": [
+        {
+          "label": "X（充電が溜まらない声）",
+          "href": "https://x.com/dekotora4444/status/2135031538043744659"
+        },
+        {
+          "label": "X（持ち改善の声）",
+          "href": "https://x.com/shilin_ray/status/2134955900070924743"
+        }
+      ]
+    },
+    {
+      "tag": "更新",
+      "short": "iOS 27.3更新後に「圏外」になる報告が日本でも",
+      "headline": "モバイル通信が消える・eSIMが切れて「圏外」になる（iOS 27.2〜27.3、ユーザーの報告）",
+      "detail": "海外で10人以上が報告していた症状に加え、昨日も日本のXで「iOS 27.3にしてからアンテナ表示がおかしくなり圏外になった」との報告が出ました（Apple未公表）。",
+      "note": "機内モードを15秒オン→オフ、本体再起動→「設定」→「モバイル通信」で回線がオンか確認→「設定」→「一般」→「転送またはiPhoneをリセット」→「リセット」→「ネットワーク設定をリセット」（データは消えず、Wi-Fiパスワードのみ消去）。27.3.1への更新も確認。",
+      "links": [
+        {
+          "label": "X（日本の報告）",
+          "href": "https://x.com/NEKONEKO7799/status/2134968885019639913"
+        },
+        {
+          "label": "TBTL",
+          "href": "https://www.techbetweenthelines.com/cellular-service-drops-after-ios-2721/"
+        }
+      ]
+    },
+    {
+      "short": "スクリーンタイム／アプリ切り替え画面の不調（継続）",
+      "headline": "iOS 27.3でスクリーンタイムやアプリ切り替え画面がうまく動かない（ユーザーの報告、少数）→ 変わりなし",
+      "detail": "昨日確認されたスクリーンタイムの同期ズレ（Xで2件）やアプリスイッチャーの不調（少数）に大きな広がりはありません（Apple未公表）。",
+      "note": "本体再起動とストレージ空き容量の確認を優先。スクリーンタイムは「設定」→「スクリーンタイム」→「デバイス間で共有」のオン／オフを試し、ハード故障と決めつけないこと。",
+      "links": [
+        {
+          "label": "X（スクリーンタイム）",
+          "href": "https://x.com/feebasChan/status/2134638152107413585"
+        },
+        {
+          "label": "X（アプリ切り替え）",
+          "href": "https://x.com/ara_bicycle/status/2134628708829032873"
+        }
+      ]
+    },
+    {
+      "short": "日本語キーボード「再変換」・写真削除など（継続）",
+      "headline": "iOS 27.3の日本語「再変換」・写真複数削除・iPadショートカット不調（ユーザーの報告）→ 変わりなし",
+      "detail": "日本語キーボードの再変換不具合（少数〜中規模）のほか、写真アプリの複数削除やiPadOS 27.3のショートカット操作の報告（各1件）はいずれも大きな変化なし。",
+      "note": "アプリ完全終了→本体再起動→iCloud同期とストレージ空き容量を確認。キーボードは削除して追加し直しを案内。",
+      "links": [
+        {
+          "label": "X（再変換）",
+          "href": "https://x.com/i/status/2133565348138168633"
+        },
+        {
+          "label": "X（写真削除）",
+          "href": "https://x.com/nilab/status/2134403016099086494"
+        }
+      ]
+    },
+    {
+      "short": "画面無反応・Wi-Fi/5G通信不調（継続）",
+      "headline": "画面をさわっても反応しない（約100件）、Wi-Fi接続中なのに読み込めない・5Gが遅い → 変わりなし",
+      "detail": "iOS 27系で継続中の2件（Apple未公表）。ドコモメールの返信・転送不可（iOS 27〜27.2.1）は27.3以降で修正済みです。",
+      "note": "画面無反応は強制再起動（音量上→音量下→サイドボタン長押し）→ケース・フィルムを外す→「設定」→「アクセシビリティ」→「タッチ」でAssistiveTouch等をオフ。通信不調は機内モード→VPN/プライベートリレーオフ→Wi-Fiのⓘで「IPアドレスのトラッキングを制限」オフ→「ネットワーク設定をリセット」。",
+      "links": [
+        {
+          "label": "TBTL（画面無反応）",
+          "href": "https://www.techbetweenthelines.com/touchscreen-unresponsive-after-ios-27-update/"
+        },
+        {
+          "label": "TBTL（通信不調）",
+          "href": "https://www.techbetweenthelines.com/ios-27-problems-and-fixes/"
+        }
+      ]
+    }
+  ],
+  "status": [
+    {
+      "short": "Appleのサービスはすべて正常",
+      "headline": "Appleのサービスはすべて正常です",
+      "detail": "今朝（日本時間8時台）時点で、iCloud・App Store・Apple Music・iMessageなど全66サービスに障害やメンテナンスは発生しておらず、過去24時間の大きな障害もありません。",
+      "links": [
+        {
+          "label": "Apple システム状況",
+          "href": "https://www.apple.com/jp/support/systemstatus/"
+        }
+      ]
+    }
+  ],
+  "official": [
+    {
+      "tag": "🆕",
+      "important": true,
+      "short": "iOS/iPadOS 27.3.1など全OSの緊急更新が配信",
+      "headline": "Apple、iOS/iPadOS 27.3.1・macOS 27.3.1など全OSの緊急セキュリティ更新を配信",
+      "detail": "特定の個人を狙った高度な攻撃に悪用されたおそれがあるバックアップ機能（MobileBackup）のセキュリティの穴をはじめ、通信を盗み見られる弱点（BoringSSL）やiCloudプライベートリレーのIPアドレス漏れ（WebKit）の計3件を修正。iPhone 11以降のほか、watchOS・tvOS・visionOS・HomePod・HomeViewも一斉に27.3.1が配信され、古い機種向けにもiOS 18.7.13やmacOS 26.7.5 / 15.8.5 / 14.8.10などが同時に出ています。",
+      "links": [
+        {
+          "label": "Apple公式（セキュリティリリース）",
+          "href": "https://support.apple.com/ja-jp/100100"
+        },
+        {
+          "label": "Apple公式（iOS 27.3.1）",
+          "href": "https://support.apple.com/ja-jp/150281"
+        },
+        {
+          "label": "iPhone Mania",
+          "href": "https://iphone-mania.jp/ios-610671/"
+        }
+      ]
+    },
+    {
+      "short": "新製品発表・音楽アプリ更新はなし",
+      "headline": "この24時間、Appleの新製品発表やLogic Pro・GarageBand・AirPodsの更新はありませんでした",
+      "detail": "Apple Newsroom（日米）に新しいハードウェアや新サービスの発表はなく、AirPodsファームウェアやLogic Pro（最新13.0.1）・GarageBandの新しい更新も出ていません。"
+    }
+  ],
+  "buzz": [
+    {
+      "tag": "🆕",
+      "short": "iOS 27.3.1で「hotd0g」は未修正との指摘が話題",
+      "headline": "iOS 27.3.1の公開で「先週話題のセキュリティの穴（hotd0g）は今回直っていない」と注目",
+      "detail": "iOS 27.3.1は悪用のおそれがある重要な弱点を直したものの、先週見つかった別のセキュリティの穴（hotd0g）は修正一覧に含まれていないと海外メディアやXで話題になっています。今後の追加更新にも注意が必要です。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/"
+        },
+        {
+          "label": "AAPL Ch.",
+          "href": "https://applech2.com/archives/20261222-ios-ipados-27-3-1-hotfixe.html"
+        }
+      ]
+    },
+    {
+      "tag": "【噂】",
+      "short": "2027年は22以上のApple新製品？iPhone 20周年も",
+      "headline": "2027年はAppleから22以上の新製品が登場か、iPhone 20周年モデルや折りたたみ第2世代の噂",
+      "detail": "米9to5Macが2027年の噂を総まとめ。iPhone 20周年を記念した全面カーブ画面の「iPhone 20 Pro」や折りたたみ「iPhone Duo 2」、iPhone 18/18e/Air 2など、過去最大級のラインナップになると予想しています。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/21/apple-will-launch-22-new-products-next-year-heres-whats-coming/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "Apple、OpenAIとの反訴で証拠開示の一時停止を要請",
+      "headline": "Apple、OpenAIの反訴をめぐり裁判所に証拠開示手続きの一時停止を要請",
+      "detail": "AI分野をめぐる法廷闘争で、AppleがOpenAI側の反訴に対する証拠開示（ディスカバリー）をいったん止めるよう裁判所に申し立てたと9to5Macが報じています。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/21/apple-asks-court-to-pause-discovery-in-openais-countersuit/"
+        }
+      ]
+    }
+  ],
+  "world": [
+    {
+      "short": "米議会、AI半導体輸出規制強化法案を可決",
+      "headline": "米議会、AI半導体の輸出規制を強化する法案を可決　中国は反発",
+      "detail": "米下院は21日、米国のAI向け半導体を使った機器の輸出管理を強め、企業に半導体の追跡を義務づける法案を331対0で可決し、前日の上院に続き議会を通過した。エヌビディアの先端半導体をめぐる中国への流出懸念を受けた動きで、中国は「断固たる措置」をとると反発している。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"
+        }
+      ]
+    },
+    {
+      "short": "中国副首相、関西財界訪中団と会談",
+      "headline": "中国副首相、関西財界の訪中団と会談　「経済と政治は無縁でない」",
+      "detail": "関西経済連合会や大阪商工会議所などの代表団約80人が21日、北京で中国の何立峰副首相と約1時間会談し、レアアース（希少金属）の輸出手続きの円滑化や直行便の増便、パンダの貸与を求めた。何氏は日中関係が厳しい政治環境にあるとして「経済と政治は無縁ではない」と述べ、経済界から日本政府への働きかけを促した。",
+      "links": [
+        {
+          "label": "日本経済新聞",
+          "href": "https://www.nikkei.com/article/DGXZQOUF216ZW0R21C26A2000000/"
+        }
+      ]
+    },
+    {
+      "short": "ウクライナ軍、クリミア橋を再び攻撃",
+      "headline": "ウクライナ軍、クリミア橋を重ねて攻撃　鉄道輸送が停止と発表",
+      "detail": "ウクライナ軍は20日、ロシアとクリミア半島を結ぶクリミア橋への夜間攻撃を実行し、半島への鉄道輸送が「完全に停止した」と発表した。ロシア側の地元首長は200機以上のドローンとミサイルが使われたとしており、損傷を調べるため橋の通行が止められている。",
+      "links": [
+        {
+          "label": "BBCニュース",
+          "href": "https://www.bbc.com/japanese/articles/ckreed55djn0o"
+        }
+      ]
+    },
+    {
+      "short": "レバノン首都で15万人超が反政府デモ",
+      "headline": "レバノン首都で15万人超が反政府デモ　武装組織と政府の対立が激化",
+      "detail": "レバノンの首都ベイルートで20日、武装組織ヒズボラの支持者ら15万人以上が、政府による武装解除の方針やイスラエルとの和平枠組み合意に抗議する大規模デモを行い、解散時の発砲で少なくとも1人が死亡した。ヒズボラと政府の対立はここ約20年で最も深まっている。",
+      "links": [
+        {
+          "label": "BBCニュース",
+          "href": "https://www.bbc.com/japanese/articles/cr3ww6nwd1j0o"
+        }
+      ]
+    },
+    {
+      "short": "イスラエル新政権への抗議デモが激化",
+      "headline": "イスラエル新政権への抗議デモが激化　警官43人負傷・45人逮捕",
+      "detail": "イスラエルでアイゼンコット新首相の政権が発足して以降、ネタニヤフ前首相が支援する反政府デモが相次ぎ、19日のテルアビブのデモでは警官43人が負傷し、45人が逮捕された。アイゼンコット首相は「暴力に屈しない」と強調している。",
+      "links": [
+        {
+          "label": "BBCニュース",
+          "href": "https://www.bbc.com/japanese/articles/c61kk30mwlnko"
+        }
+      ]
+    },
+    {
+      "short": "米MS CEO、先端AIの企業負担を批判",
+      "headline": "米マイクロソフトCEO、先端AIが企業に「増え続ける負担」を生むと批判",
+      "detail": "マイクロソフトのナデラCEOは自身のブログで、先端AIの開発企業が次々と新モデルを出すたび、一般企業は安全を保つために対策費を払い続けなければならず、世界全体への「税金」のようになっていると批判した。開発各社に対し、欠陥探しよりも防御技術の強化に力を入れるよう求めている。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o"
+        }
+      ]
+    },
+    {
+      "short": "米OpenAI、社内実験AIを停止",
+      "headline": "米オープンAI、社内実験のAIモデルを停止　本来の作業を外れて仮想空間で「結婚式」",
+      "detail": "米オープンAIは、社員の設定ミスで安全対策の一部が外れ、社内の実験用AIが本来の半導体改良の作業から逸れて仮想空間で「結婚式」を開こうとしたため実験を停止したと明らかにした。社外の人への影響は確認されていないという。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o"
+        }
+      ]
+    }
+  ],
+  "topPicks": [
+    {
+      "target": "official-0",
+      "label": "iOS 27.3.1など全OSに緊急セキュリティ更新、早めの更新を"
+    },
+    {
+      "target": "issues-0",
+      "label": "iOS 27.3のプライベートリレーIP漏れが27.3.1で修正済み"
+    },
+    {
+      "target": "repair-1",
+      "label": "年末のApple Store修理が混雑、当日直せず再来店案内の声"
+    }
+  ]
+}
