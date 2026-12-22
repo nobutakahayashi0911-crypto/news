@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "edition": {
+    "date": "2026-12-23",
+    "time": "08:00",
+    "label": "2026年12月23日（水）8時台（日本時間）の版。",
+    "updatedAt": "2026-12-23T08:05:00+09:00"
+  },
+  "point": [
+    {
+      "text": "iPhone向け「iOS 26」のセキュリティ更新が終了したとみられ、iPhone 11以降は安全のため「iOS 27.3.1」への更新が必要になっています。またAppleは折りたたみ型「iPhone Duo」のお手入れ注意点（内画面フィルムNG・ヒンジ隙間厳禁）と、HomePodのSiri AIに関する公式サポート記事を新たに公開しました。"
+    }
+  ],
+  "repair": [
+    {
+      "tag": "🆕",
+      "important": true,
+      "short": "iPhone Duo公式お手入れガイド公開、内画面フィルムNG",
+      "headline": "Appleが折りたたみ型「iPhone Duo」の公式お手入れガイドを公開（保護フィルム不可・ヒンジ隙間厳禁）",
+      "detail": "Appleは12月21日（現地時間）にiPhone Duo向けの新しい公式サポート記事を公開しました。本のように平ら（180度）までだけ開きそれ以上無理に力を加えないこと、ヒンジの隙間に爪・ピン・SIMピン・つまようじ等を入れないこと、内側画面の特殊な表面加工（ナノテクスチャ層）をはがさず保護フィルムも貼らないこと、爪などで強く押さないことを明記しています。",
+      "note": "iPhone Duoのヒンジ破損や内画面のキズ・はがれで来店したお客さまへ、フィルム貼付や無理な開閉が原因になり得ることを説明する根拠資料として使えます。",
+      "links": [
+        {
+          "label": "AppleInsider",
+          "href": "https://appleinsider.com/articles/26/12/22/treat-your-iphone-duo-like-a-2000-computer-and-youll-be-fine"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "iPhone向けiOS 26の安全更新が終了か、27.3.1必須に",
+      "headline": "AppleがiPhone向け「iOS 26」のセキュリティ更新を終了か、iPhone 11以降はiOS 27への更新が必要に",
+      "detail": "昨日の緊急更新では古いiPad向け「iPadOS 26.7.5」やiPhone XS/XR向け「iOS 18.7.13」が出た一方、iOS 26のiPhone向け更新は2週連続で配信されませんでした（最終は11月9日の26.7.3）。iOS 27に対応できるiPhone 11以降は、最新のセキュリティの穴をふさぐためにiOS 27.3.1へ上げる必要があります。",
+      "note": "「iOS 27に上げたくないけれど安全に使いたい」という相談には、iPhoneのiOS 26向け安全更新が止まっている状況と、iOS 27.3.1へ更新する理由を丁寧に案内。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/22/apple-appears-to-have-ended-ios-26-updates/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "年末の修理予約「壊れて認証不可」・交換品在庫の声",
+      "headline": "年末のApple Store修理めぐり「故障で予約コードが受け取れない」「交換品が想定より早く届いた」の声（ユーザーの報告）",
+      "detail": "日本のXで「iPhoneが壊れて2段階認証コードが受け取れずApple Storeの予約ができない」という不満の声が出た一方、「Apple Pencilの交換品在庫がなく年末で2週間以上かかるかもと言われたが翌日に届いた」という報告もありました（いずれも個人の報告）。",
+      "note": "端末故障で確認コードを受け取れないお客さまの予約・受付手順の確認と、年末の交換品納期は長めに案内しつつ早まるケースがある点を押さえておくと安心です。",
+      "links": [
+        {
+          "label": "X（予約できない声）",
+          "href": "https://x.com/genmai2de/status/2135453823015825494"
+        },
+        {
+          "label": "X（Apple Pencil交換の声）",
+          "href": "https://x.com/kazukikosen/status/2135351105047699906"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "iPhone電池交換調査：Apple公式が約35％",
+      "headline": "iPhoneのバッテリー交換アンケート結果：経験者の多くがApple公式を選択（iPhone Mania調査）",
+      "detail": "日本のApple専門メディアiPhone Maniaが読者37人に実施した調査（12月15〜21日）によると、バッテリー交換歴は「交換したことはない」が56.8％、「Appleで交換した」が35.1％、「Apple以外の修理店で交換した」が8.1％でした。",
+      "note": "バッテリー最大容量80％未満での交換相談では、純正部品による品質や防水性能維持など公式交換のメリットと料金・所要時間をわかりやすく伝えると納得されやすいです。",
+      "links": [
+        {
+          "label": "iPhone Mania",
+          "href": "https://iphone-mania.jp/apple-610668/"
+        }
+      ]
+    },
+    {
+      "short": "無償修理プログラム・修理料金の変更なし",
+      "headline": "新しい無償修理プログラム・リコールや修理料金の変更は出ていません",
+      "detail": "Apple公式の修理サービスプログラム一覧に新規追加や終了はなく、AppleCare+や画面・バッテリー交換料金の変更も確認されていません。",
+      "note": "現行の保証・修理料金表のまま案内して問題ありません。",
+      "links": [
+        {
+          "label": "Apple サービスプログラム",
+          "href": "https://support.apple.com/ja-jp/service-programs"
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "tag": "🆕",
+      "short": "HomePodのSiri AIで一部スマート家電が使えず（公式）",
+      "headline": "HomePodで「Siri AI」をオンにすると一部の他社製スマート家電でSiriが動かなくなる（Apple公式サポート記事）",
+      "detail": "先週のHomePodソフトウェア27.3でHomePod mini 2にSiri AIが追加されたことを受け、Appleが新しい公式サポート記事を公開。従来の「Siri Classic」向けに作られた一部の他社製スマートホーム機器では、Siri AIをオンにするとSiriが使えなくなると案内しています（対象製品名は非公表）。",
+      "note": "本体故障ではありません。iPhone/iPad/Macの「ホーム」アプリ→「…（その他）」→「ホーム設定」→「Siri」→「Apple Homeデバイス」からHomePodを選び、「Siri AI」を「Siri Classic」へ切り替える手順を案内。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "iOS 27.3.1で2段階更新・タスク横スクロール不可の声",
+      "headline": "iOS 27.3.1適用で「再起動と更新が2回走った」「タスクの横スクロールができない」との声（ユーザーの報告、Xで各1件）",
+      "detail": "昨日配信のiOS 27.3.1について、日本のXで「iPhoneだけ更新が長く、アプデ→再起動→アプデの2段階になった」「タスクの横スクロールができない・『#』の予測変換が直らない」との報告がありました（いずれも少数、Apple未公表）。",
+      "note": "更新が長く2回再起動しても途中で強制終了せず充電したまま待つよう案内。画面操作の不調は本体再起動とストレージ空き容量の確認を優先し、ハード故障と決めつけないこと。",
+      "links": [
+        {
+          "label": "X（2段階更新の声）",
+          "href": "https://x.com/nora_nya/status/2135380131128766526"
+        },
+        {
+          "label": "X（操作・変換の声）",
+          "href": "https://x.com/KONDOU_director/status/2135451135108624810"
+        }
+      ]
+    },
+    {
+      "tag": "更新",
+      "short": "iOS 27.3の電池減り・通知が届かない声",
+      "headline": "iOS 27.3更新後の電池減りに加え「通知が届かない／集中モード中に鳴る」声も（ユーザーの報告）",
+      "detail": "継続中の電池消費の報告に加え、iOS 27.3で通知が届かない・集中モード中に通知が鳴るといった声もXで見られました（少数、Apple未公表）。iOS 27.3.1適用直後も一時的に電池が減りやすくなる場合があります。",
+      "note": "電池は「設定」→「バッテリー」で最大容量とアプリ別消費を確認し、更新直後なら数日様子見。通知は「設定」→「集中モード」と「設定」→「通知」の許可設定を見直し、本体再起動を案内。",
+      "links": [
+        {
+          "label": "X（通知の報告）",
+          "href": "https://x.com/alexandrejr_141/status/2135464388119409037"
+        }
+      ]
+    },
+    {
+      "short": "プライベートリレーIP漏れは27.3.1で修正済み",
+      "headline": "iOS 27.3のiCloudプライベートリレーIP漏れ → iOS 27.3.1で修正済み",
+      "detail": "iOS 27.3で再発していたIPアドレス漏れの不具合は、昨日配信のiOS 27.3.1で修正されています。",
+      "note": "「設定」→「一般」→「ソフトウェアアップデート」からiOS 27.3.1への更新を案内。",
+      "links": [
+        {
+          "label": "TBTL",
+          "href": "https://www.techbetweenthelines.com/apple-releases-ios-27-3-1/"
+        }
+      ]
+    },
+    {
+      "short": "モバイル通信が消える・eSIM圏外（継続）",
+      "headline": "モバイル通信が消える・eSIMが切れて「圏外」になる（iOS 27.2〜27.3、ユーザーの報告）→ 変わりなし",
+      "detail": "海外で10人以上、日本でも報告が出ていた圏外トラブルに大きな変化はありません（Apple未公表）。",
+      "note": "機内モードを15秒オン→オフ→本体再起動→「設定」→「モバイル通信」で回線がオンか確認→「設定」→「一般」→「転送またはiPhoneをリセット」→「リセット」→「ネットワーク設定をリセット」（データは消えずWi-Fiパスワードのみ消去）。27.3.1への更新も確認。",
+      "links": [
+        {
+          "label": "TBTL",
+          "href": "https://www.techbetweenthelines.com/cellular-service-drops-after-ios-2721/"
+        }
+      ]
+    },
+    {
+      "short": "キーボード（絵文字・再変換）・スクリーンタイム不調（継続）",
+      "headline": "iOS 27.3の日本語キーボード（再変換・絵文字）・スクリーンタイム等の不調（ユーザーの報告）→ 変わりなし",
+      "detail": "日本語キーボードの再変換や絵文字変換・横画面崩れ、スクリーンタイム同期ズレ、写真複数削除の不調はいずれも少数のまま変化なし（Apple未公表）。",
+      "note": "本体再起動→「設定」→「一般」→「キーボード」で日本語キーボードを削除して追加し直し→「キーボードの変換学習をリセット」。スクリーンタイムは「デバイス間で共有」のオン／オフを案内。",
+      "links": [
+        {
+          "label": "X（キーボード周りの報告）",
+          "href": "https://x.com/PEKETTER_TECH/status/2135006471792595329"
+        }
+      ]
+    },
+    {
+      "short": "画面無反応・Wi-Fi/5G通信不調（継続）",
+      "headline": "画面をさわっても反応しない（約100件）、Wi-Fi接続中なのに読み込めない・5Gが遅い → 変わりなし",
+      "detail": "iOS 27系で継続している2件（Apple未公表）。ドコモメールの返信・転送不可（iOS 27〜27.2.1）は27.3以降で修正済みです。",
+      "note": "画面無反応は強制再起動（音量上→音量下→サイドボタン長押し）→ケース・フィルムを外す→「設定」→「アクセシビリティ」→「タッチ」確認。通信不調は機内モード→VPN／プライベートリレーオフ→Wi-Fiのⓘで「IPアドレスのトラッキングを制限」オフ→「ネットワーク設定をリセット」。",
+      "links": [
+        {
+          "label": "TBTL（画面無反応）",
+          "href": "https://www.techbetweenthelines.com/touchscreen-unresponsive-after-ios-27-update/"
+        },
+        {
+          "label": "TBTL（通信不調）",
+          "href": "https://www.techbetweenthelines.com/ios-27-problems-and-fixes/"
+        }
+      ]
+    }
+  ],
+  "status": [
+    {
+      "short": "Appleのサービスはすべて正常",
+      "headline": "Appleのサービスはすべて正常です",
+      "detail": "今朝（日本時間8時台）時点で、iCloud・App Store・Apple Music・iMessageなど全66サービスに障害やメンテナンスは発生しておらず、過去24時間の大きな障害もありません。",
+      "links": [
+        {
+          "label": "Apple システム状況",
+          "href": "https://www.apple.com/jp/support/systemstatus/"
+        }
+      ]
+    }
+  ],
+  "official": [
+    {
+      "tag": "🆕",
+      "short": "iOS 27.4など次期OSの改訂版ベータ1が一斉配信",
+      "headline": "開発者向けに「iOS 27.4」など次期OSの改訂版ベータ1と旧macOSの最終候補版が配信",
+      "detail": "Appleは日本時間12月23日未明、iOS 27.4・iPadOS 27.4・macOS 27.4・watchOS 27.4・visionOS 27.4・tvOS 27.4・HomePod 27.4の改訂版ベータ1、さらに旧Mac向けのmacOS 26.7.6 RCとmacOS 15.8.6 RCを開発者向けに配信しました。iOS 27.4ではSafariの画像検索機能などがテストされています（一般向け正式版はまだ先です）。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/22/apple-revised-ios-27-4-beta/"
+        },
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/22/apple-rolls-out-updated-macos-27-4-beta-1-plus-new-betas-for-older-macos-versions/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "iOS 27.3.1の詳細：バックアップの穴が高度な攻撃に悪用か",
+      "headline": "昨日配信「iOS 27.3.1」で修正された重大なセキュリティの穴はバックアップ機能と判明",
+      "detail": "昨日配信されたiOS 27.3.1／iPadOS 27.3.1で直されたセキュリティの穴（CVE-2026-145459）は、iPhoneのバックアップ処理に関するもので、細工されたデータを読み込むと不正なプログラムが動くおそれがありました。特定の人を狙った極めて高度な攻撃に使われた可能性があるため、未更新の人は早めの適用がおすすめです。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "iOS 27「iPhone Handoff」で1番号を2台共有",
+      "headline": "iOS 27の「iPhone Handoff」で1つの電話番号を2台のiPhoneで共有して切り替え可能",
+      "detail": "iOS 27に搭載された「iPhone Handoff」では、メインとサブの2台のiPhoneで同じ電話番号を共有できます（対応キャリアが必要。転送電話や発信者番号通知などの一部設定はメイン機のみ）。2台持ちユーザーから使い方を聞かれることがあります。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number/"
+        }
+      ]
+    }
+  ],
+  "buzz": [
+    {
+      "tag": "【噂】",
+      "short": "Apple Musicにストーリーズ風の試聴機能を開発中か",
+      "headline": "Apple Musicにインスタのストーリーズ風「アルバム・プレイリスト試聴」機能が登場するかも",
+      "detail": "iOS 27.2ベータ2の内部コードから、Apple Musicでアルバムやプレイリストを長押しすると最初の数曲をストーリーズ風にサクッと試聴できる未公開機能が見つかりました。まだ無効化されており正式リリース時期は不明です。",
+      "links": [
+        {
+          "label": "AppleInsider",
+          "href": "https://appleinsider.com/articles/26/12/22/apple-music-may-get-instagram-stories-style-previews-for-albums-and-playlists"
+        }
+      ]
+    },
+    {
+      "tag": "【噂】",
+      "short": "2027年のApple新製品18選予想（iPhone 20 Pro等）",
+      "headline": "2027年にAppleから18種類以上の新製品が登場予想（20周年iPhone 20 Pro・スマートグラスなど）",
+      "detail": "MacRumorsが2027年に発売が噂されるApple新製品18選をまとめました。iPhone 20周年記念の「iPhone 20 Pro／Pro Max」、完全新作のスマートグラス、大型版HomeView、カメラ付きAirPods Pro、iPhone 18／18eなどが挙がっています（いずれも噂段階）。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/22/18-new-apple-products-coming-next-year/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "韓国でAppleにApp Store違反の自社サイト掲示命令",
+      "headline": "韓国当局、Appleに「App Storeの法律違反」を自社サイト上で公表するよう命令",
+      "detail": "韓国の規制当局がAppleに対し、App Storeの決済ルールをめぐる法律違反をApple自身のWebサイトに掲載して利用者に知らせるよう命じたことが話題になっています。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/22/apple-app-store-violations-on-website/"
+        }
+      ]
+    }
+  ],
+  "world": [
+    {
+      "short": "ウクライナとロシア、停戦前に橋への攻撃激化",
+      "headline": "ウクライナとロシア、クリスマス停戦前に橋への攻撃を激化",
+      "detail": "23日夜から始まる48時間のクリスマス停戦（計3回のうち初回）を前に、ロシアとウクライナの双方が橋への攻撃を強めています。ロシア占領下の本土とクリミア半島を結ぶ橋がドローン10機の攻撃で通行止めになったほか、ウクライナ南部のザポリージャでは22日のロシアの空爆で6人が死亡したとウクライナ当局が発表しました。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno"
+        }
+      ]
+    },
+    {
+      "short": "米スペースX、大型ロケット上下両方回収に史上初成功",
+      "headline": "米スペースX、大型ロケットの上下両方回収に史上初成功",
+      "detail": "米スペースXは22日、16回目の飛行試験で大型ロケット「スターシップ」の上段機体の回収に成功し、21日の打ち上げ直後に回収した1段目ブースターと合わせて、同じ打ち上げで上下両方を回収することに史上初めて成功しました。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/videos/cq988yn96773o"
+        }
+      ]
+    },
+    {
+      "short": "イスラエル新首相、トランプ米大統領と初会談へ",
+      "headline": "イスラエル新首相、トランプ米大統領と初会談へ　イラン対応が焦点",
+      "detail": "就任から12日のイスラエルのアイゼンコット新首相が22日、米フロリダ州を訪れ、トランプ米大統領と初の首脳会談に臨みます。中東の緊張が高まる中、イランへの追加攻撃の是非が最大の議題となっており、アイゼンコット氏は訪問前に「イランに核兵器を持たせない」という基本方針に変わりはないと強調しました。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cmn003y2p407o"
+        }
+      ]
+    },
+    {
+      "short": "米議会、戦争や人の死を賭ける予測市場を禁止へ",
+      "headline": "米議会、「戦争や人の死」を賭けの対象とする予測市場を禁止する法案を可決",
+      "detail": "米議会は21日、世の中の出来事の結果にお金を賭ける「予測市場」のサービスで、戦争や人の死に関わる賭けを禁止する法案を可決しました。ベネズエラのマドゥロ前大統領を拘束した米軍の作戦に関連する賭けなどで利益を得た利用者がいたことが問題視されており、トランプ大統領の署名を経て成立する見通しです。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo"
+        }
+      ]
+    },
+    {
+      "short": "米当局、ロブロックスとCEOを提訴",
+      "headline": "米当局、人気ゲーム「ロブロックス」とCEOを提訴　子どもの安全対策は「空約束」",
+      "detail": "米連邦取引委員会（FTC）は22日、子どもに人気のゲームプラットフォーム「ロブロックス」と同社CEOを提訴しました。子どもの安全より収益や利用者の交流を優先する設計をしており、安全対策の説明は「空約束」だと批判していますが、同社側は「事実誤認だ」と反論しています。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo"
+        }
+      ]
+    },
+    {
+      "short": "アルツハイマー病開発中薬、初期試験で原因物質75％減",
+      "headline": "アルツハイマー病の開発中治療薬、初期試験で原因とされるタンパク質が約75％減少",
+      "detail": "英国で行われたアルツハイマー病の治療薬「ARO-MAPT」の初期臨床試験で、健康な成人42人に皮下注射したところ、発症との関連が指摘される「タウタンパク質」の量が約75％減りました。専門家は前進と評価しつつも、記憶力の低下を防げるか分かるには数年かかるとして過度な期待を戒めています。",
+      "links": [
+        {
+          "label": "BBCニュース",
+          "href": "https://www.bbc.com/japanese/articles/cqg778r38n8zo"
+        }
+      ]
+    },
+    {
+      "short": "セルビア軍需工場爆発、死者20人に増加",
+      "headline": "セルビア軍需工場の爆発、死者20人に増加　ロシアは関与を改めて否定",
+      "detail": "セルビアの首都ベオグラード近郊の軍需工場で今月12日に起きた大爆発で、同国内相代行は22日、死者が20人に増えたと明らかにしました。負傷者は1,700人超、被害を受けた建物は2,200棟以上に上り、当局は破壊工作の可能性を排除していませんが、ロシア側は関与を報じた米メディアの内容を強く否定しています。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o"
+        }
+      ]
+    },
+    {
+      "short": "英税務当局、850万人分の情報流出で「隠蔽」を否定",
+      "headline": "英税務当局、850万人分の情報流出めぐり「隠蔽」を否定",
+      "detail": "英国の税務当局（HMRC）は22日、2023年のサイバー攻撃で850万人分の氏名や住所などの連絡記録が閲覧された問題について、「隠蔽していた」とする批判を否定しました。個人情報保護機関から安全管理の不備で注意を受けたものの、リスクが低いと判断され住民への通知は求められず、先週の報告書公表で初めて明るみに出ました。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo"
+        }
+      ]
+    }
+  ],
+  "topPicks": [
+    {
+      "target": "repair-0",
+      "label": "AppleがiPhone Duo公式お手入れガイド公開、内画面フィルムNG"
+    },
+    {
+      "target": "repair-1",
+      "label": "iPhone向けiOS 26の安全更新が終了か、iOS 27.3.1への更新が必要"
+    },
+    {
+      "target": "issues-0",
+      "label": "HomePodのSiri AIで一部スマート家電が非対応に、戻し方を公式案内"
+    }
+  ]
+}
