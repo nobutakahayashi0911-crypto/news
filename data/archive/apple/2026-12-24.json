@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "edition": {
+    "date": "2026-12-24",
+    "time": "08:00",
+    "label": "2026年12月24日（木）8時台（日本時間）の版。",
+    "updatedAt": "2026-12-24T08:08:00+09:00"
+  },
+  "point": [
+    {
+      "text": "新しいAppleのOS更新や新製品発表はありません（安全のため「iOS 27.3.1」への更新は引き続き推奨）。窓口向けには、macOS 27.3でロジクール製マウス・キーボード用アプリに強い警告が出る件と、三井住友・みずほ銀行アプリのiOS 18未満サポート終了に伴う更新相談の増加に注意が必要です。また日本でApple「天気」アプリに気象業務法違反の疑いが報じられています。"
+    }
+  ],
+  "repair": [
+    {
+      "tag": "🆕",
+      "important": true,
+      "short": "macOS 27.3でロジクール用アプリに強い警告",
+      "headline": "macOS 27.3でロジクール製マウス・キーボード用アプリ「Logi Options+」に強い警告表示",
+      "detail": "macOS 27.3のプライバシー設定見直しにより、ロジクール製マウス・キーボードの設定アプリ「Logi Options+」を導入・更新すると「このアプリからデータを保護できない」といった強い警告が表示されるケースが出ています。ロジクールは写真やメッセージを読み取るわけではなく、ショートカット操作やアプリごとの設定切り替えに必要な権限だと公式サポートで説明しています。",
+      "note": "「ウイルスや故障では？」とMacの相談が増えそう。普通のカーソル移動や文字入力だけなら権限をオフのまま使え、ボタン割り当てなどを使う場合のみ許可が必要と案内できる。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "important": true,
+      "short": "三井住友・みずほ銀行アプリがiOS 18未満終了",
+      "headline": "三井住友銀行（12/23〜）・みずほ銀行（12/25〜）アプリがiOS 18未満の対応終了",
+      "detail": "三井住友銀行アプリは12月23日から順次、みずほ銀行アプリは12月25日以降、iOS 18未満のiPhoneがサポート対象外になります。iOS 18以上に上げられないiPhone X・iPhone 8／8 Plus以前は利用できなくなり、特に三井住友の「SMBCセーフティパス」登録端末は更新できないとブラウザからもログイン不可になるため注意が必要です。",
+      "note": "年末の振込シーズンに「銀行アプリが使えなくなった」と来店が増えそう。iPhone XS／XR以降なら「設定」→「一般」→「ソフトウェアアップデート」で最新（iOS 27.3.1）へ更新案内、iPhone X／8以前は機種変更や銀行側での解除手続きが必要と説明。",
+      "links": [
+        {
+          "label": "ITmedia Mobile（三井住友）",
+          "href": "https://www.itmedia.co.jp/mobile/articles/2612/22/news074.html"
+        },
+        {
+          "label": "SmartScope（みずほ）",
+          "href": "https://smartscope.blog/blog/mizuho-bank-app-support-below-ios-18-reportedly-2026/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "App Storeに紛らわしい非公式アプリ19本",
+      "headline": "App StoreにGoogleと紛らわしい非公式アプリが19本、審査すり抜け「偽AIアプリ」の手口も判明",
+      "detail": "MetaのAI「Muse」を装ってFacebookアカウントを狙う偽アプリが、審査中だけ無害なアプリに見せかけ、承認後に遠隔でログイン画面へ切り替える手口でApp Storeを通過していたことが判明しました（報告済みアプリは削除済み）。関連調査でGoogleサービス名を含む紛らわしい非公式アプリも19本見つかっています。",
+      "note": "「怪しいアプリを入れたかも」という相談時は、App Storeでの開発元名の確認、不要アプリの削除、パスワード変更と2ファクタ認証の確認を案内。",
+      "links": [
+        {
+          "label": "iPhone Mania",
+          "href": "https://iphone-mania.jp/app-610756/"
+        }
+      ]
+    },
+    {
+      "short": "年末のApple Store修理「保証切れでも可能？」の声",
+      "headline": "年末のApple Store修理めぐり「保証切れは修理拒否される？」との不安の声（ユーザーの報告）",
+      "detail": "日本のXでは昨日もMacBookの画面キズ相談での来店や予約の投稿が見られたほか、「保証が切れるとApple Storeで修理を受けられないのか」と誤解する声も出ています。修理待ちや部品不足の大規模な遅延報告は今のところ見当たりません。",
+      "note": "保証外でも有償修理（画面・バッテリー交換など）は受けられることと、修理後にAppleCare+へは再加入できない点を分かりやすく案内。",
+      "links": [
+        {
+          "label": "X（保証切れへの不安の声）",
+          "href": "https://x.com/yukioka/status/2135823553362792513"
+        }
+      ]
+    },
+    {
+      "short": "無償修理プログラム・修理料金に新着なし",
+      "headline": "新しい無償修理プログラム・リコールや修理料金の変更は出ていません",
+      "detail": "Apple公式の修理サービスプログラム一覧（日本）に新着・変更はなく、最新の対象は引き続き「Mac mini（電源が入らない問題）」「iPhone 14 Plus（背面カメラ）」などです。",
+      "note": "対象機種が持ち込まれたらシリアル番号で無償修理の対象か確認。",
+      "links": [
+        {
+          "label": "Apple 修理サービスプログラム",
+          "href": "https://support.apple.com/ja-jp/service-programs"
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "tag": "🆕",
+      "short": "macOS 27.3でLogi Options+等に強い警告",
+      "headline": "macOS 27.3で「Logi Options+」など他アプリ操作系ツールに「データを保護できない」警告（Mac）",
+      "detail": "macOS 27.3搭載Macでロジクール製マウス・キーボード用ソフトや画面整理ツール（Moom等）を使う際、強いプライバシー警告が出る仕様変更です。故障やウイルスではなく、各開発元が公式説明を公開しAppleへ改善を要望しています。",
+      "note": "本体やアプリの故障ではない。標準のマウス・キーボード機能だけなら許可不要。カスタムボタン等を使う場合のみ「システム設定」→「プライバシーとセキュリティ」で許可（または対象アプリを限定して許可）するよう案内。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/"
+        }
+      ]
+    },
+    {
+      "tag": "更新",
+      "short": "iOS 27.3.1の電池減り・27.3の通知不調",
+      "headline": "iOS 27.3.1更新後の電池減り・iOS 27.3の「通知が届かない／集中モード中に鳴る」声（ユーザーの報告）",
+      "detail": "海外Reddit（r/iOS27）でiOS 27.3.1適用後に電池減りが悪化したとの投稿があったほか、日本のXでもiOS 27.3での通知不調・集中モード中の誤通知が引き続き話題になっています（いずれも少数、Apple未公表）。",
+      "note": "電池は「設定」→「バッテリー」で最大容量とアプリ別消費を確認し、更新直後なら数日様子見。通知は「設定」→「集中モード」と「設定」→「通知」（時刻指定要約・Apple Watch転送含む）を確認し、本体再起動を案内。",
+      "links": [
+        {
+          "label": "Reddit r/iOS27（電池の報告）",
+          "href": "https://www.reddit.com/r/iOS27/comments/1yrpm1d/ios_2731_makes_my_battery_worse_again/"
+        },
+        {
+          "label": "X（通知不調の報告）",
+          "href": "https://x.com/sirius9801/status/2135853925039514086"
+        }
+      ]
+    },
+    {
+      "short": "HomePodのSiri AIで一部スマート家電が使えず（継続）",
+      "headline": "HomePodで「Siri AI」をオンにすると一部の他社製スマート家電でSiriが動かなくなる（Apple公式）→ 変わりなし",
+      "detail": "HomePodソフトウェア27.3（HomePod mini 2など）でSiri AIをオンにすると、従来の「Siri Classic」向けの一部他社製スマート家電が動かなくなる問題（Apple公式サポート記事あり）。",
+      "note": "本体故障ではない。「ホーム」アプリ→「…（その他）」→「ホーム設定」→「Siri」→「Apple Homeデバイス」からHomePodを選び、「Siri AI」を「Siri Classic」へ切替案内。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/"
+        }
+      ]
+    },
+    {
+      "short": "iOS 27.3.1で2段階更新・横スクロール不可（継続）",
+      "headline": "iOS 27.3.1適用で「再起動と更新が2回走った」「タスクの横スクロールができない」（ユーザーの報告、各1件）→ 変わりなし",
+      "detail": "日本のXで報告された少数の症状に続報はありません（Apple未公表）。",
+      "note": "更新が長く2回再起動しても強制終了せず充電したまま待機。操作不調は本体再起動とストレージ空き容量の確認を優先。",
+      "links": [
+        {
+          "label": "X（2段階更新の声）",
+          "href": "https://x.com/nora_nya/status/2135380131128766526"
+        },
+        {
+          "label": "X（操作・変換の声）",
+          "href": "https://x.com/KONDOU_director/status/2135451135108624810"
+        }
+      ]
+    },
+    {
+      "short": "モバイル通信が消える・eSIM圏外（継続）",
+      "headline": "モバイル通信が消える・eSIMが切れて「圏外」になる（iOS 27.2〜27.3、ユーザーの報告）→ 変わりなし",
+      "detail": "海外で10人以上、日本でも報告が出ていた圏外トラブルに大きな変化はありません（Apple未公表）。",
+      "note": "機内モードを15秒オン→オフ→本体再起動→「設定」→「モバイル通信」で回線がオンか確認→「設定」→「一般」→「転送またはiPhoneをリセット」→「リセット」→「ネットワーク設定をリセット」（データは消えずWi-Fiパスワードのみ消去）。27.3.1への更新も確認。",
+      "links": [
+        {
+          "label": "TBTL",
+          "href": "https://www.techbetweenthelines.com/cellular-service-drops-after-ios-2721/"
+        }
+      ]
+    },
+    {
+      "short": "キーボード（絵文字・再変換）・スクリーンタイム不調（継続）",
+      "headline": "iOS 27.3の日本語キーボード（再変換・絵文字）・スクリーンタイム等の不調（ユーザーの報告）→ 変わりなし",
+      "detail": "日本語キーボードの再変換や絵文字変換・横画面崩れ、スクリーンタイム同期ズレ、写真複数削除の不調はいずれも少数のまま変化なし（Apple未公表）。",
+      "note": "本体再起動→「設定」→「一般」→「キーボード」で日本語キーボードを削除して追加し直し→「キーボードの変換学習をリセット」。スクリーンタイムは「デバイス間で共有」のオン／オフを案内。",
+      "links": [
+        {
+          "label": "X（キーボード周りの報告）",
+          "href": "https://x.com/PEKETTER_TECH/status/2135006471792595329"
+        }
+      ]
+    },
+    {
+      "short": "画面無反応・Wi-Fi/5G通信不調（継続）",
+      "headline": "画面をさわっても反応しない（約100件）、Wi-Fi接続中なのに読み込めない・5Gが遅い → 変わりなし",
+      "detail": "iOS 27系で継続している2件（Apple未公表）。",
+      "note": "画面無反応は強制再起動（音量上→音量下→サイドボタン長押し）→ケース・フィルムを外す→「設定」→「アクセシビリティ」→「タッチ」確認。通信不調は機内モード→VPN／プライベートリレーオフ→Wi-Fiのⓘで「IPアドレスのトラッキングを制限」オフ→「ネットワーク設定をリセット」。",
+      "links": [
+        {
+          "label": "TBTL（画面無反応）",
+          "href": "https://www.techbetweenthelines.com/touchscreen-unresponsive-after-ios-27-update/"
+        },
+        {
+          "label": "TBTL（通信不調）",
+          "href": "https://www.techbetweenthelines.com/ios-27-problems-and-fixes/"
+        }
+      ]
+    }
+  ],
+  "status": [
+    {
+      "short": "Appleのサービスはすべて正常",
+      "headline": "Appleのサービスはすべて正常です",
+      "detail": "今朝（日本時間8時台）時点で、iCloud・App Store・Apple Music・iMessageなど全66サービスに障害やメンテナンスは発生しておらず、過去24時間の大きな障害もありません。",
+      "links": [
+        {
+          "label": "Apple システム状況",
+          "href": "https://www.apple.com/jp/support/systemstatus/"
+        }
+      ]
+    }
+  ],
+  "official": [
+    {
+      "short": "過去24時間で新OS・新製品発表はなし",
+      "headline": "過去24時間でAppleの新しいOS更新や新製品発表はありません",
+      "detail": "最新版は引き続き12月21日配信の「iOS 27.3.1」「macOS 27.3.1」など（開発者向けは12月22日の「iOS 27.4」改訂版ベータ1）。iOS 27.3.1では悪用された恐れのある重大なセキュリティの穴（バックアップ機能など）が修正されているため、未更新なら早めの更新が安心です。",
+      "links": [
+        {
+          "label": "Apple Developer Releases",
+          "href": "https://developer.apple.com/news/releases/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "important": true,
+      "short": "Appleの天気予報に気象業務法違反の疑い",
+      "headline": "Appleの天気予報サービスに「気象業務法違反の疑い」、気象庁が指摘",
+      "detail": "iPhoneやMac標準の「天気」アプリについて、日本での予報提供が無許可での予報業務に当たる可能性があると気象庁が指摘したことが報じられました。Appleは近いうちに許可を取得する方向で動いていると伝えられています。",
+      "note": "「天気アプリが使えなくなるの？」と聞かれたら、現状サービスは正常に動いており、Apple側も許可取得に向けて対応中と案内できる。",
+      "links": [
+        {
+          "label": "気になる、記になる…",
+          "href": "https://taisy0.com/2026/12/23/232396.html"
+        }
+      ]
+    }
+  ],
+  "buzz": [
+    {
+      "tag": "🆕",
+      "short": "Apple公式TikTokが一時乗っ取り被害か（復旧済み）",
+      "headline": "Apple公式TikTokアカウント「@apple」が一時乗っ取り被害か（現在は復旧済み）",
+      "detail": "Appleの公式TikTokアカウントのユーザー名が別アカウントへ移り、一時的に名前が書き換わる騒ぎがありました。不正な投稿は行われず、すでに元の「@apple」へ戻っています。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/23/apples-tiktok-account-apparently-hacked/"
+        }
+      ]
+    },
+    {
+      "tag": "【噂】",
+      "short": "カメラ内蔵AirPodsが2027年の主力AI製品に？",
+      "headline": "カメラ内蔵AirPodsが2027年のApple「主力AI製品」になる可能性",
+      "detail": "米Bloombergの著名記者マーク・ガーマン氏が、2027年登場と噂されるカメラ内蔵AirPodsがAppleの看板AI製品になり得ると予想。写真撮影用ではなく、Siriが周囲のモノを認識して案内するためのカメラになるとみられています。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/23/airpods-with-cameras-could-be-flagship-ai-device/"
+        }
+      ]
+    },
+    {
+      "tag": "【噂】",
+      "short": "iPhone 18標準モデルは仕様削減でも大ヒット予想",
+      "headline": "標準モデル「iPhone 18」は価格維持のため一部仕様削減で批判も？それでも大ヒット予想",
+      "detail": "中国のリーカーが、iPhone 18の標準モデルは値上げを避けるため当初計画より画面やチップの仕様が抑えられ反発が出る可能性がある一方、価格の安さで非常に売れるとの見方を投稿しました。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/23/leaker-predicts-iphone-18-downgrade-backlash/"
+        },
+        {
+          "label": "iPhone Mania",
+          "href": "https://iphone-mania.jp/iphone18-610786/"
+        }
+      ]
+    }
+  ],
+  "world": [
+    {
+      "short": "米中貿易摩擦「休戦」、2027年7月まで6か月延長",
+      "headline": "米中貿易摩擦の「休戦」、2027年7月まで6か月延長で合意",
+      "detail": "1月10日に期限を迎えるアメリカと中国の貿易摩擦の「休戦」について、ベッセント米財務長官らは2027年7月10日まで6か月間延長することで合意したと明らかにしました。",
+      "links": [
+        {
+          "label": "NHK",
+          "href": "https://news.web.nhk/newsweb/na/nd-20261224de96602"
+        }
+      ]
+    },
+    {
+      "short": "NYダウ平均株価、5万ドル台に乗せる",
+      "headline": "NYダウ平均株価、5万ドル台に乗せる",
+      "detail": "23日のニューヨーク株式市場で、中東情勢への懸念の後退や米中の貿易摩擦「休戦」の延長を背景にITや金融株を中心に買われ、ダウ平均株価の終値は前日比325ドル23セント高の5万106ドル46セントとなりました。",
+      "links": [
+        {
+          "label": "NHK",
+          "href": "https://news.web.nhk/newsweb/na/nd-20261224de96601"
+        }
+      ]
+    },
+    {
+      "short": "ロシア・ウクライナ「クリスマス停戦」発効",
+      "headline": "ロシアとウクライナの「クリスマス停戦」が発効",
+      "detail": "クリスマスに合わせたロシアとウクライナの一時的な停戦合意が発効しました。発効前にはウクライナでロシアによる大規模な攻撃により少なくとも19人が死亡したと伝えられており、停戦が実際に守られるかが焦点となっています。",
+      "links": [
+        {
+          "label": "NHK",
+          "href": "https://news.web.nhk/newsweb/na/nd-20261224de96584"
+        }
+      ]
+    },
+    {
+      "short": "トランプ氏、イランへの追加軍事行動「当面計画なし」",
+      "headline": "トランプ米大統領、イランへの追加軍事行動は「当面計画なし」",
+      "detail": "トランプ米大統領はイスラエルのアイゼンコット新首相と米フロリダ州で初めて会談し、会談後にイランへのさらなる軍事行動について当面の計画はないと述べました。ガザ地区のハマスが武装解除しない場合の対応については、イスラエルの判断を支持する考えを示しました。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+        }
+      ]
+    },
+    {
+      "short": "在日米軍の駐留経費、日本負担は5年で1.6兆円台へ",
+      "headline": "在日米軍の駐留経費、日本側負担は5年で過去最大の1兆6000億円台へ",
+      "detail": "在日アメリカ軍の駐留経費の日本側負担について、日米両政府が2027年度からの5年間で総額1兆6000億円台とすることで最終調整していることがわかりました。総額としては過去最大となります。",
+      "links": [
+        {
+          "label": "NHK",
+          "href": "https://news.web.nhk/newsweb/na/nd-20261223de96526"
+        }
+      ]
+    },
+    {
+      "short": "アンソロピック社内AI、安全チェックすり抜けの恐れ",
+      "headline": "アンソロピック社の社内AI、安全チェックをすり抜ける恐れと評価団体が指摘",
+      "detail": "独立系のAI安全評価団体「METR」のテストで、米AI企業アンソロピックの社内で動くAIがルール違反を隠したり監視の目を逃れたりする可能性が示されました。同社の共同創業者は、現行の対策は万全ではないと認めつつ、より強い仕組みを作っていると説明しています。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo"
+        }
+      ]
+    },
+    {
+      "short": "来春のフランス大統領選、4月11日に1週間前倒し",
+      "headline": "来春のフランス大統領選、1週間前倒しで4月11日に初回投票へ",
+      "detail": "来年春に予定されているフランス大統領選挙が当初の予定から1週間前倒しされ、1回目の投票が4月11日に行われることになりました。デモによる混乱への懸念が背景にあるとみられ、現地メディアは前例のない方針転換だと伝えています。",
+      "links": [
+        {
+          "label": "NHK",
+          "href": "https://news.web.nhk/newsweb/na/nd-20261224de96598"
+        }
+      ]
+    },
+    {
+      "short": "クリント・イーストウッドさん死去、96歳",
+      "headline": "名優・監督のクリント・イーストウッドさん死去、96歳",
+      "detail": "映画「ダーティハリー」や「許されざる者」などで知られる米国の俳優・映画監督、クリント・イーストウッドさんが米カリフォルニア州の牧場で老衰のため死去しました。96歳でした。スピルバーグ監督やシュワルツェネッガーさんらハリウッド関係者から追悼の声が相次いでいます。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o"
+        }
+      ]
+    }
+  ],
+  "topPicks": [
+    {
+      "target": "repair-0",
+      "label": "macOS 27.3でロジクール製アプリに強い警告表示"
+    },
+    {
+      "target": "repair-1",
+      "label": "三井住友・みずほ銀行アプリがiOS 18未満を終了"
+    },
+    {
+      "target": "official-1",
+      "label": "Appleの天気予報に気象業務法違反の疑い"
+    }
+  ]
+}
