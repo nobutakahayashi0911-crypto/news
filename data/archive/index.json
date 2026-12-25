@@ -180,13 +180,23 @@
  ],
  "top10": [
   {
+   "id": "2026-12-25-night",
+   "date": "2026-12-25",
+   "slot": "night",
+   "time": "21:00",
+   "label": "2026年12月25日（金）夜21時の版（日本時間）",
+   "file": "data/archive/top10/2026-12-25-night.json",
+   "latest": true,
+   "topics": 10
+  },
+  {
    "id": "2026-12-25-morning",
    "date": "2026-12-25",
    "slot": "morning",
    "time": "07:00",
    "label": "2026年12月25日（金）朝7時の版（日本時間）",
    "file": "data/archive/top10/2026-12-25-morning.json",
-   "latest": true,
+   "latest": false,
    "topics": 10
   },
   {
