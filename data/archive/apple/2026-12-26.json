@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 1,
+  "edition": {
+    "date": "2026-12-26",
+    "time": "08:00",
+    "label": "2026年12月26日（土）8時台（日本時間）の版。",
+    "updatedAt": "2026-12-26T08:10:00+09:00"
+  },
+  "point": [
+    {
+      "text": "新製品や新OSはなくAppleのサービスも全正常。iOS 27.3.1で修正済みのAirDrop「連絡先のみ」を素通りするセキュリティの穴の詳細が判明したほか、窓口では昨日の楽天に続きみずほ銀行アプリも12/25からiOS 18未満の対応を終了した点に注意です。"
+    }
+  ],
+  "repair": [
+    {
+      "tag": "🆕",
+      "important": true,
+      "short": "みずほ銀行アプリがiOS 18未満を終了",
+      "headline": "みずほ銀行アプリが12/25からiOS 18未満の対応を終了（iPhone X・8系は利用不可）",
+      "detail": "みずほ銀行が12月25日配信のバージョン5.34.4から対応OSをiOS 16以上→iOS 18以上に引き上げました。昨日の楽天（iOS 18.7.11未満制限）に続き、古いiOSを狙う不正送金対策の一環とみられ、iOS 18に上げられないiPhone XやiPhone 8／8 Plusでは今後使えなくなります。",
+      "note": "「銀行アプリが開けない・更新できない」と来店が増えても本体故障ではない。「設定」→「一般」→「情報」で機種とiOSを確認し、iPhone XS／XR以降ならiOS更新を、iPhone X以前はブラウザ利用や機種変更を案内。",
+      "links": [
+        {
+          "label": "AAPL Ch.",
+          "href": "https://applech2.com/archives/20261225-mizuho-bank-for-iphone-update.html"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "iPhone Duo、120万回開閉でも折り目変化なし",
+      "headline": "iPhone Duoが120万回の開閉耐久テストを突破、画面の折り目は深くならず（CNET続報）",
+      "detail": "米CNETの自動開閉テストでiPhone Duoが累計120万回（1日100回開閉で約32年分）を超えました。途中でヒンジが緩んだり硬くなったりする変化はあったものの、画面の破損や折り目の悪化はなく正常動作を続けています。",
+      "note": "折りたたみ画面やヒンジの寿命を心配するお客さまへの安心材料になる。ただし自然摩耗以外の落下や異物挟み込みは保証対象外なので取り扱いの注意はそのまま案内。",
+      "links": [
+        {
+          "label": "iPhone Mania",
+          "href": "https://iphone-mania.jp/apple-610887/"
+        }
+      ]
+    },
+    {
+      "tag": "更新",
+      "short": "LogicoolがmacOS 27.3警告でAppleに要望",
+      "headline": "ロジクール、macOS 27.3の「Logi Options+からデータを保護できない」警告でAppleにフィードバック",
+      "detail": "macOS 27.3で導入された強い警告画面について、Logitech（日本名ロジクール）が12月24日にユーザーへ案内を出し「利用者に不要な不安を与える」としてAppleへ改善を要望していると明らかにしました。ウイルスや故障ではなくOS側の新仕様です。",
+      "note": "Macの相談で「ロジクールのソフトが危険と出た」と聞かれたら、OSの新しい保護表示であり故障ではないと説明。「システム設定」→「プライバシーとセキュリティ」で必要な場合のみ許可を案内。",
+      "links": [
+        {
+          "label": "AAPL Ch.",
+          "href": "https://applech2.com/archives/20261225-logi-options-plus-protection-override-in-macos-27-3.html"
+        }
+      ]
+    },
+    {
+      "short": "無償修理プログラム・料金の変更なし",
+      "headline": "新しい無償修理プログラム・リコールや修理料金の変更は出ていません",
+      "detail": "Appleの日本向け修理サービスプログラム一覧（Mac mini電源不良・iPhone 14 Plus背面カメラなど）やAppleCare+の料金・ルールに、昨日からの変更はありません。年末の駆け込み修理で都心部Apple Storeは予約が取りにくくなっています。",
+      "note": "対象機種（2024年製Mac mini M2やiPhone 14 Plus等）は現行の無償修理プログラムを引き続き案内可能。",
+      "links": [
+        {
+          "label": "Apple 修理サービスプログラム",
+          "href": "https://support.apple.com/ja-jp/service-programs"
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "tag": "🆕",
+      "important": true,
+      "short": "みずほ・楽天アプリが開けない（古いiOS）",
+      "headline": "みずほ銀行（iOS 18未満）・楽天アプリ（iOS 18.7.11未満）で起動不可や通信エラー",
+      "detail": "12月24日の楽天銀行・楽天市場アプリに続き、25日からはみずほ銀行アプリもiOS 18未満での利用ができなくなりました（複数報告・各社公式の対応OS引き上げによるもので、Appleの不具合ではありません）。",
+      "note": "本体や通信の故障ではない。「設定」→「一般」→「情報」でiOSと機種を確認。iPhone 11以降はiOS 27.3.1、XS／XRはiOS 18.7.13への更新を案内。iPhone X以前はみずほ銀行アプリ非対応。",
+      "links": [
+        {
+          "label": "AAPL Ch.（みずほ）",
+          "href": "https://applech2.com/archives/20261225-mizuho-bank-for-iphone-update.html"
+        },
+        {
+          "label": "AAPL Ch.（楽天）",
+          "href": "https://applech2.com/archives/20261224-rakuten-raise-ios-requirements.html"
+        }
+      ]
+    },
+    {
+      "tag": "更新",
+      "short": "macOS 27.3でLogi Options+等に強い警告",
+      "headline": "macOS 27.3で「Logi Options+」など外部ツールに「データを保護できない」警告（ロジクールが公式案内）",
+      "detail": "macOS 27.3搭載Macでロジクール製マウス・キーボード用ソフト等を入れると強い警告が出る件について、メーカー側が「ウイルスではなくOSの仕様変更」と案内しAppleへ改善を要望中です。",
+      "note": "基本操作だけなら許可不要。カスタムボタン等を使う場合のみ「システム設定」→「プライバシーとセキュリティ」で許可するよう案内。",
+      "links": [
+        {
+          "label": "AAPL Ch.",
+          "href": "https://applech2.com/archives/20261225-logi-options-plus-protection-override-in-macos-27-3.html"
+        }
+      ]
+    },
+    {
+      "short": "iOS 27.3.1の電池減り・画面切替不調（継続）",
+      "headline": "iOS 27.3.1更新後の電池減り・アプリ切り替えや通知の不調（ユーザーの報告）→ 変わりなし",
+      "detail": "iOS 27.3.1適用後に電池の減りが早い、アプリ切り替え画面が飛ぶ、リマインダー通知がずれるといった少数報告が続いています（Apple未公表）。",
+      "note": "電池は「設定」→「バッテリー」で最大容量とアプリ別消費を確認し、更新直後なら2〜3日様子見。画面切替は「設定」→「アクセシビリティ」→「動作」→「視差効果を減らす」のオン／オフ切替と再起動を試す。",
+      "links": [
+        {
+          "label": "MacRumors Forums",
+          "href": "https://forums.macrumors.com/threads/apple-releases-ios-27-3-1-with-security-fixes.2497085/"
+        }
+      ]
+    },
+    {
+      "short": "HomePodのSiri AIで家電操作不可（継続）",
+      "headline": "HomePodで「Siri AI」をオンにすると一部の他社製スマート家電が動かなくなる（Apple公式）→ 変わりなし",
+      "detail": "HomePodソフトウェア27.3でSiri AIを有効にすると、一部スマート家電を声で操作できなくなる既知の症状です。",
+      "note": "故障ではない。一時回避として「ホーム」アプリでHomePodの設定から「Siri AI」をオフにするよう案内。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/"
+        }
+      ]
+    },
+    {
+      "short": "モバイル通信が消える・eSIM圏外（継続）",
+      "headline": "モバイル通信が消える・eSIMが切れて「圏外」になる（iOS 27.2〜27.3、ユーザーの報告）→ 変わりなし",
+      "detail": "iPhoneのiOS 27.2以降で通信が突然切れる報告が複数あります（Apple未公表）。",
+      "note": "ハード故障と決める前に機内モードのオン／オフ、再起動、VPNやプライベートリレーをオフ、「設定」→「モバイル通信」→「音声通話とデータ」で5Gスタンドアロンをオフ、「設定」→「一般」→「転送またはiPhoneをリセット」→「リセット」→「ネットワーク設定をリセット」（写真やデータは消えない）を順に試す。",
+      "links": [
+        {
+          "label": "iOS 27 Bug Tracker",
+          "href": "https://www.techbetweenthelines.com/cellular-service-drops-after-ios-2721/"
+        }
+      ]
+    },
+    {
+      "short": "画面無反応・Wi-Fi/5G通信不調（継続）",
+      "headline": "画面をさわっても反応しない（約100件）、Wi-Fi接続中なのに読み込めない・5Gが遅い（iOS 27系）→ 変わりなし",
+      "detail": "iOS 27系でタッチ無反応（約100件の報告）や、Wi-Fiマークは出ているのにアプリがオフライン扱いになる症状が続いています（Apple未公表）。",
+      "note": "強制再起動（音量上→音量下→サイドボタン長押し）とVPN・プライベートリレーのオフ、ネットワーク設定リセット（データは消えない）をまず確認。",
+      "links": [
+        {
+          "label": "iOS 27 Bug Tracker（画面）",
+          "href": "https://www.techbetweenthelines.com/touchscreen-unresponsive-after-ios-27-update/"
+        },
+        {
+          "label": "iOS 27 Bug Tracker（一覧）",
+          "href": "https://www.techbetweenthelines.com/ios-27-problems-and-fixes/"
+        }
+      ]
+    }
+  ],
+  "status": [
+    {
+      "short": "Appleのサービスはすべて正常",
+      "headline": "Appleのサービスはすべて正常です（全66サービス稼働中）",
+      "detail": "日本時間12月26日8時時点で、iCloud・App Store・Apple Music・iMessage・Apple Payなど全66サービスに障害やメンテナンスは発生していません。",
+      "links": [
+        {
+          "label": "Apple システム状況",
+          "href": "https://www.apple.com/jp/support/systemstatus/"
+        }
+      ]
+    }
+  ],
+  "official": [
+    {
+      "tag": "🆕",
+      "important": true,
+      "short": "AirDropの穴の詳細判明、27.3.1で修正済み",
+      "headline": "AirDrop「連絡先のみ」でも乗っ取られる恐れがあったセキュリティの穴の詳細が判明（iOS 27.3.1で修正済み）",
+      "detail": "iOS 27.3以前では、AirDropを「連絡先のみ」にしていても近くのパソコンが持ち主になりすまし、PDFを送り付けて端末を乗っ取れるセキュリティの穴（証明書チェックの不備）があったとセキュリティ企業Califが公表しました。この穴自体は12月22日配信のiOS 27.3.1・iPadOS 27.3.1で修正済みですが、普段AirDropを使わないなら「設定」→「一般」→「AirDrop」で「受信しない」にしておくとさらに安心です。",
+      "note": "iOS 27.3以前のお客さまには、セキュリティ対策としてiOS 27.3.1への早めの更新とAirDrop設定の見直しを案内しやすい。",
+      "links": [
+        {
+          "label": "ゴリミー",
+          "href": "https://gori.me/iphone/iphone-news/174224"
+        },
+        {
+          "label": "Apple セキュリティリリース",
+          "href": "https://support.apple.com/ja-jp/100100"
+        }
+      ]
+    },
+    {
+      "short": "新製品・新OSの配信はなし",
+      "headline": "この24時間でAppleの新製品発表や新しいOS・ファームウェア配信はありません",
+      "detail": "最新の公式OSは引き続きiOS／iPadOS／macOS／watchOS／tvOS／visionOSいずれも27.3.1（iPhone XS／XR向けはiOS 18.7.13）です。Logic ProやGarageBand、AirPodsファームウェアの新規更新もありませんでした。",
+      "links": [
+        {
+          "label": "Apple セキュリティリリース",
+          "href": "https://support.apple.com/ja-jp/100100"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "Apple Watch謹賀新年チャレンジ2027",
+      "headline": "Apple Watch「2027年謹賀新年チャレンジ」が1月1日から開催へ",
+      "detail": "1月中に任意の7日間連続で「ムーブ」「エクササイズ」「スタンド」の3つのリングをすべて閉じると、2027年限定のバッジとステッカーがもらえます。元日から始めなくても1月25日開始まで間に合います。",
+      "links": [
+        {
+          "label": "iPhone Mania",
+          "href": "https://iphone-mania.jp/iwatch-610853/"
+        }
+      ]
+    }
+  ],
+  "buzz": [
+    {
+      "tag": "【噂】🆕",
+      "short": "【噂】iPhone 20 Proの4辺曲面ガラス流出か",
+      "headline": "【噂】2027年発売のiPhone 20 Pro向け「4辺曲面ガラス」部品の画像が流出か",
+      "detail": "来年登場が噂される20周年記念モデル「iPhone 20 Pro」の上位機に使われるとされる、上下左右のフチすべてが丸く曲がった画面ガラスの部品画像がXで出回り話題になっています。画面の黒フチ（ベゼル）をなくす狙いとみられますが、Appleの公式情報ではありません。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/"
+        },
+        {
+          "label": "iPhone Mania",
+          "href": "https://iphone-mania.jp/apple-610876/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "米ウォルマート、Apple Pay対応を2027年初頭完了へ",
+      "headline": "米ウォルマートがオンラインを含むApple Pay導入を2027年初頭までに完了へ",
+      "detail": "長らくApple Pay非対応だった米国最大手スーパーのウォルマートが、店舗だけでなくネット注文も含めて2027年初頭までにApple Pay対応を完了させる計画だと報じられました。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "Apple TV+が8作品の打ち切りを決定との報道",
+      "headline": "Apple TV+が「ダーク・マター」「シュガー」など8作品の打ち切りを決定との報道",
+      "detail": "Apple TV+のオリジナルドラマ「ダーク・マター」「シュガー」「Loot」など計8作品が終了になると米メディアが報じ、海外ファンの間で惜しむ声が上がっています。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/24/apple-tv-cancels-8-shows/"
+        }
+      ]
+    }
+  ],
+  "world": [
+    {
+      "short": "露ウクライナのクリスマス停戦が終了",
+      "headline": "ロシアとウクライナのクリスマス停戦が終了、大規模攻撃は報告されず",
+      "detail": "米国が仲介した2日間のクリスマス停戦が日本時間26日朝に終了しました。停戦中は双方から大規模な長距離攻撃の報告はなかったものの、互いに多数の違反があったと非難し合っており、ロシアはウクライナ側の延長要請を拒否しました。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+        }
+      ]
+    },
+    {
+      "short": "中国、米国の新半導体輸出規制法案に反発",
+      "headline": "中国、米国の新たな半導体輸出規制法案に強く反発",
+      "detail": "トランプ米大統領が署名する意向を示した半導体の輸出規制強化法案（輸出許可の厳格化や所在の追跡など）に対し、中国商務省が「世界の部品・製品の供給網に大きな混乱を招く」と警告しました。中国側は断固たる対抗措置を取る構えを示しています。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno"
+        }
+      ]
+    },
+    {
+      "short": "オランダ地裁、メタAIメガネの販売禁止命令",
+      "headline": "オランダ地裁、メタのAI搭載メガネの販売禁止を命令",
+      "detail": "オランダ・アムステルダム地方裁判所が、米メタのカメラ内蔵AI搭載メガネ（スマートグラス）についてプライバシー対策が不十分だとして国内での販売即時停止を命じました。住民の動画をAI学習に使うことも禁じており、メタは上訴する方針です。",
+      "links": [
+        {
+          "label": "BBC日本語",
+          "href": "https://www.bbc.com/japanese/articles/c3vgg5qjwd84o"
+        }
+      ]
+    },
+    {
+      "short": "米国で冬の嵐、約15万軒停電し空の便乱れ",
+      "headline": "米国でクリスマスに冬の嵐、約15万軒が停電し空の便も大幅乱れ",
+      "detail": "強風や雪、雨を伴う冬の嵐が米国各地を襲い、東海岸を中心に25日午後時点で約15万軒が停電しました。米発着の航空便は2,600便以上が遅れ、400便が欠航するなどクリスマスの移動に大きな影響が出ました。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno"
+        }
+      ]
+    },
+    {
+      "short": "コンゴ民主共和国の首都で大洪水、115人死亡",
+      "headline": "コンゴ民主共和国の首都で大洪水、少なくとも115人が死亡",
+      "detail": "コンゴ民主共和国の首都キンシャサで今週発生した深刻な洪水により、少なくとも115人が死亡し、12人が行方不明となっています。家屋が流されるなど被害が広がっており、保健当局は感染症コレラの流行を防ぐ緊急対策を求めています。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o"
+        }
+      ]
+    },
+    {
+      "short": "バングラデシュ前首相が帰国宣言、衝突の懸念",
+      "headline": "バングラデシュ前首相が帰国を宣言、国内で衝突の懸念",
+      "detail": "2年前にインドへ逃れ、国内の裁判所で死刑判決を受けているシェイク・ハシナ前首相（79）が、12月25〜27日に帰国すると主張しています。当局は到着次第逮捕する方針で、支持派と反対派の衝突など国内の混乱が懸念されています。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo"
+        }
+      ]
+    },
+    {
+      "short": "ローマ教皇、紛争地の子どもたちに祈り",
+      "headline": "ローマ教皇レオ14世、クリスマスの祝福で紛争地の子どもたちに祈り",
+      "detail": "ローマ教皇レオ14世はバチカンでのクリスマスの祝福で、ガザ、ウクライナ、スーダンで苦しむ子どもたちの状況に言及し、人道的な行動を呼びかけました。とくにガザへの人道支援が不十分であると訴えています。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo"
+        }
+      ]
+    },
+    {
+      "short": "パキスタン北西部の葬儀で爆発、19人死亡",
+      "headline": "パキスタン北西部の葬儀で爆発、少なくとも19人死亡",
+      "detail": "パキスタン北西部カイバル・パクトゥンクワ州で24日、葬儀の最中に自爆とみられる爆発が起き、少なくとも19人が死亡、50人以上が負傷しました。現地警察は武装組織による犯行とみていますが、組織側は関与を否定しています。",
+      "links": [
+        {
+          "label": "BBC日本語",
+          "href": "https://www.bbc.com/japanese/articles/c6kggr90yd0zo"
+        }
+      ]
+    }
+  ],
+  "topPicks": [
+    {
+      "target": "official-0",
+      "label": "AirDrop「連絡先のみ」の穴の詳細が判明、iOS 27.3.1で修正済み"
+    },
+    {
+      "target": "repair-0",
+      "label": "みずほ銀行アプリが12/25からiOS 18未満を終了（X・8系は利用不可）"
+    },
+    {
+      "target": "repair-1",
+      "label": "iPhone Duoが120万回開閉テストを突破、折り目の悪化なし"
+    }
+  ]
+}
