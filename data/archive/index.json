@@ -2,12 +2,28 @@
  "schemaVersion": 1,
  "apple": [
   {
+   "id": "2026-12-27",
+   "date": "2026-12-27",
+   "time": "08:00",
+   "label": "2026年12月27日（日）8時台（日本時間）の版。",
+   "file": "data/archive/apple/2026-12-27.json",
+   "latest": true,
+   "counts": {
+    "repair": 3,
+    "issues": 6,
+    "status": 1,
+    "official": 2,
+    "buzz": 4,
+    "world": 7
+   }
+  },
+  {
    "id": "2026-12-26",
    "date": "2026-12-26",
    "time": "08:00",
    "label": "2026年12月26日（土）8時台（日本時間）の版。",
    "file": "data/archive/apple/2026-12-26.json",
-   "latest": true,
+   "latest": false,
    "counts": {
     "repair": 4,
     "issues": 6,

@@ -1,0 +1,329 @@
+{
+  "schemaVersion": 1,
+  "edition": {
+    "date": "2026-12-27",
+    "time": "08:00",
+    "label": "2026年12月27日（日）8時台（日本時間）の版。",
+    "updatedAt": "2026-12-27T08:20:00+09:00"
+  },
+  "point": [
+    {
+      "text": "新製品・新OSはなくAppleのサービスも全正常。窓口では明日12/28からゆうちょ・りそな等の銀行アプリがiOS 18.7.7未満で使えなくなるので、駆け込みのアップデート相談に備えを。Appleの初売りは1/2〜1/5です。"
+    }
+  ],
+  "repair": [
+    {
+      "tag": "🆕",
+      "important": true,
+      "short": "12/28からゆうちょ・りそなアプリがiOS 18.7.7未満で使用不可",
+      "headline": "明日12/28から、ゆうちょ・りそな等の銀行アプリがiOS 18.7.7未満のiPhoneで使えなくなる",
+      "detail": "ゆうちょ銀行は12月28日（月）から順次「ゆうちょ通帳アプリ」「ゆうちょ認証アプリ」の対応OSをiOS 18.7.7以上に引き上げます。りそなグループアプリ（りそな・埼玉りそな・関西みらい・みなと）も12月28日7時以降、iOS 18.7.6以下では使えなくなると報じられています。百十四銀行・十六銀行も同日から。iOS 18に上げられないiPhone X・8／8 Plusでは使えなくなります（ゆうちょはWeb版ゆうちょダイレクト等の利用を案内）。",
+      "note": "「銀行アプリが開かない」「アップデートしたい」の来店が年末に増えそう。iPhone XS／XR以降なら最新のiOS（XS／XRはiOS 18.7.13）に上げれば使えます。iPhone X・8系は上げられないので、Web版・ATM・機種変更の案内に。アップデートには空き容量が必要なので、事前に「設定」→「一般」→「iPhoneストレージ」で確認を。",
+      "links": [
+        {
+          "label": "ゆうちょ銀行（公式）",
+          "href": "https://www.jp-bank.japanpost.jp/news/2026/news_id002654.html"
+        },
+        {
+          "label": "AppBank（銀行別の一覧）",
+          "href": "https://www.appbank.net/2026/12/24/iphone-news/3214458.php"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "Apple初売りは1/2〜1/5、店舗混雑に注意",
+      "headline": "「2027年 Appleの初売り」を1月2日〜5日に開催とApple Japanが発表（最大48,000円分のギフトカード）",
+      "detail": "日本のApple Store直営店・apple.com/jp・Apple Storeアプリで、対象製品を買うと最大48,000円分のApple Gift Cardがもらえます。対象iPhone購入者の先着11万5,000名に限定Darumaデザインのエアタグ。店舗では「おみくじ」形式で買える限定AirTagケース（3,800円、1月15日まで）も。最新のiPhone 18 ProとDuoは対象外。",
+      "note": "1/2〜1/5は店舗がかなり混みそうで、Genius Barの予約も取りにくくなる見込み。修理のお客様には予約と待ち時間の事前案内を。",
+      "links": [
+        {
+          "label": "Apple Newsroom（日本）",
+          "href": "https://www.apple.com/jp/newsroom/2026/12/apple-celebrates-new-year-in-japan-with-unique-experiences-in-store-and-online/"
+        },
+        {
+          "label": "AAPL Ch.（対象製品と還元額）",
+          "href": "https://applech2.com/archives/20261227-apple-new-year-sale-2027.html"
+        }
+      ]
+    },
+    {
+      "short": "無償修理・修理料金の変更なし",
+      "headline": "新しい無償修理プログラム・リコールや修理料金の変更は出ていません",
+      "detail": "Appleの日本向け修理サービスプログラム一覧（Mac mini電源不良・iPhone 14 Plus背面カメラなど）やAppleCare+の料金・ルールに、昨日からの変更はありません。",
+      "links": [
+        {
+          "label": "Apple 修理サービスプログラム",
+          "href": "https://support.apple.com/ja-jp/service-programs"
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "tag": "更新",
+      "short": "銀行アプリが古いiOSで使えない（12/28からゆうちょ・りそなも）",
+      "headline": "銀行・楽天アプリが古いiOSで起動しない・通信エラー（12/28からゆうちょ・りそなも追加）",
+      "detail": "楽天（iOS 18.7.11未満）、みずほ・三井住友（iOS 18未満）に続き、12月28日からゆうちょ・りそな等がiOS 18.7.7未満を対象外にします。Appleの不具合ではなく、各社が不正送金対策で対応OSを引き上げたものです（各社公式発表）。",
+      "note": "まず「設定」→「一般」→「情報」でiOSのバージョンを確認→「ソフトウェアアップデート」で最新に。容量不足でアップデートできない場合は写真をiCloudに逃がす等で空きを作る。iPhone X以前はOSを上げられないため故障ではないと説明を。",
+      "links": [
+        {
+          "label": "ゆうちょ銀行（公式）",
+          "href": "https://www.jp-bank.japanpost.jp/news/2026/news_id002654.html"
+        },
+        {
+          "label": "AAPL Ch.（みずほ）",
+          "href": "https://applech2.com/archives/20261225-mizuho-bank-for-iphone-update.html"
+        }
+      ]
+    },
+    {
+      "short": "iOS 27.3.1の電池減り・画面切替不調（継続）",
+      "headline": "iOS 27.3.1更新後の電池減り・アプリ切り替えや通知の不調（ユーザーの報告）→ 変わりなし",
+      "detail": "iOS 27.3.1適用後に電池の減りが早い、アプリ切り替え画面が飛ぶ、リマインダー通知がずれるといった少数報告が続いています（Apple未公表）。 Xでは「27.3.1後にAirPods Pro 2が何度も切れる」という投稿もありますが、同じ1人の投稿のみです。",
+      "note": "電池は「設定」→「バッテリー」で最大容量とアプリ別消費を確認し、更新直後なら2〜3日様子見。画面切替は「設定」→「アクセシビリティ」→「動作」→「視差効果を減らす」のオン／オフ切替と再起動を試す。",
+      "links": [
+        {
+          "label": "MacRumors Forums",
+          "href": "https://forums.macrumors.com/threads/apple-releases-ios-27-3-1-with-security-fixes.2497085/"
+        }
+      ],
+      "tag": ""
+    },
+    {
+      "tag": "",
+      "short": "macOS 27.3でLogi Options+等に強い警告",
+      "headline": "macOS 27.3で「Logi Options+」など外部ツールに「データを保護できない」警告（ロジクールが公式案内）",
+      "detail": "macOS 27.3搭載Macでロジクール製マウス・キーボード用ソフト等を入れると強い警告が出る件について、メーカー側が「ウイルスではなくOSの仕様変更」と案内しAppleへ改善を要望中です。",
+      "note": "基本操作だけなら許可不要。カスタムボタン等を使う場合のみ「システム設定」→「プライバシーとセキュリティ」で許可するよう案内。",
+      "links": [
+        {
+          "label": "AAPL Ch.",
+          "href": "https://applech2.com/archives/20261225-logi-options-plus-protection-override-in-macos-27-3.html"
+        }
+      ]
+    },
+    {
+      "short": "HomePodのSiri AIで家電操作不可（継続）",
+      "headline": "HomePodで「Siri AI」をオンにすると一部の他社製スマート家電が動かなくなる（Apple公式）→ 変わりなし",
+      "detail": "HomePodソフトウェア27.3でSiri AIを有効にすると、一部スマート家電を声で操作できなくなる既知の症状です。",
+      "note": "故障ではない。一時回避として「ホーム」アプリでHomePodの設定から「Siri AI」をオフにするよう案内。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/"
+        }
+      ],
+      "tag": ""
+    },
+    {
+      "short": "モバイル通信が消える・eSIM圏外（継続）",
+      "headline": "モバイル通信が消える・eSIMが切れて「圏外」になる（iOS 27.2〜27.3、ユーザーの報告）→ 変わりなし",
+      "detail": "iPhoneのiOS 27.2以降で通信が突然切れる報告が複数あります（Apple未公表）。",
+      "note": "ハード故障と決める前に機内モードのオン／オフ、再起動、VPNやプライベートリレーをオフ、「設定」→「モバイル通信」→「音声通話とデータ」で5Gスタンドアロンをオフ、「設定」→「一般」→「転送またはiPhoneをリセット」→「リセット」→「ネットワーク設定をリセット」（写真やデータは消えない）を順に試す。",
+      "links": [
+        {
+          "label": "iOS 27 Bug Tracker",
+          "href": "https://www.techbetweenthelines.com/cellular-service-drops-after-ios-2721/"
+        }
+      ],
+      "tag": ""
+    },
+    {
+      "short": "画面無反応・Wi-Fi/5G通信不調（継続）",
+      "headline": "画面をさわっても反応しない（約100件）、Wi-Fi接続中なのに読み込めない・5Gが遅い（iOS 27系）→ 変わりなし",
+      "detail": "iOS 27系でタッチ無反応（約100件の報告）や、Wi-Fiマークは出ているのにアプリがオフライン扱いになる症状が続いています（Apple未公表）。",
+      "note": "強制再起動（音量上→音量下→サイドボタン長押し）とVPN・プライベートリレーのオフ、ネットワーク設定リセット（データは消えない）をまず確認。",
+      "links": [
+        {
+          "label": "iOS 27 Bug Tracker（画面）",
+          "href": "https://www.techbetweenthelines.com/touchscreen-unresponsive-after-ios-27-update/"
+        },
+        {
+          "label": "iOS 27 Bug Tracker（一覧）",
+          "href": "https://www.techbetweenthelines.com/ios-27-problems-and-fixes/"
+        }
+      ],
+      "tag": ""
+    }
+  ],
+  "status": [
+    {
+      "short": "Appleのサービスはすべて正常",
+      "headline": "Appleのサービスはすべて正常です（全66サービス稼働中）",
+      "detail": "日本時間12月27日8時時点で、iCloud・App Store・Apple Music・iMessage・Apple Payなど全66サービスに障害やメンテナンスは発生していません。",
+      "links": [
+        {
+          "label": "Apple システム状況",
+          "href": "https://www.apple.com/jp/support/systemstatus/"
+        }
+      ]
+    }
+  ],
+  "official": [
+    {
+      "tag": "🆕",
+      "short": "Apple初売り2027を発表（1/2〜1/5）",
+      "headline": "Apple Japanが「2027年 Appleの初売り」を発表、1月2日〜5日",
+      "detail": "対象のiPhone・Mac・iPad・Apple Watch・AirPodsなどを買うと最大48,000円分のApple Gift Cardがもらえる日本だけのお正月セールです。今年もDarumaデザインの限定AirTagがあります。",
+      "links": [
+        {
+          "label": "Apple Newsroom（日本）",
+          "href": "https://www.apple.com/jp/newsroom/2026/12/apple-celebrates-new-year-in-japan-with-unique-experiences-in-store-and-online/"
+        }
+      ]
+    },
+    {
+      "short": "新製品・新OSの配信なし",
+      "headline": "この24時間でAppleの新製品発表や新しいOS・ファームウェア配信はありません",
+      "detail": "最新の公式OSは引き続きiOS／iPadOS／macOS／watchOS／tvOS／visionOSいずれも27.3.1（iPhone XS／XR向けはiOS 18.7.13）です。Logic ProやGarageBand、AirPodsファームウェアの新規更新もありませんでした。",
+      "links": [
+        {
+          "label": "Appleセキュリティリリース",
+          "href": "https://support.apple.com/ja-jp/100100"
+        }
+      ]
+    }
+  ],
+  "buzz": [
+    {
+      "tag": "🆕",
+      "short": "AirDropの穴、Xで「今すぐ更新を」と拡散中",
+      "headline": "AirDrop「連絡先のみ」でもタップなしで乗っ取られる穴の話題がXで拡散、「iOS 27.3.1に更新を」の声",
+      "detail": "セキュリティ企業Califの公表を受け、日英のXで「今すぐ27.3.1に」「使わないときはAirDropを受信しないに」という投稿が広がっています。穴自体は12月22日配信のiOS 27.3.1で修正済みです。",
+      "note": "「AirDropで乗っ取られるって本当？」と聞かれたら、最新のiOSにすれば直っていると説明を。",
+      "links": [
+        {
+          "label": "ゴリミー",
+          "href": "https://gori.me/iphone/iphone-news/174224"
+        }
+      ]
+    },
+    {
+      "tag": "【噂】🆕",
+      "short": "【噂】iOS 27.4でアプリのダウンロード状況がロック画面に",
+      "headline": "【噂】iOS 27.4で、App Storeのダウンロード進み具合がロック画面に出る機能が見つかる",
+      "detail": "iOSの中身を調べる人が、App Storeでアプリを入れるときの進み具合をロック画面やダイナミックアイランドに表示し、終わったら開けるボタンが出る仕組みのコードを見つけました。実際に出るかは未定です。",
+      "links": [
+        {
+          "label": "AppleInsider",
+          "href": "https://appleinsider.com/articles/26/12/26/live-activities-for-app-store-downloads-could-arrive-in-ios-274"
+        },
+        {
+          "label": "iPhone Mania",
+          "href": "https://iphone-mania.jp/ios-611012/"
+        }
+      ]
+    },
+    {
+      "tag": "【噂】🆕",
+      "short": "【噂】iPhone 18／18eは3月10日発表か",
+      "headline": "【噂】iPhone 18と18eは2027年3月10日発表・19日発売との予想",
+      "detail": "リーカーがXに投稿した予想をもとに、過去の春の発表実績から日程を試算した記事です。Appleの公式発表ではありません。",
+      "links": [
+        {
+          "label": "iPhone Mania",
+          "href": "https://iphone-mania.jp/iphone18-610933/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "Apple Musicの「おすすめ」が1曲で崩れる問題",
+      "headline": "Apple Musicは1曲聴いただけでおすすめが何週間も崩れる、手動で直す機能が欲しいとの指摘",
+      "detail": "子どもに選ばせた曲や試し聴きした1曲でおすすめが大きく変わってしまい、直す設定がないという米AppleInsiderのコラムです（意見記事）。",
+      "links": [
+        {
+          "label": "AppleInsider",
+          "href": "https://appleinsider.com/articles/26/12/26/one-song-can-ruin-your-entire-apple-music-algorithm-there-needs-to-be-a-fix"
+        }
+      ]
+    }
+  ],
+  "world": [
+    {
+      "headline": "ゼレンスキー大統領「ロシアが大規模攻撃を準備」と警告",
+      "detail": "クリスマスの2日間の停戦が終わった直後、ロシアがキーウなどへの攻撃を再開。年末年始の次の短い停戦の前に、さらに大きな攻撃があるおそれがあると呼びかけた。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+        }
+      ]
+    },
+    {
+      "headline": "イスラエル、ヒズボラの軍トップを空爆",
+      "detail": "レバノンのベイルート南方で、親イラン組織ヒズボラの軍事部門トップを狙って空爆したとイスラエル軍が発表。今月首相が交代してから最大の攻撃。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
+        }
+      ]
+    },
+    {
+      "headline": "フィンランド「ロシア軍機が領空侵犯」",
+      "detail": "23日に撃ち落とした物体がロシアのミサイルだった可能性が高いと発表した数時間後、今度はロシア軍機による領空侵犯の疑いで調査を始めた。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo"
+        }
+      ]
+    },
+    {
+      "headline": "小泉防衛相、隊員死亡の報告遅れを認める",
+      "detail": "9月に長野県松本市の山中で自衛隊員が暴行を受け死亡したとされる件で、首相への報告に2か月以上かかったことなど、対応の不備を認めた。これまでに5人が逮捕されている。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo"
+        }
+      ]
+    },
+    {
+      "headline": "バングラデシュ、ハシナ元首相の帰国前に混乱拡大",
+      "detail": "2024年に退陣しインドに逃れたハシナ元首相が月曜に帰国予定。支持者が道路を封鎖し、20以上の地区が首都と行き来できなくなっている。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno"
+        }
+      ]
+    },
+    {
+      "headline": "ナイジェリアで食料配布に人が殺到、21人死亡",
+      "detail": "北東部バウチ州の州庁舎で、クリスマスの食料や贈り物を受け取ろうと集まった人たちが押し合いになった。前日にも南部で別の殺到事故があり、少なくとも19人が亡くなっている。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o"
+        }
+      ]
+    },
+    {
+      "headline": "チャドで武装組織ボコ・ハラムの攻撃、兵士56人死亡",
+      "detail": "ニジェールとの国境近くのチャド湖周辺で戦闘があり、チャド軍は兵士56人が死亡、145人がけがをしたと発表した。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo"
+        }
+      ]
+    }
+  ],
+  "topPicks": [
+    {
+      "target": "repair-0",
+      "label": "12/28からゆうちょ・りそなアプリがiOS 18.7.7未満で使用不可"
+    },
+    {
+      "target": "official-0",
+      "label": "Apple初売り2027は1/2〜1/5、最大48,000円分還元"
+    },
+    {
+      "target": "buzz-0",
+      "label": "AirDropの穴がXで話題、iOS 27.3.1で修正済み"
+    }
+  ]
+}
