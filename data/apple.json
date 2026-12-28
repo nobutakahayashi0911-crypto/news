@@ -1,37 +1,60 @@
 {
   "schemaVersion": 1,
   "edition": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "time": "08:00",
-    "label": "2026年12月28日（月）8時台（日本時間）の版。",
-    "updatedAt": "2026-12-28T08:25:00+09:00"
+    "label": "2026年12月29日（火）8時台（日本時間）の版。",
+    "updatedAt": "2026-12-29T08:30:00+09:00"
   },
   "point": [
     {
-      "text": "きょう12/28から、ゆうちょ・りそな・auじぶん銀行や地方銀行・信用金庫のアプリがiOS 18.7.7未満のiPhoneで使えなくなります。iOS 18にできないiPhone X・8以前の相談が窓口に来そう。新製品・新OSはなく、Appleのサービスは全て正常です。"
+      "text": "AirPods Pro 3をつなぐとiPhoneの空き容量がどんどん減るバグが話題（Appleは未発表）。「容量がいっぱい」の相談に注意。みずほ・楽天ペイも古いiOSを対象外に。新製品・新OSはなく、Appleのサービスは全て正常です。"
     }
   ],
   "repair": [
     {
-      "tag": "更新",
-      "important": true,
-      "short": "きょうから銀行アプリがiOS 18.7.7必須に",
-      "headline": "きょう12/28から、ゆうちょ・りそな・auじぶん銀行・地方銀行・信用金庫のアプリがiOS 18.7.7未満で使えなくなる",
-      "detail": "古いiOSを狙った不正送金事件を受けて、三菱UFJ・三井住友・みずほに続き、ゆうちょ銀行、りそなグループ、auじぶん銀行、あおぞら銀行のほか、地方銀行・信用金庫も一斉にアプリの対応iOSを引き上げました（銀行によってiOS 18.0以上か18.7.7以上）。iPhone X、iPhone 8／7／6s、iPhone SE（第1世代）はiOS 18にできません。",
-      "note": "「銀行アプリが開かない」相談が増えそう。まず［設定］→［一般］→［情報］でiOSを確認し、［ソフトウェアアップデート］へ。iOS 18にできない機種はアプリは使えないので、銀行のWeb版か機種変更の案内に。空き容量不足でアップデートできない声もXで出ているので、写真の整理やiCloudへの保存も一緒に案内を。",
+      "tag": "🆕",
+      "short": "みずほ・楽天ペイもiOS 18.7.7／18.7.13未満で使えなくなる",
+      "headline": "みずほ銀行アプリはiOS 18.7.7未満、楽天ペイはiOS 18.7.13未満で使えなくなる（12/28から）",
+      "detail": "みずほは12月25日にiOS 18未満を切ったばかりですが、12月28日から順次さらにiOS 18.7.7未満も対象外に。楽天ペイ（v9.20.1）はiOS 18.7.13以上が必須になりました。PayPayも推奨を「iOS 18以上の最新」に変えています。iPhone X、iPhone 8／7／6s、iPhone SE（第1世代）はiOS 18にできません。",
+      "note": "「アプリが開かない」相談がさらに増えそう。iOS 18の機種でも18.7.13までは上げておくよう案内。［設定］→［一般］→［ソフトウェアアップデート］で最新に。上げられない機種は故障ではなく、Web版か機種変更の案内に。",
       "links": [
         {
-          "label": "AAPL Ch.（銀行一覧）",
-          "href": "https://applech2.com/archives/20261227-japan-post-bank-iphone-app-update.html"
+          "label": "AAPL Ch.（みずほ）",
+          "href": "https://applech2.com/archives/20261229-mizuho-bank-app-require-ios18-7-7.html"
         },
         {
-          "label": "ゆうちょ銀行のお知らせ",
-          "href": "https://www.jp-bank.japanpost.jp/news/2026/news_id002654.html"
+          "label": "AAPL Ch.（楽天ペイ）",
+          "href": "https://applech2.com/archives/20261228-rakuten-pay-app-update.html"
         }
       ]
     },
     {
       "tag": "🆕",
+      "short": "AirPods Pro 3で容量が減る件は故障ではない",
+      "headline": "AirPods Pro 3が原因でiPhoneの空き容量が減るバグ（くわしくは「窓口に来そうな不具合」）",
+      "detail": "ストレージ不足でiPhoneやAirPodsの故障を疑う人が来る可能性があります。部品交換では直りません。",
+      "note": "［設定］→［Bluetooth］でAirPods Pro 3の登録を一度解除すると悪化が止まる、と案内。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"
+        }
+      ]
+    },
+    {
+      "short": "iPhone Duoは量販店でまだ品薄",
+      "headline": "iPhone Duoは家電量販店のネット通販でまだ売り切れ・販売休止が多い（12/29時点）",
+      "detail": "ビックカメラ.com、エディオン、ケーズデンキは売り切れ、ヨドバシは販売休止中。ヤマダウェブコムはスターホワイト256GBのみ在庫あり（最短12/30着）。",
+      "note": "修理の代替機や買い替えの相談で「どこで買える？」と聞かれたときの参考に。",
+      "links": [
+        {
+          "label": "iPhone Mania",
+          "href": "https://iphone-mania.jp/iphone18-611074/"
+        }
+      ]
+    },
+    {
       "short": "初売りのダルマAirTagケースは返品・交換不可",
       "headline": "Appleの初売りで、ダルマ形のAirTagケース（6種類からランダム、3,800円）を販売。返品・交換はできない",
       "detail": "Native Union製のファスナー付きケースで、どの色が出るかは開けるまで分からない「ブラインドボックス」方式。金色はレア。国内のApple Storeとオンラインで1月15日まで（なくなり次第終了）。1月2日〜5日はiPhone 16／17／17e／Air購入で、ダルマ刻印入りAirTagを先着11万5千個配布、対象商品は最大48,000円分のギフトカードも。",
@@ -61,23 +84,37 @@
   ],
   "issues": [
     {
+      "tag": "🆕",
+      "important": true,
+      "short": "AirPods Pro 3をつなぐとiPhoneの容量がどんどん減る",
+      "headline": "AirPods Pro 3をつなぐと、iPhoneの「システムデータ」が増えて空き容量がどんどん減るバグ",
+      "detail": "Apple側の配信データの不具合で、iPhoneがAirPods Pro 3用の同じファームウェア（イヤホンの中のソフト）を何度も取ってきて捨てきれず、1回18MBずつたまっていきます。iOS 27.3.1でも発生。Redditでは「11分で3.44GB」、ひどい人は「システムデータが130GB超え」という報告も。一方で影響がない人もいます。Appleはまだ公式に認めていません（開発者フォーラムとユーザーの報告、MacRumorsが再現を確認）。",
+      "note": "「容量がいっぱい」「システムデータが異常に大きい」でAirPods Pro 3ユーザーが来そう。故障ではない。確認は［設定］→［一般］→［iPhoneストレージ］→［システムデータ］。一時的な回避は［設定］→［Bluetooth］でAirPods Pro 3の「このデバイスの登録を解除」（増えるのが止まり、少しずつ減ることも）。つなぎ直すとまた始まるので、Appleの修正待ちと説明。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/"
+        }
+      ]
+    },
+    {
       "tag": "更新",
-      "short": "銀行アプリが古いiOSで開かない（きょうから拡大）",
-      "headline": "銀行・楽天アプリが古いiOSで起動しない・通信エラー（きょう12/28から地方銀行・信金にも拡大）",
-      "detail": "楽天（iOS 18.7.11未満）、みずほ・三井住友（iOS 18未満）に続き、12月28日からゆうちょ・りそな等がiOS 18.7.7未満を対象外にします。Appleの不具合ではなく、各社が不正送金対策で対応OSを引き上げたものです（各社公式発表）。",
+      "short": "銀行・決済アプリが古いiOSで使えない（みずほ・楽天ペイも引き上げ）",
+      "headline": "銀行・決済アプリが古いiOSで起動しない（みずほはiOS 18.7.7未満、楽天ペイはiOS 18.7.13未満も対象外に）",
+      "detail": "12月28日から、ゆうちょ・りそな等に加え、みずほ銀行アプリも3日前に続いて再び条件を上げ、iOS 18.7.7未満を順次対象外にしました。楽天ペイも新しい版でiOS 18.7.13以上が必要に。Appleの不具合ではなく、各社の不正送金対策です。",
       "note": "まず「設定」→「一般」→「情報」でiOSのバージョンを確認→「ソフトウェアアップデート」で最新に。容量不足でアップデートできない場合は写真をiCloudに逃がす等で空きを作る。iPhone X以前はOSを上げられないため故障ではないと説明を。",
       "links": [
         {
-          "label": "AAPL Ch.（銀行一覧）",
-          "href": "https://applech2.com/archives/20261227-japan-post-bank-iphone-app-update.html"
-        },
-        {
-          "label": "ゆうちょ銀行（公式）",
-          "href": "https://www.jp-bank.japanpost.jp/news/2026/news_id002654.html"
-        },
-        {
           "label": "AAPL Ch.（みずほ）",
-          "href": "https://applech2.com/archives/20261225-mizuho-bank-for-iphone-update.html"
+          "href": "https://applech2.com/archives/20261229-mizuho-bank-app-require-ios18-7-7.html"
+        },
+        {
+          "label": "AAPL Ch.（楽天ペイ）",
+          "href": "https://applech2.com/archives/20261228-rakuten-pay-app-update.html"
+        },
+        {
+          "label": "ゆうちょ銀行",
+          "href": "https://www.jp-bank.japanpost.jp/news/2026/news_id002654.html"
         }
       ]
     },
@@ -148,11 +185,10 @@
   ],
   "status": [
     {
-      "short": "Appleのサービスはすべて正常",
-      "headline": "Appleのサービスはすべて正常です（全66サービス稼働中、12/28 8時台・日本時間に確認）",
+      "headline": "Appleのサービスはすべて正常です（全66サービス稼働中、12/29 8時台・日本時間に確認）",
       "links": [
         {
-          "label": "Apple システム状況",
+          "label": "Appleシステム状況",
           "href": "https://www.apple.com/jp/support/systemstatus/"
         }
       ]
@@ -160,30 +196,62 @@
   ],
   "official": [
     {
-      "short": "新製品・新OSはなし",
       "headline": "この24時間でAppleの新製品発表や新しいOS・ファームウェア配信はありません",
       "detail": "最新は12月21日（日本では22日）配信のiOS／iPadOS／macOS 27.3.1のままです。",
       "links": [
         {
-          "label": "Appleのセキュリティアップデート一覧",
+          "label": "Appleセキュリティアップデート",
           "href": "https://support.apple.com/ja-jp/100100"
         }
       ]
     },
     {
       "tag": "🆕",
-      "short": "Appleが無料のダルマ壁紙を公開",
-      "headline": "Appleが初売りに合わせて、ダルマ柄の壁紙を無料公開（iPhone・iPhone Duoのカバー画面・iPad・Mac・Apple Watch用）",
-      "detail": "日本以外の人も含め、誰でもダウンロードできます。",
+      "short": "大みそかにApple Music Clubで無料DJミックス12本",
+      "headline": "Apple Musicの「Apple Music Club」で、12月31日にDJミックス12本を無料で生放送",
+      "detail": "ミュージックアプリでApple Music Clubを開けば、Apple Musicに入っていなくても無料のApple Accountで聴けます。Alesso、SOFI TUKKER、Richie Hawtinなど。Apple Music会員は今すぐ全部オンデマンドで聴けます。",
       "links": [
         {
           "label": "9to5Mac",
-          "href": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/"
+          "href": "https://9to5mac.com/2026/12/27/apple-music-club-free-new-years-eve-dj-mixes/"
         }
       ]
     }
   ],
   "buzz": [
+    {
+      "tag": "【噂】🆕",
+      "short": "【噂】iPhone 18は画面素材をコスト削減か",
+      "headline": "【噂】iPhone 18はコスト削減のため、有機EL画面の素材を前の世代のものに変えるとの噂",
+      "links": [
+        {
+          "label": "iPhone Mania",
+          "href": "https://iphone-mania.jp/iphone18-611102/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "iOS 27で出なかったホーム画面の新機能",
+      "headline": "iOS 27で見送られたホーム画面の編集改善がまとめられ話題",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/28/ios-27-unreleased-home-screen-changes/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "Apple向けメモリ候補の中国企業が米規制リストから外れる",
+      "headline": "Appleのメモリ供給先候補とされる中国企業が、米国防総省の取引禁止リストから外れる",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/"
+        }
+      ]
+    },
     {
       "tag": "更新",
       "short": "AirDropの穴、詳しい仕組みが公開",
@@ -200,142 +268,92 @@
           "href": "https://gori.me/iphone/iphone-news/174224"
         }
       ]
-    },
-    {
-      "tag": "【噂】🆕",
-      "short": "【噂】iPhone Duo 2はPro並みカメラに",
-      "headline": "【噂】次の折りたたみ「iPhone Duo 2」はiPhone 18 Proと同じようなカメラになるとリーカーが予想",
-      "links": [
-        {
-          "label": "MacRumors",
-          "href": "https://www.macrumors.com/2026/12/27/iphone-duo-2-will-get-iphone-18-pro-style-camera/"
-        }
-      ]
-    },
-    {
-      "tag": "【噂】🆕",
-      "short": "【噂】iPhone 20 Proは横幅広め・電池大きめ",
-      "headline": "【噂】iPhone 20 Proは本体が少し横に広くなり、バッテリーが大きくなるとの噂",
-      "links": [
-        {
-          "label": "MacRumors",
-          "href": "https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/"
-        }
-      ]
-    },
-    {
-      "tag": "【噂】",
-      "short": "【噂】iOS 27.4でアプリのダウンロード状況がロック画面に",
-      "headline": "【噂】iOS 27.4で、App Storeのダウンロード進み具合がロック画面に出る機能が見つかる",
-      "detail": "iOSの中身を調べる人が、App Storeでアプリを入れるときの進み具合をロック画面やダイナミックアイランドに表示し、終わったら開けるボタンが出る仕組みのコードを見つけました。実際に出るかは未定です。",
-      "links": [
-        {
-          "label": "AppleInsider",
-          "href": "https://appleinsider.com/articles/26/12/26/live-activities-for-app-store-downloads-could-arrive-in-ios-274"
-        },
-        {
-          "label": "iPhone Mania",
-          "href": "https://iphone-mania.jp/ios-611012/"
-        }
-      ]
-    },
-    {
-      "tag": "【噂】",
-      "short": "【噂】iPhone 18／18eは3月10日発表か",
-      "headline": "【噂】iPhone 18と18eは2027年3月10日発表・19日発売との予想",
-      "detail": "リーカーがXに投稿した予想をもとに、過去の春の発表実績から日程を試算した記事です。Appleの公式発表ではありません。",
-      "links": [
-        {
-          "label": "iPhone Mania",
-          "href": "https://iphone-mania.jp/iphone18-610933/"
-        }
-      ]
     }
   ],
   "world": [
     {
-      "headline": "トランプ大統領、AI半導体の輸出規制法案に「署名しない」",
-      "detail": "議会が全会一致で可決した、AI向け半導体の輸出をきびしく制限する法案について、トランプ氏は「必要ない」「米中関係を大きく傷つける」と表明。ただし署名なしで法案が進むことは認めるとしています。中国やEUも反発しています。",
+      "headline": "アメリカがキューバの首都ハバナを空爆",
+      "detail": "トランプ大統領は「キューバのミサイルやドローン開発がアメリカへの直接の脅威だった」と説明（証拠は示さず）。キューバは否定し、アメリカとの外交関係を断ち、米外交官に国外退去を命じた。",
       "links": [
         {
-          "label": "BBC",
-          "href": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
+          "label": "AP",
+          "href": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1"
         }
       ]
     },
     {
-      "headline": "イスラエルの空爆でヒズボラ軍事トップ死亡、ベイルートで葬儀",
-      "detail": "レバノンの武装組織ヒズボラの軍事部門トップ、アブ・イッサ氏がイスラエルの空爆で殺害され、大勢の支持者が葬儀に集まりました。今月のアイゼンコット新首相就任後で最大の攻撃です。",
+      "headline": "国連トップが攻撃を非難、安保理が緊急会合へ",
+      "detail": "グテレス事務総長は「国際法違反」と非難し、緊張を下げるよう求めた。ロシアと中国の求めで、国連安全保障理事会が29日（ニューヨーク時間）に緊急会合を開く。",
       "links": [
         {
-          "label": "BBC",
-          "href": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
+          "label": "Straits Times（ロイター配信）",
+          "href": "https://www.straitstimes.com/world/united-states/un-chief-guterres-condemns-us-strikes-on-cuba-calls-for-de-escalation"
         }
       ]
     },
     {
-      "headline": "アメリカとキューバの緊張高まる",
-      "detail": "国連のウォルツ米大使が「キューバ政権はぐらついている」と発言。米軍がカリブ海で上陸訓練を行い、米軍艦がキューバ沖約12kmで確認され、軍事行動の臆測が広がっています。",
+      "headline": "外務省がキューバへの渡航に注意を呼びかけ",
+      "detail": "米軍の攻撃を受け、外務省が「スポット情報」を出し、今後の情勢は不透明で十分な注意が必要だとした。",
       "links": [
         {
-          "label": "BBC",
-          "href": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo"
+          "label": "NHK",
+          "href": "https://news.web.nhk/newsweb/na/nd-20261228de99130"
         }
       ]
     },
     {
-      "headline": "セルビア大統領選、学生運動の候補が勝利宣言",
-      "detail": "27日の大統領選で、学生中心の勢力が推す化学教授ラドミル・サイチッチ氏が、速報で80%以上の票を得て勝利を宣言しました（投票率は約33%）。",
+      "headline": "トランプ氏、イランの山への攻撃も検討と表明",
+      "detail": "地下に核施設があると疑われるイラン中部の「ピックアックス山」への攻撃を検討していると記者会見で述べた。イラン側は建設を否定している。",
       "links": [
         {
-          "label": "BBC",
-          "href": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro"
+          "label": "共同通信（東京新聞）",
+          "href": "https://www.tokyo-np.co.jp/article/538068"
         }
       ]
     },
     {
-      "headline": "カメルーンのライブ会場で将棋倒し、21人以上死亡",
-      "detail": "首都ヤウンデのスタジアムで、フランスのラッパー、ティアコラのコンサート前に入口で押し合いが起き、少なくとも21人が死亡、31人がけが。残りのアフリカツアーは中止になりました。",
+      "headline": "AI半導体の対中輸出を厳しくする法律、大統領の署名なしで成立へ",
+      "detail": "トランプ氏は「中国との関係を傷つける」として署名しないが、拒否もしないと表明。中国はレアアース（ハイテク製品に欠かせない金属）の輸出制限で対抗することを検討していると報じられている。",
       "links": [
         {
-          "label": "BBC",
-          "href": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro"
+          "label": "The Guardian",
+          "href": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation"
         }
       ]
     },
     {
-      "headline": "サウジの首都リヤドでフーシ派ミサイルの破片により2人死亡",
-      "detail": "迎撃したミサイルの破片が落ち、女性2人が死亡、24人がけが。リヤドでの死者は10月以来です。",
+      "headline": "米国株が下落",
+      "detail": "キューバ攻撃や半導体の規制強化を受け、28日のS&P500は0.2%安、ナスダックは0.4%安。クルーズ船や航空会社の株も下がった。",
       "links": [
         {
-          "label": "BBC",
-          "href": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o"
+          "label": "AP（Boston Herald）",
+          "href": "https://www.bostonherald.com/2026/12/28/financial-markets-cuba-strikes/"
         }
       ]
     },
     {
-      "headline": "ヒマラヤ西部で記録的な大雪と大雨、12人以上死亡",
-      "detail": "インド側カシミールでは2〜3m近い積雪となり、雪崩や土砂崩れのおそれが高まっています。専門家は記録的なエルニーニョ現象（海水温の変化）の影響を指摘しています。",
+      "headline": "ドイツで4階建て集合住宅が崩れ2人死亡",
+      "detail": "西部レバークーゼンで28日未明、爆発のあと建物が崩れ、複数の人が行方不明となり捜索が続いている。",
       "links": [
         {
-          "label": "BBC",
-          "href": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o"
+          "label": "DW",
+          "href": "https://www.dw.com/en/germany-one-dead-11-missing-after-apartment-building-collapses/a-80303577"
         }
       ]
     }
   ],
   "topPicks": [
     {
+      "target": "issues-0",
+      "label": "AirPods Pro 3でiPhoneの容量が減るバグ"
+    },
+    {
       "target": "repair-0",
-      "label": "きょうから銀行アプリがiOS 18.7.7未満で使用不可"
+      "label": "みずほ・楽天ペイも古いiOSで使えなくなる"
     },
     {
-      "target": "repair-1",
-      "label": "初売りのダルマAirTagケースは返品・交換不可"
-    },
-    {
-      "target": "buzz-0",
-      "label": "AirDropの穴の詳細公開、iOS 27.3.1で修正済み"
+      "target": "official-1",
+      "label": "大みそかにApple Music Clubで無料DJミックス"
     }
   ]
 }
