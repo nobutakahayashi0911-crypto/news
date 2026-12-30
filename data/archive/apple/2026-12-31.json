@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "edition": {
+    "date": "2026-12-31",
+    "time": "08:00",
+    "label": "2026年12月31日（木）8時台（日本時間）の版。",
+    "updatedAt": "2026-12-31T08:20:00+09:00"
+  },
+  "point": [
+    {
+      "text": "新製品・新OSはなし。AirPods Pro 3でiPhoneの容量が減るバグはまだ直っておらず（Appleサポートは調査中）、三菱UFJ銀行アプリも1月12日からiOS 18未満で使えなくなります。1月2〜5日はAppleの初売りで来店が増えそう。Appleのサービスはすべて正常です。"
+    }
+  ],
+  "repair": [
+    {
+      "tag": "🆕",
+      "short": "三菱UFJ銀行アプリ、1/12からiOS 18必須に",
+      "headline": "三菱UFJ銀行アプリが2027年1月12日以降、iOS 18未満のiPhoneで使えなくなる",
+      "detail": "不正送金対策で、3大メガバンクすべてがiOS 18以上を求める形に。iOS 18にできないiPhone（iPhone X、8/7/6s、SE第1世代など）で「MUFGあんしんパス」を登録している人は、1月12日より前にアプリの［マイページ］→［MUFGあんしんパス・ワンタイムパスワード］→［MUFGあんしんパスの解除］をしておかないと、パソコンからも三菱UFJダイレクトにログインできなくなります。",
+      "note": "古いiPhoneで「銀行アプリが使えない」相談は故障ではなく銀行側の条件。iOS 18にできない機種なら、あんしんパスの解除を先に案内。",
+      "links": [
+        {
+          "label": "AAPL Ch.",
+          "href": "https://applech2.com/archives/20261230-mufj-bank-iphone-app-requires-ios-18-from-january-2027.html"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "Apple初売りは1/2〜1/5、来店増に注意",
+      "headline": "Appleの初売りが1月2日〜5日。対象30製品でギフトカード最大48,000円分",
+      "detail": "iPhone 17やiPhone Airも新たに対象に。新品のiPhone・iPad・Macを買うとApple Oneが3カ月無料になる特典もあり、初めて設定してから3カ月以内に「設定」の「購入に含まれるサービス」から申し込めます。",
+      "note": "初売り期間はお店が混み、新しい端末のデータ移行や設定の相談も増えそう。Genius Barの予約が取りにくくなる可能性あり。",
+      "links": [
+        {
+          "label": "ゴリミー",
+          "href": "https://gori.me/apple/apple-news/174350"
+        },
+        {
+          "label": "iPhone Mania",
+          "href": "https://iphone-mania.jp/apple-611165/"
+        }
+      ]
+    },
+    {
+      "tag": "更新",
+      "short": "AirPods Pro 3の容量バグ、故障ではない",
+      "headline": "AirPods Pro 3でiPhoneの容量が減る件は、Appleサポートが上の部署へ回したがまだ直っていない",
+      "detail": "報告者によると、Appleサポートが案件をエスカレーション（専門部署へ引き継ぎ）したものの、12月30日時点で症状は続いています。くわしくは「窓口に来そうな不具合」へ。",
+      "note": "本体交換や初期化では直らない。今はAirPodsのペアリング解除が唯一の止め方と伝える。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone/"
+        }
+      ]
+    },
+    {
+      "short": "MacBookの2年以内故障率は0.6%（海外調査）",
+      "headline": "MacBookの買ってから2年以内の故障率は0.6%、2位のDell（1.2%）の半分（スイスの通販データ）",
+      "detail": "スイスの大手通販Galaxusの公開データをHardware & Coがまとめたもの。デスクトップのMacは0.4%。1つの通販の数字なので、機種ごとの差までは分かりません。",
+      "note": "お客さまに「Macは壊れやすい？」と聞かれたときの参考程度に。",
+      "links": [
+        {
+          "label": "ゴリミー",
+          "href": "https://gori.me/mac/mac-news/174382"
+        }
+      ]
+    },
+    {
+      "short": "無償修理プログラム・修理料金の変更なし",
+      "headline": "新しい無償修理プログラム・リコールや修理料金の変更は出ていません",
+      "links": [
+        {
+          "label": "Apple サポート",
+          "href": "https://support.apple.com/ja-jp/service-programs"
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "tag": "更新",
+      "short": "AirPods Pro 3でiPhoneの空き容量が減る",
+      "headline": "AirPods Pro 3をつなぐとiPhoneの「システムデータ」が増え続け、空き容量が減る → まだ直っていない",
+      "detail": "AirPods Pro 3（ファームウェア9B47）をつなぐたび、iPhoneが同じ更新ファイルを何度も溜めこむ不具合（ユーザーの報告）。iOS 27.3.1で初期化しても23分後に再発、Redditでは11分で3.44GB減った例も。MacRumorsはiOS 27.4ベータでも再現。Appleは公式には未対応で、サポートが専門部署へ引き継いだ段階。",
+      "note": "「設定」→「Bluetooth」でAirPodsの登録を解除すると止まり、容量も少しずつ戻る（つなぎ直すと再発）。本体の故障ではないので交換は不要。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone/"
+        },
+        {
+          "label": "AppleInsider",
+          "href": "https://appleinsider.com/articles/26/12/29/airpods-pro-3-firmware-issue-is-filling-up-your-iphones-storage"
+        }
+      ]
+    },
+    {
+      "tag": "更新",
+      "short": "銀行アプリが古いiOSで動かない（三菱UFJも追加）",
+      "headline": "銀行・決済アプリが古いiOSで起動しない（三菱UFJ銀行も1月12日からiOS 18未満を対象外に）",
+      "detail": "三井住友・みずほ・りそな・ゆうちょ・楽天銀行などに続き、三菱UFJ銀行も1月12日からiOS 18以上が必要に。Appleの不具合ではなく、古いiOSのセキュリティの穴を狙った不正送金への各社の対策です。",
+      "note": "まず「設定」→「一般」→「ソフトウェアアップデート」で最新にできるか確認。できない機種は買い替えの相談に。",
+      "links": [
+        {
+          "label": "AAPL Ch.",
+          "href": "https://applech2.com/archives/20261230-mufj-bank-iphone-app-requires-ios-18-from-january-2027.html"
+        },
+        {
+          "label": "AAPL Ch.（みずほ）",
+          "href": "https://applech2.com/archives/20261229-mizuho-bank-app-require-ios18-7-7.html"
+        }
+      ]
+    },
+    {
+      "short": "iOS 27.3.1の電池減り・画面切替不調（継続）",
+      "headline": "iOS 27.3.1更新後の電池減り・アプリ切り替えや通知の不調（ユーザーの報告）→ 変わりなし",
+      "detail": "iOS 27.3.1適用後に電池の減りが早い、アプリ切り替え画面が飛ぶ、リマインダー通知がずれるといった少数報告が続いています（Apple未公表）。 Xでは「27.3.1後にAirPods Pro 2が何度も切れる」という投稿もありますが、同じ1人の投稿のみです。",
+      "note": "電池は「設定」→「バッテリー」で最大容量とアプリ別消費を確認し、更新直後なら2〜3日様子見。画面切替は「設定」→「アクセシビリティ」→「動作」→「視差効果を減らす」のオン／オフ切替と再起動を試す。",
+      "links": [
+        {
+          "label": "MacRumors Forums",
+          "href": "https://forums.macrumors.com/threads/apple-releases-ios-27-3-1-with-security-fixes.2497085/"
+        }
+      ]
+    },
+    {
+      "short": "macOS 27.3でLogi Options+等に強い警告",
+      "headline": "macOS 27.3で「Logi Options+」など外部ツールに「データを保護できない」警告（ロジクールが公式案内）",
+      "detail": "macOS 27.3搭載Macでロジクール製マウス・キーボード用ソフト等を入れると強い警告が出る件について、メーカー側が「ウイルスではなくOSの仕様変更」と案内しAppleへ改善を要望中です。",
+      "note": "基本操作だけなら許可不要。カスタムボタン等を使う場合のみ「システム設定」→「プライバシーとセキュリティ」で許可するよう案内。",
+      "links": [
+        {
+          "label": "AAPL Ch.",
+          "href": "https://applech2.com/archives/20261225-logi-options-plus-protection-override-in-macos-27-3.html"
+        },
+        {
+          "label": "ゴリミー",
+          "href": "https://gori.me/macosx/macosx-news/174334"
+        }
+      ]
+    },
+    {
+      "short": "HomePodのSiri AIで家電操作不可（継続）",
+      "headline": "HomePodで「Siri AI」をオンにすると一部の他社製スマート家電が動かなくなる（Apple公式）→ 変わりなし",
+      "detail": "HomePodソフトウェア27.3でSiri AIを有効にすると、一部スマート家電を声で操作できなくなる既知の症状です。",
+      "note": "故障ではない。一時回避として「ホーム」アプリでHomePodの設定から「Siri AI」をオフにするよう案内。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/"
+        }
+      ]
+    },
+    {
+      "short": "モバイル通信が消える・eSIM圏外（継続）",
+      "headline": "モバイル通信が消える・eSIMが切れて「圏外」になる（iOS 27.2〜27.3、ユーザーの報告）→ 変わりなし",
+      "detail": "iPhoneのiOS 27.2以降で通信が突然切れる報告が複数あります（Apple未公表）。",
+      "note": "ハード故障と決める前に機内モードのオン／オフ、再起動、VPNやプライベートリレーをオフ、「設定」→「モバイル通信」→「音声通話とデータ」で5Gスタンドアロンをオフ、「設定」→「一般」→「転送またはiPhoneをリセット」→「リセット」→「ネットワーク設定をリセット」（写真やデータは消えない）を順に試す。",
+      "links": [
+        {
+          "label": "iOS 27 Bug Tracker",
+          "href": "https://www.techbetweenthelines.com/cellular-service-drops-after-ios-2721/"
+        }
+      ]
+    },
+    {
+      "short": "画面無反応・Wi-Fi/5G通信不調（継続）",
+      "headline": "画面をさわっても反応しない（約100件）、Wi-Fi接続中なのに読み込めない・5Gが遅い（iOS 27系）→ 変わりなし",
+      "detail": "iOS 27系でタッチ無反応（約100件の報告）や、Wi-Fiマークは出ているのにアプリがオフライン扱いになる症状が続いています（Apple未公表）。",
+      "note": "強制再起動（音量上→音量下→サイドボタン長押し）とVPN・プライベートリレーのオフ、ネットワーク設定リセット（データは消えない）をまず確認。",
+      "links": [
+        {
+          "label": "iOS 27 Bug Tracker（画面）",
+          "href": "https://www.techbetweenthelines.com/touchscreen-unresponsive-after-ios-27-update/"
+        },
+        {
+          "label": "iOS 27 Bug Tracker（一覧）",
+          "href": "https://www.techbetweenthelines.com/ios-27-problems-and-fixes/"
+        }
+      ]
+    }
+  ],
+  "status": [
+    {
+      "short": "Appleのサービスはすべて正常",
+      "headline": "Appleのサービスはすべて正常です（全66サービス稼働中、12/31 8時台・日本時間に確認）",
+      "links": [
+        {
+          "label": "Apple システム状況",
+          "href": "https://www.apple.com/jp/support/systemstatus/"
+        }
+      ]
+    }
+  ],
+  "official": [
+    {
+      "short": "新製品・新OSの配信なし",
+      "headline": "この24時間でAppleの新製品発表や新しいOS・ファームウェア配信はありません",
+      "detail": "最新は12月21日（日本では22日）配信のiOS／iPadOS／macOS 27.3.1のままです。iOS 27.4はベータ版をテスト中。",
+      "links": [
+        {
+          "label": "Apple サポート",
+          "href": "https://support.apple.com/ja-jp/100100"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "iPhoneを狙う新しい情報盗みウイルス「P7」",
+      "headline": "iPhoneのパスワードや暗号資産の情報を盗む新しい悪質プログラム「P7」が見つかる",
+      "detail": "セキュリティ会社iVerifyの分析。ホーム画面の仕組みの中に入りこみ、パスワード類（キーチェーン）、暗号資産ウォレット、メモ、LINE以外のチャットアプリ（WeChat・WhatsApp・Telegram）の画像などを集め、送り先の住所を有名企業のロゴ画像に隠すのが特徴。AppleInsiderは「今日iOSを最新にして」と呼びかけています。",
+      "note": "「乗っ取られたかも」相談には、まずiOSを最新にすることを案内。",
+      "links": [
+        {
+          "label": "AppleInsider",
+          "href": "https://appleinsider.com/articles/26/12/30/iphone-malware-hides-data-in-company-logo-images"
+        }
+      ]
+    },
+    {
+      "short": "大みそかのApple Music Club無料DJミックス",
+      "headline": "Apple Musicの「Apple Music Club」で、12月31日にDJミックス12本を無料で生放送",
+      "detail": "ミュージックアプリでApple Music Clubを開けば、Apple Musicに入っていなくても無料のApple Accountで聴けます。Apple Music会員は全部オンデマンドで聴けます。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/27/apple-music-club-free-new-years-eve-dj-mixes/"
+        }
+      ]
+    }
+  ],
+  "buzz": [
+    {
+      "tag": "【噂】🆕",
+      "short": "【噂】将来のiPhoneはカメラボタンが簡単に？",
+      "headline": "【噂】iOS 27.4ベータに、カメラコントロールボタンを「なぞる操作なし」にする準備が見つかる",
+      "detail": "リーカーpdfu氏の発見。ボタンがタッチ操作に対応しているかを確認する仕組みと、軽く押すだけで撮れる隠し設定が入っていた。iPhone 18やiPhone 18eでは押すだけのシンプルなボタンになる可能性。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models/"
+        }
+      ]
+    },
+    {
+      "tag": "【噂】🆕",
+      "short": "【噂】iPhone 20 Proは少し小さくなる？",
+      "headline": "【噂】チタン製のiPhone 20 Proは、iPhone 18 Proより「わずかに小さい」かも",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/30/titanium-iphone-20-pro-could-be-slightly-smaller/"
+        },
+        {
+          "label": "AppleInsider",
+          "href": "https://appleinsider.com/articles/26/12/30/titanium-iphone-20-pro-might-be-a-hair-smaller-than-iphone-18-pro"
+        }
+      ]
+    },
+    {
+      "tag": "【噂】🆕",
+      "short": "【噂】iPhone 18は4色？",
+      "headline": "【噂】iPhone 18のカラーはホワイト／ブラック／ピンク／グリーンの4色との噂",
+      "detail": "正式な色の名前は違う可能性があります。",
+      "links": [
+        {
+          "label": "iPhone Mania",
+          "href": "https://iphone-mania.jp/iphone18-611178/"
+        }
+      ]
+    },
+    {
+      "short": "2027年にAppleが出しそうな製品まとめ",
+      "headline": "MacRumorsが「2027年にAppleが出すもの」をまとめ（AIメガネ、iPhone 20、ロボット型HomeViewなど）",
+      "detail": "噂ベースのまとめ記事です。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/guide/what-to-expect-from-apple-2027/"
+        }
+      ]
+    }
+  ],
+  "world": [
+    {
+      "headline": "アメリカのキューバ攻撃、中国も非難",
+      "detail": "アメリカ軍が28日にキューバを攻撃した件で、30日に中国も各国に続いて非難。トランプ大統領は「共産主義をこの地域から追い出す」と主張し、キューバのディアスカネル大統領は「脅されての交渉はしない」と反発。",
+      "links": [
+        {
+          "label": "ロイター",
+          "href": "https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-latin-american-allies-2026-12-30/"
+        }
+      ]
+    },
+    {
+      "headline": "北朝鮮・金正恩氏「日本が最大の脅威」",
+      "detail": "年末の演説で日本を北東アジアでいちばん深刻な安全保障上の脅威と呼び、日本に備えて軍の配置を増やしたと発言。一方でトランプ大統領には「良い感情を持っている」と述べ、対話の余地も残した。",
+      "links": [
+        {
+          "label": "時事通信",
+          "href": "https://jen.jiji.com/japan/politics/2026123000344/"
+        }
+      ]
+    },
+    {
+      "headline": "ロシアとウクライナ、捕虜350人ずつ交換",
+      "detail": "新年の一時休戦を前に捕虜を交換したが、その直前にロシアがウクライナへミサイルやドローンで大規模攻撃。ロシア側は、アメリカの仲介で1月に新たな和平協議が開かれる可能性があると明らかにした。",
+      "links": [
+        {
+          "label": "ロイター",
+          "href": "https://www.reuters.com/world/russian-air-attack-strikes-buildings-kyiv-mayor-says-2026-12-29/"
+        }
+      ]
+    },
+    {
+      "headline": "日経平均、2026年の上げ幅は過去最大",
+      "detail": "30日の大納会で6万1060円46銭で取引を終え、1年で21.2%（1万720円98銭）上昇。大納会には高市首相も出席した。",
+      "links": [
+        {
+          "label": "ロイター",
+          "href": "https://www.reuters.com/jp/markets/japan/2NFHKIVVJNOQJGO4J2FITIK7ZY-2026-12-30/"
+        }
+      ]
+    },
+    {
+      "headline": "円が一時急に上昇、介入の観測",
+      "detail": "年末で取引が少ない中、円が一時1ドル＝162円05銭まで上がり、政府が円を買い支えたのではとの見方が広がった。専門家からは「動きが小さく介入ではなさそう」との声も。",
+      "links": [
+        {
+          "label": "The Japan Times",
+          "href": "https://www.japantimes.co.jp/business/2026/12/30/markets/yen-sudden-spike/"
+        }
+      ]
+    },
+    {
+      "headline": "米国防総省「中国が台湾侵攻への力を強化」",
+      "detail": "年次報告書で、中国軍が台湾を攻める場合に必要な陸・海・空の共同作戦の能力を高めていると指摘した。",
+      "links": [
+        {
+          "label": "Taipei Times",
+          "href": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/31/2003870386"
+        }
+      ]
+    },
+    {
+      "headline": "年末のサイバー攻撃で銀行が守りを強化",
+      "detail": "年末年始に金融サービスを狙う攻撃が相次ぎ、アジアやヨーロッパの銀行が対策を強化。中国では資金を盗まれた銀行が手作業での確認を再開した。",
+      "links": [
+        {
+          "label": "ロイター",
+          "href": "https://www.reuters.com/legal/government/wrapup-banks-tighten-cyber-defences-amid-wave-year-end-attacks-2026-12-30/"
+        }
+      ]
+    },
+    {
+      "headline": "イスラエルがレバノン北部を攻撃",
+      "detail": "ヒズボラ（レバノンの武装組織）向けの武器を運んでいたとしてバスをドローンで攻撃。6月の停戦合意後、北部への攻撃は初めてで、レバノン軍は「武器は見つからなかった」としている。",
+      "links": [
+        {
+          "label": "アルジャジーラ",
+          "href": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june"
+        }
+      ]
+    }
+  ],
+  "topPicks": [
+    {
+      "target": "issues-0",
+      "label": "AirPods Pro 3の容量バグ、まだ未修正"
+    },
+    {
+      "target": "repair-0",
+      "label": "三菱UFJ銀行アプリ、1/12からiOS 18必須"
+    },
+    {
+      "target": "repair-1",
+      "label": "Apple初売りは1/2〜1/5、来店増に注意"
+    }
+  ]
+}
