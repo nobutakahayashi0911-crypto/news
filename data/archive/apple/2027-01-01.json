@@ -1,0 +1,404 @@
+{
+  "schemaVersion": 1,
+  "edition": {
+    "date": "2027-01-01",
+    "time": "08:00",
+    "label": "2027年1月1日（金）8時台（日本時間）の版。",
+    "updatedAt": "2027-01-01T08:25:00+09:00"
+  },
+  "point": [
+    {
+      "text": "新製品・新OSはなし。古いiOSのiPhoneを狙うサイト経由の攻撃が急に増えているので、iOS 27.3.1への更新をすすめる日です。2019年の15インチMacBook Proが修理対象外に、みずほ銀行アプリは1/3朝8時まで休止中（故障ではない）、明日1/2からApple初売り。Appleのサービスはすべて正常です。"
+    }
+  ],
+  "repair": [
+    {
+      "tag": "🆕",
+      "important": true,
+      "short": "2019年15インチMacBook Proが修理終了",
+      "headline": "2019年の15インチMacBook Proが「オブソリート（修理終了）製品」に。タッチバー付き15インチは全機種が修理対象外に",
+      "detail": "Appleが12月31日、2019年の15インチMacBook Proを「ビンテージ（部品があれば修理できる）」から「オブソリート（基本的に修理できない）」へ移しました。2018年モデルは約4カ月前にすでに移っています。ただしMacのノートは、販売終了から最大10年まではバッテリー交換だけ受けられる場合があります（部品の在庫しだい）。",
+      "note": "2019年15インチMacBook Proの持ち込みは、基本的に本体修理を受けられない。バッテリー交換だけは在庫しだいで可能な場合があるので確認を。データ移行・買い替えの相談が増えそう。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete/"
+        },
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "みずほアプリ、1/3朝8時まで休止",
+      "headline": "みずほ銀行アプリとネットバンキングが1月1日午前2時〜3日午前8時まで休止中",
+      "detail": "システムの安全を守るための予防措置で、この間はスマホやパソコンから残高確認も振り込みもできません。急ぎの振り込みはATMで。アプリの対応iOSも18.7.7以上に引き上げられています。",
+      "note": "「みずほのアプリが開かない」はiPhoneの故障ではない。3日朝8時以降に再確認してもらう。iOS 18.7.7未満なら更新も案内。",
+      "links": [
+        {
+          "label": "MediaDogs",
+          "href": "https://mediadogs.jp/2026/12/29/mizuho-bank-app-newyear-stop/"
+        },
+        {
+          "label": "AAPL Ch.",
+          "href": "https://applech2.com/archives/20261229-mizuho-bank-for-iphone-ios-18-7-7.html"
+        }
+      ]
+    },
+    {
+      "tag": "明日から",
+      "short": "Apple初売りは1/2〜1/5、来店増に注意",
+      "headline": "Appleの初売りは明日1月2日〜5日。対象30製品でギフトカード最大48,000円分",
+      "detail": "iPhone 17やiPhone Airも新たに対象に。新品のiPhone・iPad・Macを買うとApple Oneが3カ月無料になる特典もあり、初めて設定してから3カ月以内に「設定」の「購入に含まれるサービス」から申し込めます。",
+      "note": "初売り期間はお店が混み、新しい端末のデータ移行や設定の相談も増えそう。Genius Barの予約が取りにくくなる可能性あり。",
+      "links": [
+        {
+          "label": "Apple Newsroom",
+          "href": "https://www.apple.com/jp/newsroom/2026/12/apple-celebrates-new-year-in-japan-with-unique-experiences-in-store-and-online/"
+        },
+        {
+          "label": "ゴリミー",
+          "href": "https://gori.me/apple/apple-news/174350"
+        },
+        {
+          "label": "iPhone Mania",
+          "href": "https://iphone-mania.jp/apple-611165/"
+        }
+      ]
+    },
+    {
+      "short": "三菱UFJ銀行アプリ、1/12からiOS 18必須に",
+      "headline": "三菱UFJ銀行アプリが2027年1月12日以降、iOS 18未満のiPhoneで使えなくなる",
+      "detail": "不正送金対策で、3大メガバンクすべてがiOS 18以上を求める形に。iOS 18にできないiPhone（iPhone X、8/7/6s、SE第1世代など）で「MUFGあんしんパス」を登録している人は、1月12日より前にアプリの［マイページ］→［MUFGあんしんパス・ワンタイムパスワード］→［MUFGあんしんパスの解除］をしておかないと、パソコンからも三菱UFJダイレクトにログインできなくなります。",
+      "note": "古いiPhoneで「銀行アプリが使えない」相談は故障ではなく銀行側の条件。iOS 18にできない機種なら、あんしんパスの解除を先に案内。",
+      "links": [
+        {
+          "label": "AAPL Ch.",
+          "href": "https://applech2.com/archives/20261230-mufj-bank-iphone-app-requires-ios-18-from-january-2027.html"
+        }
+      ]
+    },
+    {
+      "short": "AirPods Pro 3の容量バグ、故障ではない",
+      "headline": "AirPods Pro 3でiPhoneの容量が減る件は、引き続き未修正",
+      "detail": "12月31日の時点でAppleからの修正・発表はありません。くわしくは「窓口に来そうな不具合」へ。",
+      "note": "本体交換や初期化では直らない。今はAirPodsのペアリング解除が唯一の止め方と伝える。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone/"
+        }
+      ]
+    },
+    {
+      "headline": "新しい無償修理プログラム・リコールや修理料金の変更は出ていません",
+      "links": [
+        {
+          "label": "Apple 修理サービスプログラム",
+          "href": "https://support.apple.com/ja-jp/service-programs"
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "short": "AirPods Pro 3でiPhoneの空き容量が減る",
+      "headline": "AirPods Pro 3をつなぐとiPhoneの「システムデータ」が増え続け、空き容量が減る → まだ直っていない（12/31も新しい発表なし）",
+      "detail": "AirPods Pro 3（ファームウェア9B47）をつなぐたび、iPhoneが同じ更新ファイルを何度も溜めこむ不具合（ユーザーの報告）。iOS 27.3.1で初期化しても23分後に再発、Redditでは11分で3.44GB減った例も。MacRumorsはiOS 27.4ベータでも再現。Appleは公式には未対応で、サポートが専門部署へ引き継いだ段階。",
+      "note": "「設定」→「Bluetooth」でAirPodsの登録を解除すると止まり、容量も少しずつ戻る（つなぎ直すと再発）。本体の故障ではないので交換は不要。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone/"
+        },
+        {
+          "label": "AppleInsider",
+          "href": "https://appleinsider.com/articles/26/12/29/airpods-pro-3-firmware-issue-is-filling-up-your-iphones-storage"
+        }
+      ]
+    },
+    {
+      "tag": "更新",
+      "short": "銀行アプリが古いiOSで動かない（三菱UFJも追加）",
+      "headline": "銀行・決済アプリが古いiOSで使えない（楽天ペイ残高もiOS 18.7.13以上が必要に／みずほは1/3朝8時までアプリ休止中）",
+      "detail": "三井住友・みずほ・りそな・ゆうちょ・楽天銀行に続き、三菱UFJ銀行も1月12日からiOS 18以上が必要に。楽天ペイも「楽天ペイ残高」を使うにはiOS 18.7.13以上とアプリ9.20.1が必要になりました。さらにみずほ銀行は安全のための予防措置として、1月1日午前2時〜3日午前8時までアプリとネットバンキングを止めています。どれもiPhoneの故障やAppleの不具合ではありません。",
+      "note": "まず「設定」→「一般」→「ソフトウェアアップデート」で最新にできるか確認。できない機種は買い替えの相談に。",
+      "links": [
+        {
+          "label": "ケータイ Watch（楽天ペイ）",
+          "href": "https://k-tai.watch.impress.co.jp/docs/news/2168570.html"
+        },
+        {
+          "label": "MediaDogs（みずほ休止）",
+          "href": "https://mediadogs.jp/2026/12/29/mizuho-bank-app-newyear-stop/"
+        },
+        {
+          "label": "AAPL Ch.（三菱UFJ）",
+          "href": "https://applech2.com/archives/20261230-mufj-bank-iphone-app-requires-ios-18-from-january-2027.html"
+        }
+      ]
+    },
+    {
+      "short": "iOS 27.3.1の電池減り・画面切替不調（継続）",
+      "headline": "iOS 27.3.1更新後の電池減り・アプリ切り替えや通知の不調（ユーザーの報告）→ 変わりなし",
+      "detail": "iOS 27.3.1適用後に電池の減りが早い、アプリ切り替え画面が飛ぶ、リマインダー通知がずれるといった少数報告が続いています（Apple未公表）。 Xでは「27.3.1後にAirPods Pro 2が何度も切れる」という投稿もありますが、同じ1人の投稿のみです。",
+      "note": "電池は「設定」→「バッテリー」で最大容量とアプリ別消費を確認し、更新直後なら2〜3日様子見。画面切替は「設定」→「アクセシビリティ」→「動作」→「視差効果を減らす」のオン／オフ切替と再起動を試す。",
+      "links": [
+        {
+          "label": "MacRumors Forums",
+          "href": "https://forums.macrumors.com/threads/apple-releases-ios-27-3-1-with-security-fixes.2497085/"
+        }
+      ]
+    },
+    {
+      "short": "macOS 27.3でLogi Options+等に強い警告",
+      "headline": "macOS 27.3で「Logi Options+」など外部ツールに「データを保護できない」警告（ロジクールが公式案内）",
+      "detail": "macOS 27.3搭載Macでロジクール製マウス・キーボード用ソフト等を入れると強い警告が出る件について、メーカー側が「ウイルスではなくOSの仕様変更」と案内しAppleへ改善を要望中です。",
+      "note": "基本操作だけなら許可不要。カスタムボタン等を使う場合のみ「システム設定」→「プライバシーとセキュリティ」で許可するよう案内。",
+      "links": [
+        {
+          "label": "AAPL Ch.",
+          "href": "https://applech2.com/archives/20261225-logi-options-plus-protection-override-in-macos-27-3.html"
+        },
+        {
+          "label": "ゴリミー",
+          "href": "https://gori.me/macosx/macosx-news/174334"
+        }
+      ]
+    },
+    {
+      "short": "HomePodのSiri AIで家電操作不可（継続）",
+      "headline": "HomePodで「Siri AI」をオンにすると一部の他社製スマート家電が動かなくなる（Apple公式）→ 変わりなし",
+      "detail": "HomePodソフトウェア27.3でSiri AIを有効にすると、一部スマート家電を声で操作できなくなる既知の症状です。",
+      "note": "故障ではない。一時回避として「ホーム」アプリでHomePodの設定から「Siri AI」をオフにするよう案内。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/"
+        }
+      ]
+    },
+    {
+      "short": "モバイル通信が消える・eSIM圏外（継続）",
+      "headline": "モバイル通信が消える・eSIMが切れて「圏外」になる（iOS 27.2〜27.3、ユーザーの報告）→ 変わりなし",
+      "detail": "iPhoneのiOS 27.2以降で通信が突然切れる報告が複数あります（Apple未公表）。",
+      "note": "ハード故障と決める前に機内モードのオン／オフ、再起動、VPNやプライベートリレーをオフ、「設定」→「モバイル通信」→「音声通話とデータ」で5Gスタンドアロンをオフ、「設定」→「一般」→「転送またはiPhoneをリセット」→「リセット」→「ネットワーク設定をリセット」（写真やデータは消えない）を順に試す。",
+      "links": [
+        {
+          "label": "iOS 27 Bug Tracker",
+          "href": "https://www.techbetweenthelines.com/cellular-service-drops-after-ios-2721/"
+        }
+      ]
+    },
+    {
+      "short": "画面無反応・Wi-Fi/5G通信不調（継続）",
+      "headline": "画面をさわっても反応しない（約100件）、Wi-Fi接続中なのに読み込めない・5Gが遅い（iOS 27系）→ 変わりなし",
+      "detail": "iOS 27系でタッチ無反応（約100件の報告）や、Wi-Fiマークは出ているのにアプリがオフライン扱いになる症状が続いています（Apple未公表）。",
+      "note": "強制再起動（音量上→音量下→サイドボタン長押し）とVPN・プライベートリレーのオフ、ネットワーク設定リセット（データは消えない）をまず確認。",
+      "links": [
+        {
+          "label": "iOS 27 Bug Tracker（画面）",
+          "href": "https://www.techbetweenthelines.com/touchscreen-unresponsive-after-ios-27-update/"
+        },
+        {
+          "label": "iOS 27 Bug Tracker（一覧）",
+          "href": "https://www.techbetweenthelines.com/ios-27-problems-and-fixes/"
+        }
+      ]
+    }
+  ],
+  "status": [
+    {
+      "headline": "Appleのサービスはすべて正常です（全66サービス稼働中、1/1 8時台・日本時間に確認）",
+      "links": [
+        {
+          "label": "Apple システム状況",
+          "href": "https://www.apple.com/jp/support/systemstatus/"
+        }
+      ]
+    }
+  ],
+  "official": [
+    {
+      "headline": "この24時間でAppleの新製品発表や新しいOS・ファームウェア配信はありません",
+      "detail": "最新は12月21日（日本では22日）配信のiOS／iPadOS／macOS 27.3.1のままです。iOS 27.4はベータ版をテスト中。",
+      "links": [
+        {
+          "label": "Apple セキュリティアップデート",
+          "href": "https://support.apple.com/ja-jp/100100"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "important": true,
+      "short": "古いiPhoneを狙う攻撃が急増、更新を",
+      "headline": "古いiOSのiPhoneを狙う攻撃「d0wnp0ur」が急速に改良中。iOS 27.3以降なら対策済み",
+      "detail": "セキュリティ会社iVerifyなどによると、乗っ取られたWebサイトを開くだけで、パスワードなしでアカウントに入れるログイン情報を盗まれるおそれがある攻撃です。公開された攻撃コードが12月27日から約14時間で実際のサイトに使われ、その後433回も手直しされました。中心のSafariの穴（セキュリティの穴）はiOS 27.3で修正済みですが、約3億5000万台のiPhoneがまだ更新していない見込みです。",
+      "note": "古いiOSのままのお客さまには「設定」→「一般」→「ソフトウェアアップデート」でiOS 27.3.1への更新をすすめる理由になる。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year/"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "Mac版Officeは1/31までに更新ツールを",
+      "headline": "Mac版のMicrosoft Officeは1月31日までに更新ツール「AutoUpdate 4.87」以上が必要",
+      "detail": "Appleが2月1日に古い証明書の発行元を廃止するため、古い更新ツールのままだとWordやExcelの更新（セキュリティ修正を含む）が届かなくなります。アプリ自体は開けて、期限後でも新しい版を入れ直せます。Mac App Storeから入れたOfficeは関係ありません。確認はWordなどの「ヘルプ」→「更新プログラムのチェック」で。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/31/office-mac-updates-stop-after-january-31/"
+        }
+      ]
+    }
+  ],
+  "buzz": [
+    {
+      "tag": "🆕",
+      "headline": "アメリカでSiriの録音をめぐる9500万ドルの和解金、2回目の支払いが始まる",
+      "detail": "2019年の訴訟（Siriが会話を無断で録音したという訴え）の和解。対象はアメリカの請求者で、Appleは不正を否定しています。日本は対象外です。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/31/second-payouts-begin-apple-siri-privacy-settlement/"
+        }
+      ]
+    },
+    {
+      "tag": "【噂】",
+      "short": "【噂】将来のiPhoneはカメラボタンが簡単に？",
+      "headline": "【噂】iOS 27.4ベータに、カメラコントロールボタンを「なぞる操作なし」にする準備が見つかる",
+      "detail": "リーカーpdfu氏の発見。ボタンがタッチ操作に対応しているかを確認する仕組みと、軽く押すだけで撮れる隠し設定が入っていた。iPhone 18やiPhone 18eでは押すだけのシンプルなボタンになる可能性。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models/"
+        }
+      ]
+    },
+    {
+      "tag": "【噂】",
+      "short": "【噂】iPhone 18は4色？",
+      "headline": "【噂】iPhone 18のカラーはホワイト／ブラック／ピンク／グリーンの4色との噂",
+      "detail": "正式な色の名前は違う可能性があります。",
+      "links": [
+        {
+          "label": "iPhone Mania",
+          "href": "https://iphone-mania.jp/iphone18-611178/"
+        }
+      ]
+    },
+    {
+      "headline": "MacRumorsが「2027年にAppleが出すもの」をまとめ（AIメガネ、iPhone 20、春のiPhone 18など）",
+      "detail": "噂ベースのまとめ記事です。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/guide/what-to-expect-from-apple-2027/"
+        }
+      ]
+    }
+  ],
+  "world": [
+    {
+      "headline": "ロシアとウクライナ、年末年始の一時停戦が発効",
+      "detail": "日本時間12月31日午前6時すぎに停戦が始まりました。直前にロシアの大規模な攻撃があり、守られるかはまだわかりません。",
+      "links": [
+        {
+          "label": "NHK",
+          "href": "https://news.web.nhk/newsweb/na/nd-20261231de99566"
+        }
+      ]
+    },
+    {
+      "headline": "ロ・ウ、2日間で700人ずつ捕虜を交換",
+      "detail": "12月30・31日に350人ずつ戻り、今回の戦争で最大規模の交換に。さらに500人規模の交換でも合意しています。",
+      "links": [
+        {
+          "label": "RFE/RL",
+          "href": "https://www.rferl.org/a/ukraine-russia-prisoner-exchange-new-years-ceasefire-pows/33931190.html"
+        }
+      ]
+    },
+    {
+      "headline": "米国のキューバ攻撃後、ハバナに軍が展開",
+      "detail": "米国が月曜にハバナの海軍造船所を空爆。木曜には革命広場などに戦車が置かれ、兵士が巡回しました。",
+      "links": [
+        {
+          "label": "AP",
+          "href": "https://apnews.com/article/cuba-us-attack-strikes-military-16aac6eb07ca531a96da00db1421c91e"
+        }
+      ]
+    },
+    {
+      "headline": "米国株、売られて2026年の取引を終える",
+      "detail": "大晦日はS&P500が0.9%下落。月ごとでは4か月連続の下げ（2011年以来の長さ）ですが、年間では6.1%の上昇でした。",
+      "links": [
+        {
+          "label": "AP",
+          "href": "https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2"
+        }
+      ]
+    },
+    {
+      "headline": "年始の日本に大雪の恐れ、気象庁が緊急会見",
+      "detail": "元日から日本海側を中心に大雪。1月2〜3日に北陸で100cmの予想も。交通が大きく乱れるおそれがあり、移動に注意を。",
+      "links": [
+        {
+          "label": "The Japan Times",
+          "href": "https://www.japantimes.co.jp/news/2026/12/31/japan/japan-new-year-major-winter-storm/"
+        }
+      ]
+    },
+    {
+      "headline": "コンゴ政府と反政府勢力、1か月の戦闘休止で合意",
+      "detail": "東部で戦闘が激しくなり、ここ数週間で数十万人が避難。人道目的で1か月間戦いを止めると共同で発表しました。",
+      "links": [
+        {
+          "label": "Reuters",
+          "href": "https://www.reuters.com/world/africa/congo-rwanda-backed-rebels-announce-one-month-pause-fighting-east-2026-12-31/"
+        }
+      ]
+    },
+    {
+      "headline": "トランプ大統領、米国からソマリアへの送金を禁止",
+      "detail": "大統領令に署名。在米ソマリア人の家族への仕送りが止まり、生活の支えが断たれる心配が出ています。",
+      "links": [
+        {
+          "label": "Reuters",
+          "href": "https://www.reuters.com/world/us/trump-signs-order-end-money-transfers-somalia-us-white-house-says-2026-12-31/"
+        }
+      ]
+    },
+    {
+      "headline": "中国の習主席、プーチン氏に新年のあいさつ",
+      "detail": "2027年も密に交流すると表明。この1年で中ロの貿易額は過去最高になったと述べました。",
+      "links": [
+        {
+          "label": "共同通信",
+          "href": "https://english.kyodonews.net/articles/-/95922"
+        }
+      ]
+    }
+  ],
+  "topPicks": [
+    {
+      "target": "official-1",
+      "label": "古いiPhoneを狙う攻撃が急増、iOS 27.3.1へ"
+    },
+    {
+      "target": "repair-0",
+      "label": "2019年15インチMacBook Proが修理終了に"
+    },
+    {
+      "target": "repair-1",
+      "label": "みずほアプリは1/3朝8時まで休止（故障ではない）"
+    }
+  ]
+}
