@@ -1,0 +1,1467 @@
+{
+  "schemaVersion": 1,
+  "edition": {
+    "date": "2027-01-02",
+    "time": "7:00",
+    "slot": "morning",
+    "label": "2027年1月2日（土）朝7時の版（日本時間）",
+    "summary": "1月1日朝7時ごろから1月2日朝までの大きな動き。",
+    "updatedAt": "2027-01-02T06:37:12+09:00"
+  },
+  "headline": "英国が在イラン大使館職員を退避／米がカナダ車関税を35%へ／露ウクライナの停戦終了",
+  "legend": [
+    "🟢 高い＝公式発表や複数の大手メディアが報道",
+    "🟡 中くらい＝大手1社の報道や続報待ち",
+    "🔴 低い＝SNS上の情報や未確認"
+  ],
+  "conclusions": [
+    {
+      "label": "イラン情勢で英国が職員退避",
+      "text": "英国が在イラン大使館の職員を一時退避させた。トランプ氏は差し迫った攻撃計画はないと述べている（BBC、The Guardian）。 🟢"
+    },
+    {
+      "label": "通商摩擦が自動車とEVに拡大",
+      "text": "米国はカナダ産自動車などへの関税を35%に引き上げる方針で、中国商務省は中国車禁止法への対抗措置を表明した（BBC、産経新聞）。 🟢"
+    },
+    {
+      "label": "停戦終了、関西は大雪警戒",
+      "text": "ロシアとウクライナの48時間停戦が2日朝に終わった。近畿では2日夜遅くにかけて大雪の見込み（共同通信、テレビ山口）。 🟢"
+    }
+  ],
+  "topics": [
+    {
+      "id": "t1",
+      "rank": 1,
+      "flag": "🇬🇧🇺🇸🇮🇷",
+      "title": "前回の続報：英国が在イラン大使館の職員を一時退避、各国は外交協議を加速",
+      "short": "英国が在イラン大使館職員を退避",
+      "lead": "英国は安全上の予防措置としてイランの大使館職員を一時退避させた。トランプ氏は差し迫った攻撃計画はないと述べる一方、周辺国との協議が動いている。",
+      "investStars": 5,
+      "importanceStars": 5,
+      "confidence": "🟢高い",
+      "image": {
+        "file": "iran-0102m.jpg",
+        "alt": "テヘラン北部の高速道路と雪をかぶったアルボルズ山脈",
+        "caption": "写真：テヘラン北部の高速道路と雪をかぶったアルボルズ山脈（ATTA KENARE / AFP via Getty Images／BBC）",
+        "ratio": "883/497"
+      },
+      "what": [
+        {
+          "label": "前回の続報",
+          "text": "前回、トランプ氏がイランへの大規模攻撃再開を検討していると伝えたが、同氏は米国時間12月31日、差し迫った計画はないと述べた。BBCによると、全面的な敵対行為は終わったものの、両国の散発的な攻撃は続いている（BBC）。 🟢"
+        },
+        {
+          "label": "英国の退避",
+          "text": "英国外務省は安全上の「予防措置」として、在イラン大使館の英国職員を一時的に退避させたと発表した。大使館は遠隔で業務を続ける（BBC、The Guardian）。 🟢"
+        },
+        {
+          "label": "イスラエルの警戒",
+          "text": "イスラエル軍は即応態勢を引き上げて警戒している。アクシオスは、トランプ氏が米国時間1月1日にも国家安全保障の担当者と協議する予定だと報じた（The Guardian）。 🟡"
+        },
+        {
+          "label": "地域の協議",
+          "text": "イラン外務省は数日中に、エジプト、パキスタン、カタール、サウジアラビア、トルコの外相らとテヘランで協議する予定（The Guardian）。 🟡"
+        }
+      ],
+      "table": {
+        "columns": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "英国の今回の退避発表",
+            "1月1日（英国外務省の更新）"
+          ],
+          [
+            "過去の一時退避",
+            "2026年2月、2026年7月"
+          ],
+          [
+            "地域協議に参加予定の国",
+            "イランと5か国"
+          ],
+          [
+            "米国の攻撃再開の決定",
+            "未決定との報道"
+          ]
+        ]
+      },
+      "why": [
+        {
+          "label": "再度の拡大リスク",
+          "text": "英国外務省は、中東情勢は依然として非常に予測しにくく、突然悪化する危険が高いとしている（BBC）。 🟢"
+        },
+        {
+          "label": "過去と同じ措置",
+          "text": "英国は2026年2月の米イスラエルによる攻撃開始直前と、7月の戦闘再開時にも大使館職員を一時退避させていた（BBC）。 🟢"
+        },
+        {
+          "label": "外交の余地",
+          "text": "カタールの首長はトランプ氏との電話会談で、対話と外交による解決を優先するよう求めた（The Guardian）。 🟢"
+        }
+      ],
+      "invest": [
+        {
+          "label": "原油価格",
+          "text": "戦闘が拡大すれば原油価格がさらに上がり、航空・運輸など燃料費の大きい企業の負担になる可能性がある。 🟡"
+        },
+        {
+          "label": "緩和した場合",
+          "text": "地域協議で緊張が和らげば、原油や株式市場のリスク回避が落ち着く可能性がある。 🟡"
+        },
+        {
+          "label": "週末の注意",
+          "text": "日米の株式市場は休場中で、週明けの取引開始時に週末の動きがまとめて反映される可能性がある。 🟡"
+        }
+      ],
+      "links": [
+        {
+          "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+          "site": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o"
+        },
+        {
+          "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+          "site": "The Guardian",
+          "href": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel"
+        }
+      ]
+    },
+    {
+      "id": "t2",
+      "rank": 2,
+      "flag": "🇺🇸🇨🇦",
+      "title": "トランプ氏、カナダ産の自動車・主要部品への関税を25%から35%へ引き上げ",
+      "short": "米がカナダ車関税を35%に",
+      "lead": "カナダで生産するトヨタやホンダ、日系部品メーカーへの影響が懸念される。カナダのカーニー首相は協定違反だと反発した。",
+      "investStars": 5,
+      "importanceStars": 5,
+      "confidence": "🟢高い",
+      "image": {
+        "file": "canada-0102m.jpg",
+        "alt": "カナダ・オンタリオ州のホンダ工場に並ぶ自動車",
+        "caption": "写真：カナダ・オンタリオ州のホンダ工場に並ぶ自動車（AFP時事／時事通信／Yahoo!ニュース）",
+        "ratio": "640/480"
+      },
+      "what": [
+        {
+          "label": "関税引き上げ",
+          "text": "トランプ米大統領は米国時間12月31日、カナダから輸入する自動車と部品への関税を25%から35%に引き上げる布告に署名した（BBC、時事通信）。 🟢"
+        },
+        {
+          "label": "部品にも課税",
+          "text": "これまで米・メキシコ・カナダ協定（USMCA）で関税が免除されていたカナダ産の主要自動車部品にも35%を課す（時事通信）。 🟢"
+        },
+        {
+          "label": "発動時期の報道差",
+          "text": "BBCは1週間後に発効すると報じ、時事通信は発動日は現時点で未定と報じている。正確な日付は不明（BBC、時事通信）。 🟡"
+        },
+        {
+          "label": "カナダの反発",
+          "text": "カーニー首相は、全く正当化できずUSMCAに基づく米国の義務に違反すると批判した（BBC、時事通信）。 🟢"
+        }
+      ],
+      "table": {
+        "columns": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "関税率",
+            "25% → 35%"
+          ],
+          [
+            "対象",
+            "カナダ産乗用車、主要自動車部品"
+          ],
+          [
+            "自動車産業の直接雇用（カナダ）",
+            "12万5,000人"
+          ],
+          [
+            "同（メキシコ）",
+            "80万人"
+          ],
+          [
+            "同（米国）",
+            "100万人"
+          ],
+          [
+            "発動日",
+            "不明（BBCは1週間後、時事通信は未定）"
+          ]
+        ]
+      },
+      "why": [
+        {
+          "label": "日系メーカー",
+          "text": "カナダでSUVなどを製造して米国へ輸出するトヨタやホンダ、日系部品メーカーに影響が広がる恐れがある（時事通信）。 🟢"
+        },
+        {
+          "label": "北米の供給網",
+          "text": "北米の自動車産業はカナダ、米国、メキシコの間で深く結びついている（BBC）。 🟢"
+        },
+        {
+          "label": "交渉の可能性",
+          "text": "トランプ氏は、両国はおそらく合意に至ると述べた（BBC）。 🟢"
+        }
+      ],
+      "invest": [
+        {
+          "label": "日本の自動車株",
+          "text": "日本市場は米大納会後の休場中にこのニュースが出たため、1月4日の大発会で自動車株の反応が注目される。 🟡"
+        },
+        {
+          "label": "部品・サプライチェーン",
+          "text": "部品への新たな課税は、生産コストや供給網を通じて部品メーカーの利益を圧迫する可能性がある。 🟡"
+        },
+        {
+          "label": "合意リスク",
+          "text": "両国が妥協すれば関税の影響が和らぐ可能性があり、交渉の続報が焦点になる。 🟡"
+        }
+      ],
+      "links": [
+        {
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "site": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cxr556j571y1o"
+        },
+        {
+          "title": "対カナダ車関税35％へ　日本メーカーに打撃　米大統領",
+          "site": "時事通信（Yahoo!ニュース）",
+          "href": "https://news.yahoo.co.jp/articles/44bfcc302e06f6471de5b9867ec7d116e08b69dc"
+        }
+      ]
+    },
+    {
+      "id": "t3",
+      "rank": 3,
+      "flag": "🇯🇵",
+      "title": "【関西】前回の続報：近畿は2日夜遅くにかけて大雪、北部は高波にも警戒",
+      "short": "関西は2日も大雪と高波に警戒",
+      "lead": "大阪管区気象台は、近畿では2日夜遅くにかけて大雪になる見込みとしている。兵庫県では短時間に雪が強まる恐れが示された。",
+      "investStars": 2,
+      "importanceStars": 4,
+      "confidence": "🟢高い",
+      "image": {
+        "file": "snow-01m.jpg",
+        "alt": "雪に覆われた空港に駐機する飛行機",
+        "caption": "写真：雪に覆われた空港に駐機する飛行機（NHK）",
+        "ratio": "1200/675"
+      },
+      "what": [
+        {
+          "label": "前回の続報",
+          "text": "前回、元日からの近畿の冬の嵐への警戒を伝えた。大阪管区気象台は1日15時40分、近畿で2日夜遅くにかけて大雪になる見込みだと発表した（テレビ山口）。 🟢"
+        },
+        {
+          "label": "大阪の寒さ",
+          "text": "TBSによると、2日の大阪の予想最高気温は8℃、東京は11℃（TBS NEWS DIG）。 🟡"
+        },
+        {
+          "label": "北海道の猛吹雪",
+          "text": "北海道では2日朝にかけて、数年に一度の猛吹雪となる恐れがあった（TBS NEWS DIG）。 🟡"
+        },
+        {
+          "label": "この先の見通し",
+          "text": "冬型の気圧配置が続き、日本海側ではこの先も雪の日が多く、積雪がさらに増える見込み（TBS NEWS DIG）。 🟢"
+        }
+      ],
+      "table": {
+        "columns": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "近畿北部山地の降雪予想",
+            "多い所で60センチ（1日18時〜2日18時）"
+          ],
+          [
+            "近畿北部平地の降雪予想",
+            "多い所で30センチ（同時刻）"
+          ],
+          [
+            "近畿中部山地の降雪予想",
+            "多い所で35センチ（同時刻）"
+          ],
+          [
+            "近畿北部の波",
+            "6メートル（1日〜2日）"
+          ],
+          [
+            "2日の予想最高気温",
+            "大阪8℃／東京11℃／札幌−4℃"
+          ]
+        ]
+      },
+      "why": [
+        {
+          "label": "交通障害",
+          "text": "近畿北部では積雪や路面凍結による交通障害が警戒され、北部では2日夜遅くにかけて高波にも警戒が必要（テレビ山口）。 🟢"
+        },
+        {
+          "label": "農業・建物",
+          "text": "ビニールハウスやカーポートなどの倒壊の恐れがあり、農作物の管理も呼びかけられた（テレビ山口）。 🟢"
+        }
+      ],
+      "invest": [
+        {
+          "label": "物流・鉄道",
+          "text": "交通の乱れが続けば、物流や鉄道、観光関連の売上に影響する可能性がある。 🟡"
+        },
+        {
+          "label": "電力需要",
+          "text": "厳しい寒さが長引くと、暖房用の電力やガスの需要が増える可能性がある。 🟡"
+        }
+      ],
+      "links": [
+        {
+          "title": "【近畿 大雪情報】2日夜遅くにかけ「大雪に警戒」 大阪・京都・兵庫・奈良・和歌山・滋賀の雪や風は？",
+          "site": "テレビ山口（Yahoo!ニュース）",
+          "href": "https://news.yahoo.co.jp/articles/a550bc1425ecb2e9a50bf273b9baa557eded0bb0"
+        },
+        {
+          "title": "日本海側は広く雪が降り、山沿いを中心に大雪となるおそれ　新春寒波の影響きょうも続く",
+          "site": "TBS NEWS DIG（Yahoo!ニュース）",
+          "href": "https://news.yahoo.co.jp/articles/fbbe8eb853c6b4d1cdd1465e97e3cb7d52504fbe"
+        }
+      ]
+    },
+    {
+      "id": "t4",
+      "rank": 4,
+      "flag": "🇷🇺🇺🇦",
+      "title": "前回の続報：ロシアとウクライナの48時間停戦が終了、キーウなどに空襲警報",
+      "short": "露ウクライナ停戦終了、空襲警報",
+      "lead": "年末年始の一時停戦は2日6時1分（日本時間）に終了した。終了とほぼ同時にキーウなどで空襲警報が発令された。",
+      "investStars": 3,
+      "importanceStars": 5,
+      "confidence": "🟢高い",
+      "image": {
+        "file": "ukraine-0102m.jpg",
+        "alt": "ロシアのプーチン大統領とウクライナのゼレンスキー大統領",
+        "caption": "写真：ロシアのプーチン大統領とウクライナのゼレンスキー大統領（ゲッティ＝共同／南日本新聞）",
+        "ratio": "450/303"
+      },
+      "what": [
+        {
+          "label": "前回の続報",
+          "text": "前回お伝えした米国仲介の48時間の一時停戦は、2日6時1分（日本時間）に終了した（共同通信）。 🟢"
+        },
+        {
+          "label": "空襲警報",
+          "text": "停戦終了とほぼ同じ時間に、ウクライナの首都キーウなどで空襲警報が発令された（共同通信）。 🟡"
+        },
+        {
+          "label": "双方の違反主張",
+          "text": "ウクライナ軍参謀本部はロシア軍による違反を5,726件と発表し、民間人6人が死亡、15人が負傷したとした。ロシア国防省はウクライナ側の違反が約4,000件あったと主張した（共同通信）。 🟢"
+        },
+        {
+          "label": "次の停戦",
+          "text": "3回目の一時停戦は1月6〜8日に実施される予定（共同通信）。 🟡"
+        }
+      ],
+      "table": {
+        "columns": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "停戦終了",
+            "1月2日 6:01（日本時間）"
+          ],
+          [
+            "ウクライナ側が主張する違反",
+            "5,726件"
+          ],
+          [
+            "ロシア側が主張する違反",
+            "約4,000件"
+          ],
+          [
+            "ウクライナの民間人の被害",
+            "6人死亡、15人負傷"
+          ],
+          [
+            "次回の一時停戦",
+            "1月6〜8日の予定"
+          ]
+        ]
+      },
+      "why": [
+        {
+          "label": "攻撃再開の恐れ",
+          "text": "停戦終了に合わせた空襲警報が出ており、ロシアによる攻撃再開の恐れがある（共同通信）。 🟡"
+        },
+        {
+          "label": "停戦中の状況",
+          "text": "米欧州軍は1日、長距離攻撃の報告はないが前線での活動は報告されていると説明した（共同通信）。 🟢"
+        }
+      ],
+      "invest": [
+        {
+          "label": "エネルギー・穀物",
+          "text": "戦闘が再び激しくなれば、エネルギー価格や穀物価格が不安定になる可能性がある。 🟡"
+        },
+        {
+          "label": "防衛関連",
+          "text": "停戦が延長されない場合、防衛関連企業への需要が続くとの見方が意識されやすい。 🟡"
+        }
+      ],
+      "links": [
+        {
+          "title": "年末年始の４８時間一時停戦終了　ロシア・ウクライナとも違反主張",
+          "site": "共同通信（南日本新聞）",
+          "href": "https://373news.com/news/national/detail/2027010201000095"
+        },
+        {
+          "title": "一時停戦終了に合わせキーウに空襲警報",
+          "site": "共同通信（Yahoo!ニュース）",
+          "href": "https://news.yahoo.co.jp/articles/4b51a267fd56cf7a4e9a0b4268e9f8282abd76eb"
+        }
+      ]
+    },
+    {
+      "id": "t5",
+      "rank": 5,
+      "flag": "🇨🇳🇺🇸",
+      "title": "前回の続報：中国商務省、米国の中国車禁止法に「断固として対抗措置」",
+      "short": "中国商務省が米国への対抗措置表明",
+      "lead": "中国商務省は1日、米国の中国車禁止法を保護主義だと批判した。具体的な対抗措置の内容と時期は不明。",
+      "investStars": 4,
+      "importanceStars": 4,
+      "confidence": "🟡中くらい",
+      "image": {
+        "file": "china-0102m.jpg",
+        "alt": "中国商務省の門前の看板",
+        "caption": "写真：中国商務省の門前の看板（共同通信／産経新聞）",
+        "ratio": "1200/675"
+      },
+      "what": [
+        {
+          "label": "前回の続報",
+          "text": "前回は中国外務省の反応を伝えた。1日は中国商務省が報道官談話を出し、断固として対抗措置を講じると表明した（産経新聞）。 🟡"
+        },
+        {
+          "label": "中国の批判",
+          "text": "中国商務省は、同法を一国主義・保護主義の措置だとし、WTOの最恵国待遇などの原則に深刻に違反していると非難した（産経新聞）。 🟡"
+        },
+        {
+          "label": "自動車業界",
+          "text": "中国自動車工業協会も1日、中国自動車産業の権益を守る政府の対応を支持する声明を出した（産経新聞）。 🟡"
+        },
+        {
+          "label": "具体策は不明",
+          "text": "商務省は対抗措置を「適切な時期に公表する」とするにとどめ、内容は明らかにしていない（産経新聞）。 🟡"
+        }
+      ],
+      "table": {
+        "columns": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "中国商務省の談話",
+            "1月1日"
+          ],
+          [
+            "米国による中国車の販売禁止",
+            "15年間"
+          ],
+          [
+            "対抗措置の内容",
+            "不明"
+          ],
+          [
+            "対抗措置の公表時期",
+            "不明（「適切な時期」）"
+          ]
+        ]
+      },
+      "why": [
+        {
+          "label": "米中摩擦の拡大",
+          "text": "産経新聞は、米中の経済・貿易関係における新たな火種だと伝えている（産経新聞）。 🟡"
+        },
+        {
+          "label": "米自動車メーカー",
+          "text": "中国商務省は12月中旬、GMなど米自動車メーカーを呼び出して聞き取り調査を行ったことを明らかにしていた（産経新聞）。 🟡"
+        }
+      ],
+      "invest": [
+        {
+          "label": "中国市場の売上",
+          "text": "中国で販売する米国やそのほかの自動車メーカーは、対抗措置の対象になる可能性がある。 🟡"
+        },
+        {
+          "label": "EV市場",
+          "text": "米国向けを失った中国EVメーカーが日本を含む他国への輸出を増やせば、競争が強まる可能性がある。 🟡"
+        }
+      ],
+      "links": [
+        {
+          "title": "中国商務省が米国の中国車禁止法に対抗措置示唆　「国家の主権を守る」　具体策は明かさず",
+          "site": "産経新聞",
+          "href": "https://www.sankei.com/article/20270101-7WDTLBRFGZN4TB67J22RCWVERY/"
+        }
+      ]
+    },
+    {
+      "id": "t6",
+      "rank": 6,
+      "flag": "🇺🇸",
+      "title": "前回の続報：Anthropic、Claudeのチャット題名や位置情報を外部企業へ誤送信",
+      "short": "Anthropicがデータ誤送信を認める",
+      "lead": "Anthropicは、不正防止企業SiftにClaudeのチャットなどのタイトルを2年以上にわたり意図せず送っていたと認めた。会話の全文は共有されていないという。",
+      "investStars": 3,
+      "importanceStars": 4,
+      "confidence": "🟢高い",
+      "image": null,
+      "what": [
+        {
+          "label": "前回の続報",
+          "text": "前回、Anthropicがセキュリティーを優先する方針だと伝えた。同社は新たに、Claudeのチャット、プロジェクト、アーティファクトのタイトルを外部企業Siftへ意図せず送っていたと認めた（The Verge、CNET Japan）。 🟢"
+        },
+        {
+          "label": "対象期間",
+          "text": "ウェブ版とデスクトップ版の全プランが対象で、期間は2024年6月から2026年12月まで（The Verge）。 🟢"
+        },
+        {
+          "label": "会話全文との違い",
+          "text": "Anthropicによると会話の全文やAPIの内容は共有されていないが、タイトルには入力文がそのまま引用される場合があった（CNET Japan）。 🟢"
+        },
+        {
+          "label": "対応",
+          "text": "同社はSiftと協力してデータを削除している。CTOはプライバシー原則を公表し、委託先やデータ収集を監査すると述べた（The Verge）。 🟢"
+        }
+      ],
+      "table": {
+        "columns": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "タイトル送信の期間",
+            "2024年6月〜2026年12月"
+          ],
+          [
+            "対象",
+            "ウェブ版・デスクトップ版の全プラン"
+          ],
+          [
+            "位置情報が共有された可能性",
+            "2025年9月〜2026年7月（モバイルアプリ）"
+          ],
+          [
+            "影響を受けた利用者数",
+            "不明"
+          ]
+        ]
+      },
+      "why": [
+        {
+          "label": "機密情報の可能性",
+          "text": "タイトルには、利用者が付けた案件名や個人名が含まれることもあった（CNET Japan）。 🟢"
+        },
+        {
+          "label": "対象外のサービス",
+          "text": "Claude APIやAmazon Bedrock、Google Vertex AIなどは影響を受けていないという（CNET Japan）。 🟢"
+        }
+      ],
+      "invest": [
+        {
+          "label": "企業のAI導入",
+          "text": "データ管理への不安が続けば、企業が生成AIの利用範囲を厳しく制限する可能性がある。 🟡"
+        },
+        {
+          "label": "セキュリティー需要",
+          "text": "生成AIのプライバシー対策や監査に関わるセキュリティー企業には需要が増える可能性がある。 🟡"
+        }
+      ],
+      "links": [
+        {
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "site": "The Verge",
+          "href": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        },
+        {
+          "title": "Anthropic、2年半にわたり「Claude」のチャットタイトルを外部企業へ誤送信",
+          "site": "CNET Japan（Yahoo!ニュース）",
+          "href": "https://news.yahoo.co.jp/articles/d617cdc94cf9abeb04758aa51341f9e9a7870d83"
+        }
+      ]
+    },
+    {
+      "id": "t7",
+      "rank": 7,
+      "flag": "🇰🇷🇯🇵",
+      "title": "韓国の2026年輸出額が1兆1931億ドル（約193.9兆円）、初めて日本を上回る見通し",
+      "short": "韓国の輸出額、初の日本超えへ",
+      "lead": "AI向けの半導体需要を背景に、韓国の年間輸出額は前年比68%増となった。韓国政府は世界4位になる見通しだと発表した。",
+      "investStars": 5,
+      "importanceStars": 4,
+      "confidence": "🟢高い",
+      "image": {
+        "file": "korea-0102m.jpg",
+        "alt": "韓国・平沢港に積み上げられたコンテナ",
+        "caption": "写真：韓国・平沢港に積み上げられたコンテナ（聯合ニュース）",
+        "ratio": "500/333"
+      },
+      "what": [
+        {
+          "label": "過去最高",
+          "text": "韓国政府は1日、2026年の輸出総額が前年比68%増の1兆1,931億ドル（約193.9兆円）となり、過去最高の世界4位になる見通しだと発表した（毎日新聞）。 🟢"
+        },
+        {
+          "label": "日本との比較",
+          "text": "中国、米国、ドイツに次ぎ、日本の輸出総額を初めて上回る見込み（毎日新聞）。 🟢"
+        },
+        {
+          "label": "半導体がけん引",
+          "text": "半導体の輸出額は5342億ドル（約86.8兆円）で、前年比208%増だった（毎日新聞）。 🟢"
+        },
+        {
+          "label": "対米黒字",
+          "text": "2026年12月にトランプ氏は韓国の李在明大統領との会談で貿易赤字を問題視し、対米黒字は米韓関係の火種になっている（毎日新聞）。 🟡"
+        }
+      ],
+      "table": {
+        "columns": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "2026年の輸出総額",
+            "11,931億ドル（約193.94兆円）、前年比+68%"
+          ],
+          [
+            "半導体（2026年）",
+            "5,342億ドル（約86.83兆円）、前年比+208%"
+          ],
+          [
+            "貿易黒字（2026年）",
+            "4,048億ドル（約65.8兆円）"
+          ],
+          [
+            "12月の輸出額",
+            "1,413億ドル（約22.97兆円）、前年同月比+103.3%"
+          ],
+          [
+            "12月の半導体輸出",
+            "744.5億ドル（約12.1兆円）、前年同月比+258%"
+          ]
+        ]
+      },
+      "why": [
+        {
+          "label": "AI需要の影響",
+          "text": "AI向け需要の拡大により、半導体とコンピューターの輸出が大きく伸びた（毎日新聞）。 🟢"
+        },
+        {
+          "label": "日本産業との競争",
+          "text": "WTOのまとめでは、韓国のモノの輸出額は2006年に日本の半分程度だったが、2022年には9割ほどに迫っていた（毎日新聞）。 🟢"
+        }
+      ],
+      "invest": [
+        {
+          "label": "半導体関連",
+          "text": "メモリーを含む半導体需要の強さが続いており、半導体製造装置や材料を手がける日本企業にも追い風となる可能性がある。 🟡"
+        },
+        {
+          "label": "関税リスク",
+          "text": "対米黒字の拡大により、韓国を含むアジアの輸出企業に追加関税が及ぶリスクに注意が必要。 🟡"
+        },
+        {
+          "label": "好不況の振れ",
+          "text": "半導体への依存が高まるほど、メモリー価格が下がった局面では輸出全体も減速しやすい。 🟡"
+        }
+      ],
+      "links": [
+        {
+          "title": "韓国26年輸出額で日本超え 1兆1931億ドルで世界4位へ",
+          "site": "毎日新聞",
+          "href": "https://mainichi.jp/articles/20270101/k00/00m/030/123000c"
+        },
+        {
+          "title": "(2nd LD) S. Korea's monthly exports hit US$141.3 bln in Dec. on record chip sales",
+          "site": "聯合ニュース",
+          "href": "https://en.yna.co.kr/view/AEN20270101001452320"
+        }
+      ]
+    },
+    {
+      "id": "t8",
+      "rank": 8,
+      "flag": "🇪🇺🇷🇺",
+      "title": "EU、ロシア産LNGの輸入禁止を1月1日から開始",
+      "short": "EUがロシア産LNGの輸入を停止",
+      "lead": "EUはウクライナ侵攻後のロシア産エネルギーからの脱却を進め、LNG輸入を終えた。パイプライン経由のガスは2027年末まで輸入できる。",
+      "investStars": 4,
+      "importanceStars": 4,
+      "confidence": "🟢高い",
+      "image": {
+        "file": "lng-0102m.jpg",
+        "alt": "ブリュッセルの欧州理事会に到着するゼレンスキー大統領とフォンデアライエン欧州委員長",
+        "caption": "写真：ブリュッセルの欧州理事会に到着するゼレンスキー大統領とフォンデアライエン欧州委員長（AP／The Straits Times）",
+        "ratio": "1200/630"
+      },
+      "what": [
+        {
+          "label": "輸入終了",
+          "text": "EUは1月1日、ロシア産液化天然ガス（LNG）の輸入を終了した（The Straits Times、NHK）。 🟢"
+        },
+        {
+          "label": "残る例外",
+          "text": "パイプライン経由のロシア産ガスは2027年末まで輸入できる（The Straits Times）。 🟢"
+        },
+        {
+          "label": "目的",
+          "text": "EUのエネルギー担当委員は、ロシアがエネルギー依存を圧力に使ってきたと述べ、欧州の主権と安全を守る措置だと説明した（The Straits Times）。 🟢"
+        }
+      ],
+      "table": {
+        "columns": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "EUの輸入に占めるロシア産LNG",
+            "2026年に約12%（米国に次ぐ2位）"
+          ],
+          [
+            "欧州の需要に占めるロシア産化石燃料",
+            "2021年30% → 2026年4%"
+          ],
+          [
+            "パイプラインガスの輸入",
+            "2027年末まで"
+          ]
+        ]
+      },
+      "why": [
+        {
+          "label": "供給先の転換",
+          "text": "2026年、ロシア産LNGはEUにとって米国に次ぐ2番目の調達先だった（The Straits Times）。 🟢"
+        },
+        {
+          "label": "ロシアの収入",
+          "text": "欧州の統計機関によると、EUは2022年3月から2026年9月までにロシアの供給業者から約2,100億ユーロ分を購入した（The Straits Times）。 🟢"
+        }
+      ],
+      "invest": [
+        {
+          "label": "アジアのLNG価格",
+          "text": "欧州が米国などから代替のLNGを調達すれば、日本を含むアジアの買い手との競争で価格が上がる可能性がある。 🟡"
+        },
+        {
+          "label": "関連企業",
+          "text": "LNG輸出企業やLNG輸送船を持つ海運会社には需要増加の可能性がある一方、ガスや電力を多く使う産業にはコスト増の恐れがある。 🟡"
+        }
+      ],
+      "links": [
+        {
+          "title": "EU ban on Russian LNG imports takes effect",
+          "site": "The Straits Times（AFP）",
+          "href": "https://www.straitstimes.com/world/europe/eu-ban-on-russian-lng-imports-comes-into-effect"
+        },
+        {
+          "title": "EU ロシア産LNGの輸入を1月1日から全面的に禁止",
+          "site": "NHK",
+          "href": "https://news.web.nhk/newsweb/na/nd-20270101de99853"
+        }
+      ]
+    },
+    {
+      "id": "t9",
+      "rank": 9,
+      "flag": "🇯🇵",
+      "title": "日本郵便、10月から通常はがきを85円→120円に値上げする方針と報道",
+      "short": "はがき120円へ、10月に値上げ報道",
+      "lead": "手紙（50グラム以下）も110円から140円に上げる方針。人件費や物流費の増加と郵便需要の減少が背景で、年賀はがきは85円に据え置く。",
+      "investStars": 2,
+      "importanceStars": 3,
+      "confidence": "🟡中くらい",
+      "image": null,
+      "what": [
+        {
+          "label": "値上げの方針",
+          "text": "日本郵便が、10月から通常のはがきを85円から120円に上げる方針を固めたことが1日、関係者への取材で分かった（産経新聞）。 🟡"
+        },
+        {
+          "label": "手紙も値上げ",
+          "text": "50グラム以下の定形郵便物は110円から140円に上げる。2024年10月以来、3年ぶりの値上げとなる（産経新聞）。 🟡"
+        },
+        {
+          "label": "据え置くもの",
+          "text": "年賀はがきは85円のまま、レターパック（430〜600円）も料金を変えない方針（産経新聞）。 🟡"
+        },
+        {
+          "label": "今後の予定",
+          "text": "手紙の新料金は1月にも総務相に認可を申請し、新たな料金体系を1月中に発表する見通し（産経新聞）。 🟡"
+        }
+      ],
+      "table": {
+        "columns": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "通常はがき",
+            "85円 → 120円（+35円）"
+          ],
+          [
+            "定形郵便物（50グラム以下）",
+            "110円 → 140円（+30円）"
+          ],
+          [
+            "年賀はがき",
+            "85円で据え置き"
+          ],
+          [
+            "郵便物の数",
+            "2001年度 263億通 → 2025年度 118億通"
+          ],
+          [
+            "実施目標",
+            "2027年10月"
+          ]
+        ]
+      },
+      "why": [
+        {
+          "label": "家計と企業",
+          "text": "値上げの背景には物流費や人件費の増加があり、全国一律のサービスを維持する狙いがある（産経新聞）。 🟡"
+        },
+        {
+          "label": "郵便需要の減少",
+          "text": "2025年度の郵便物は118億通で、ピークだった2001年度の263億通の半分以下になった（産経新聞）。 🟡"
+        }
+      ],
+      "invest": [
+        {
+          "label": "日本郵政",
+          "text": "値上げは親会社の日本郵政の収益改善につながり得るが、郵便物のさらなる減少が効果を抑える可能性もある。 🟡"
+        },
+        {
+          "label": "電子化",
+          "text": "郵便料金の上昇は、請求書や案内を電子化するサービスへの移行を後押しする可能性がある。 🟡"
+        }
+      ],
+      "links": [
+        {
+          "title": "郵便はがき85→120円、手紙110→140円　人件費増で10月から3年ぶり値上げへ",
+          "site": "産経新聞",
+          "href": "https://www.sankei.com/article/20270101-RMAS6QYKWNNQPL5UBDPOQ5VB7Y/"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "rank": 10,
+      "flag": "🇺🇸",
+      "title": "アマゾン、競合スペースXのロケットで1月8日朝（日本時間）に通信衛星24基を打ち上げへ",
+      "short": "アマゾン通信衛星、スペースXで打上げ",
+      "lead": "アマゾンの衛星通信サービスAmazon Leoは、スターリンクを運営するスペースXのFalcon 9で衛星を追加する。",
+      "investStars": 3,
+      "importanceStars": 2,
+      "confidence": "🟡中くらい",
+      "image": {
+        "file": "amazon-0102m.jpg",
+        "alt": "Amazon Leoの衛星24基を載せて打ち上げを待つFalcon 9のフェアリング",
+        "caption": "写真：Amazon Leoの衛星24基を載せて打ち上げを待つFalcon 9のフェアリング（Amazon Leo／Teslanorth）",
+        "ratio": "1200/819"
+      },
+      "what": [
+        {
+          "label": "打ち上げ計画",
+          "text": "アマゾンは12月31日、衛星通信網Amazon Leoの衛星24基をスペースXのFalcon 9で打ち上げると確認した（Teslanorth）。 🟡"
+        },
+        {
+          "label": "日時",
+          "text": "打ち上げ可能時間は米国東部時間1月7日18時59分、日本時間1月8日8時59分に始まる。場所はフロリダ州ケープカナベラル（Teslanorth）。 🟡"
+        },
+        {
+          "label": "これまでの実績",
+          "text": "2025年4月以降、16回の打ち上げに成功し、456基を軌道に投入した（Teslanorth）。 🟡"
+        },
+        {
+          "label": "ほかの調達",
+          "text": "アマゾンは12月、ブルーオリジンからさらに120回分の打ち上げを確保する契約を発表した（Teslanorth）。 🟡"
+        }
+      ],
+      "table": {
+        "columns": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          [
+            "打ち上げ予定",
+            "1月8日 8:59（日本時間）以降"
+          ],
+          [
+            "今回の衛星数",
+            "24基"
+          ],
+          [
+            "Falcon 9での契約",
+            "13回中の5回目"
+          ],
+          [
+            "投入済みの衛星",
+            "456基 → 成功すれば480基"
+          ]
+        ]
+      },
+      "why": [
+        {
+          "label": "競争と協力",
+          "text": "Amazon LeoはスペースXのスターリンクと競合するが、打ち上げではスペースXのロケットを利用している（Teslanorth）。 🟢"
+        },
+        {
+          "label": "運用まで",
+          "text": "衛星は軌道投入後、機器の確認と運用軌道への移動を終えてからサービスに使える（Teslanorth）。 🟡"
+        }
+      ],
+      "invest": [
+        {
+          "label": "スペースX",
+          "text": "競合他社からの打ち上げ需要も、スペースXの打ち上げ事業の収益機会になる。 🟡"
+        },
+        {
+          "label": "アマゾン",
+          "text": "衛星通信網が広がれば、アマゾンは通信とクラウドを組み合わせた新たな収益源を得られる可能性がある。 🟡"
+        }
+      ],
+      "links": [
+        {
+          "title": "SpaceX Will Give Amazon’s Starlink Rival Another Lift in January",
+          "site": "Teslanorth",
+          "href": "https://teslanorth.com/2027/01/01/spacex-amazon-leo-january-launch/"
+        }
+      ]
+    }
+  ],
+  "sectors": {
+    "items": [
+      {
+        "label": "AI",
+        "text": "Anthropicは、Claudeのチャットなどのタイトルを不正防止企業Siftへ意図せず送信していたと認めた（The Verge）。 🟢"
+      },
+      {
+        "label": "Apple【噂】",
+        "text": "ブルームバーグのマーク・ガーマン氏によると、アップルは2〜3月ごろにiPhone 18eやiPhone 18などを発表すると予想されている。アップル株の最終終値は337.33ドル（約54,833円）、−0.78%（MacRumors、Stock Analysis）。 🔴"
+      },
+      {
+        "label": "NVIDIA",
+        "text": "エヌビディア株は米国12月31日（日本時間1月1日6:00）に134.85ドル（約21,920円）で終え、前日比−1.33%だった（Stock Analysis）。 🟢"
+      },
+      {
+        "label": "Tesla・EV",
+        "text": "中国商務省は米国の中国車禁止法への対抗措置を表明した。テスラ株の最終終値は389.99ドル（約63,393円）、+0.63%（産経新聞、Stock Analysis）。 🟡"
+      },
+      {
+        "label": "Amazon",
+        "text": "アマゾンは日本時間1月8日8時59分以降に、スペースXのロケットで通信衛星24基を打ち上げる予定。アマゾン株の最終終値は270.02ドル（約43,892円）、−0.67%（Teslanorth、Stock Analysis）。 🟡"
+      },
+      {
+        "label": "半導体",
+        "text": "韓国の2026年の半導体輸出額は5,342億ドル（約86.83兆円）で、前年比+208%だった。グーグルはPixel 11シリーズを最大350ドル（約56,893円）値上げしており、AI需要によるメモリー不足が背景にある（毎日新聞、The Verge）。 🟢"
+      },
+      {
+        "label": "ロボ",
+        "text": "ドーナッツロボティクスと西松建設が建設現場のフィジカルAIで資本業務提携を結び、1年後の現場稼働を目指す（ギズモード・ジャパン）。 🟡"
+      },
+      {
+        "label": "宇宙",
+        "text": "JAXAと三菱重工が開発した宇宙用プロセッサーSOISOC4は、従来品の10倍超の処理性能を持ち、現在は量産段階にある（ニュースイッチ）。 🟡"
+      },
+      {
+        "label": "EV",
+        "text": "米国がカナダ産自動車・主要部品への関税を35%に引き上げると、カナダで生産するトヨタやホンダにも影響する恐れがある（時事通信）。 🟢"
+      },
+      {
+        "label": "エネルギー",
+        "text": "EUは1日からロシア産LNGの輸入を終了した（The Straits Times）。 🟢"
+      }
+    ],
+    "links": [
+      {
+        "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+        "site": "The Verge",
+        "href": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+      },
+      {
+        "title": "These Will Be Apple's First New Products of 2027",
+        "site": "MacRumors",
+        "href": "https://www.macrumors.com/2027/01/01/apple-first-2027-products/"
+      },
+      {
+        "title": "中国商務省が米国の中国車禁止法に対抗措置示唆　「国家の主権を守る」　具体策は明かさず",
+        "site": "産経新聞",
+        "href": "https://www.sankei.com/article/20270101-7WDTLBRFGZN4TB67J22RCWVERY/"
+      },
+      {
+        "title": "SpaceX Will Give Amazon’s Starlink Rival Another Lift in January",
+        "site": "Teslanorth",
+        "href": "https://teslanorth.com/2027/01/01/spacex-amazon-leo-january-launch/"
+      },
+      {
+        "title": "韓国26年輸出額で日本超え 1兆1931億ドルで世界4位へ",
+        "site": "毎日新聞",
+        "href": "https://mainichi.jp/articles/20270101/k00/00m/030/123000c"
+      },
+      {
+        "title": "Google raises Pixel 11 prices by up to $350",
+        "site": "The Verge",
+        "href": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
+      },
+      {
+        "title": "重機をロボが動かす。建設現場へフィジカルAI導入、人材不足の解決策となるか",
+        "site": "ギズモード・ジャパン（Yahoo!ニュース）",
+        "href": "https://news.yahoo.co.jp/articles/a06dafb3a927962b21058037827bc2f8ca9c4672"
+      },
+      {
+        "title": "国産MPU性能10倍超、誤動作発生率1500年に1度…放射線に強い衛星の“頭脳”がすごい",
+        "site": "ニュースイッチ（Yahoo!ニュース）",
+        "href": "https://news.yahoo.co.jp/articles/83d041cd0107a72706a478830486739fefd6a3ea"
+      },
+      {
+        "title": "対カナダ車関税35％へ　日本メーカーに打撃　米大統領",
+        "site": "時事通信（Yahoo!ニュース）",
+        "href": "https://news.yahoo.co.jp/articles/44bfcc302e06f6471de5b9867ec7d116e08b69dc"
+      },
+      {
+        "title": "EU ban on Russian LNG imports takes effect",
+        "site": "The Straits Times（AFP）",
+        "href": "https://www.straitstimes.com/world/europe/eu-ban-on-russian-lng-imports-comes-into-effect"
+      },
+      {
+        "title": "Apple (AAPL) Stock Price History",
+        "site": "Stock Analysis",
+        "href": "https://stockanalysis.com/stocks/aapl/history/"
+      },
+      {
+        "title": "NVIDIA (NVDA) Stock Price History",
+        "site": "Stock Analysis",
+        "href": "https://stockanalysis.com/stocks/nvda/history/"
+      },
+      {
+        "title": "Tesla (TSLA) Stock Price History",
+        "site": "Stock Analysis",
+        "href": "https://stockanalysis.com/stocks/tsla/history/"
+      },
+      {
+        "title": "Amazon.com (AMZN) Stock Price History",
+        "site": "Stock Analysis",
+        "href": "https://stockanalysis.com/stocks/amzn/history/"
+      }
+    ]
+  },
+  "disaster": {
+    "items": [
+      {
+        "label": "関西：大雪・高波",
+        "text": "近畿では2日夜遅くにかけて大雪になる見込み。1日18時から24時間の降雪量は近畿北部山地の多い所で60センチ、北部の波は6メートルの予想（テレビ山口）。 🟢"
+      },
+      {
+        "label": "日本：北海道の猛吹雪",
+        "text": "北海道では2日朝にかけて数年に一度の猛吹雪となる恐れがあった。日本海側ではこの先も積雪が増える見込み（TBS NEWS DIG）。 🟡"
+      },
+      {
+        "label": "カシミール：雪崩",
+        "text": "前回の続報：BBCの1月1日付記事によると、警察はインド側カシミールの複数の雪崩で72人が死亡し、10人が依然行方不明だと発表した（BBC）。 🟡"
+      },
+      {
+        "label": "米カリフォルニア：竜巻",
+        "text": "前回の続報：ロサンゼルス近郊のアルタディナを竜巻が襲い、米国立気象局は米国時間1日、ロサンゼルス郡に別の竜巻警報を出した。トパンガやマリブなどでは避難命令が出ていた（BBC）。 🟡"
+      }
+    ],
+    "links": [
+      {
+        "title": "【近畿 大雪情報】2日夜遅くにかけ「大雪に警戒」 大阪・京都・兵庫・奈良・和歌山・滋賀の雪や風は？",
+        "site": "テレビ山口（Yahoo!ニュース）",
+        "href": "https://news.yahoo.co.jp/articles/a550bc1425ecb2e9a50bf273b9baa557eded0bb0"
+      },
+      {
+        "title": "日本海側は広く雪が降り、山沿いを中心に大雪となるおそれ　新春寒波の影響きょうも続く",
+        "site": "TBS NEWS DIG（Yahoo!ニュース）",
+        "href": "https://news.yahoo.co.jp/articles/fbbe8eb853c6b4d1cdd1465e97e3cb7d52504fbe"
+      },
+      {
+        "title": "Gurez avalanche: Kashmir villagers tell BBC they dug for survivors for days",
+        "site": "BBC",
+        "href": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o"
+      },
+      {
+        "title": "Tornado hits Altadena in Los Angeles as storm upends New Year celebrations",
+        "site": "BBC",
+        "href": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o"
+      }
+    ]
+  },
+  "market": {
+    "caption": "ドル円換算レート：1ドル＝162.55円（1月2日6:32 日本時間、Yahoo Finance）。1月1日と2日は東証が休場。米国株式市場は1日が元日で休場、2日は土曜日。株式の前日比は各最終取引日の前営業日比。",
+    "columns": [
+      "指標",
+      "値",
+      "前日比",
+      "円換算",
+      "時点（日本時間）"
+    ],
+    "rows": [
+      [
+        "日経平均",
+        "61,060.46円",
+        "+304.65（+0.50%）",
+        "—",
+        "12月30日（水）15:30 大納会終値／12月31日〜1月3日は休場"
+      ],
+      [
+        "TOPIX",
+        "3,981.45",
+        "+24.83（+0.63%）",
+        "—",
+        "12月30日（水）15:30 大納会終値／12月31日〜1月3日は休場"
+      ],
+      [
+        "NYダウ",
+        "49,520.78ドル",
+        "−441.73（−0.88%）",
+        "約8,049,603円",
+        "1日 06:00 終値（米国12月31日）／1日は休場、2日は土曜休場"
+      ],
+      [
+        "S&P 500",
+        "7,265.61",
+        "−65.83（−0.90%）",
+        "—",
+        "1日 06:00 終値（米国12月31日）／1日は休場、2日は土曜休場"
+      ],
+      [
+        "NASDAQ総合",
+        "24,493.17",
+        "−236.65（−0.96%）",
+        "—",
+        "1日 06:00 終値（米国12月31日）／1日は休場、2日は土曜休場"
+      ],
+      [
+        "ドル円",
+        "162.55円",
+        "−0.20円（−0.12%）",
+        "—",
+        "2日（土）06:32（Yahoo Finance）"
+      ],
+      [
+        "WTI原油",
+        "80.87ドル",
+        "+4.51（+5.91%）",
+        "約13,145円/バレル",
+        "1日 終値（米国12月31日の取引、時刻は不明）"
+      ],
+      [
+        "ビットコイン（BTC）",
+        "47,857.50ドル",
+        "−1,493.81（−3.03%）",
+        "約7,779,237円",
+        "2日（土）06:33（Yahoo Finance）"
+      ],
+      [
+        "アップル（AAPL）",
+        "337.33ドル",
+        "−2.65（−0.78%）",
+        "約54,833円",
+        "1日 06:00 終値（米国12月31日）／1日は休場、2日は土曜休場"
+      ],
+      [
+        "エヌビディア（NVDA）",
+        "134.85ドル",
+        "−1.82（−1.33%）",
+        "約21,920円",
+        "1日 06:00 終値（米国12月31日）／1日は休場、2日は土曜休場"
+      ],
+      [
+        "テスラ（TSLA）",
+        "389.99ドル",
+        "+2.45（+0.63%）",
+        "約63,393円",
+        "1日 06:00 終値（米国12月31日）／1日は休場、2日は土曜休場"
+      ],
+      [
+        "アマゾン（AMZN）",
+        "270.02ドル",
+        "−1.82（−0.67%）",
+        "約43,892円",
+        "1日 06:00 終値（米国12月31日）／1日は休場、2日は土曜休場"
+      ],
+      [
+        "スペースX（SPCX）",
+        "152.34ドル",
+        "+1.34（+0.89%）",
+        "約24,763円",
+        "1日 06:00 終値（米国12月31日）／1日は休場、2日は土曜休場"
+      ]
+    ],
+    "items": [
+      {
+        "label": "日本市場は休場",
+        "text": "東証は1月1〜3日が休業日（日本取引所グループ）。 🟢"
+      },
+      {
+        "label": "米国市場も休場",
+        "text": "ニューヨーク証券取引所は1月1日が休場。米国の値は米国時間12月31日の終値（NYSE）。 🟢"
+      },
+      {
+        "label": "為替の別の値",
+        "text": "共同通信によると、2日6時（日本時間）のドル円は162円86〜87銭で、前日比−0円41銭。前回版の1日6時と同じ値だった（共同通信）。 🟡"
+      },
+      {
+        "label": "WTI原油",
+        "text": "TradeAlmanacによると、WTI原油の米国12月31日の終値は80.87ドル（約13,145円）で、前日比+4.51ドル（+5.91%）（TradeAlmanac）。 🟡"
+      },
+      {
+        "label": "ビットコイン",
+        "text": "2日6時33分（日本時間）、ビットコインは47,857.50ドル（約7,779,237円）で、−3.03%。今回の下落理由は未確認（Yahoo Finance）。 🟡"
+      }
+    ],
+    "links": [
+      {
+        "title": "東証大引け　日経平均が続伸、6万1000円台回復　年間の上げ幅は過去最大",
+        "site": "日本経済新聞",
+        "href": "https://www.nikkei.com/article/DGXZQOFL301BQ0Q6A231C2000000/"
+      },
+      {
+        "title": "営業時間・休業日一覧",
+        "site": "日本取引所グループ",
+        "href": "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html"
+      },
+      {
+        "title": "Holidays & Trading Hours",
+        "site": "NYSE",
+        "href": "https://www.nyse.com/markets/hours-calendars"
+      },
+      {
+        "title": "Dow Jones Industrial Average (^DJI) Historical Data",
+        "site": "Yahoo Finance",
+        "href": "https://finance.yahoo.com/quote/%5EDJI/history/"
+      },
+      {
+        "title": "S&P 500 (^GSPC) Historical Data",
+        "site": "Yahoo Finance",
+        "href": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+      },
+      {
+        "title": "NASDAQ Composite (^IXIC) Historical Data",
+        "site": "Yahoo Finance",
+        "href": "https://finance.yahoo.com/quote/%5EIXIC/history/"
+      },
+      {
+        "title": "USD/JPY (JPY=X) Live Rate, Chart & News",
+        "site": "Yahoo Finance",
+        "href": "https://finance.yahoo.com/quote/JPY%3DX/"
+      },
+      {
+        "title": "為替相場 2日（日本時間 6時）",
+        "site": "共同通信（47NEWS）",
+        "href": "https://www.47news.jp/15460896.html"
+      },
+      {
+        "title": "WTI crude oil price today per barrel",
+        "site": "TradeAlmanac",
+        "href": "https://tradealmanac.com/en/commodities/wti"
+      },
+      {
+        "title": "Bitcoin USD Price (BTC-USD) Historical Data",
+        "site": "Yahoo Finance",
+        "href": "https://finance.yahoo.com/quote/BTC-USD/history/"
+      },
+      {
+        "title": "Apple (AAPL) Stock Price History",
+        "site": "Stock Analysis",
+        "href": "https://stockanalysis.com/stocks/aapl/history/"
+      },
+      {
+        "title": "NVIDIA (NVDA) Stock Price History",
+        "site": "Stock Analysis",
+        "href": "https://stockanalysis.com/stocks/nvda/history/"
+      },
+      {
+        "title": "Tesla (TSLA) Stock Price History",
+        "site": "Stock Analysis",
+        "href": "https://stockanalysis.com/stocks/tsla/history/"
+      },
+      {
+        "title": "Amazon.com (AMZN) Stock Price History",
+        "site": "Stock Analysis",
+        "href": "https://stockanalysis.com/stocks/amzn/history/"
+      },
+      {
+        "title": "SpaceX (SPCX) Stock Price History",
+        "site": "Stock Analysis",
+        "href": "https://stockanalysis.com/stocks/spcx/history/"
+      }
+    ]
+  },
+  "future": {
+    "items": [
+      {
+        "label": "建設現場の人型ロボット",
+        "text": "ドーナッツロボティクスの人型ロボットは、西松建設の技術者の指示で油圧ショベルを操作する実験を行った。今後は自ら周囲を判断する実験を進め、1年後の現場稼働を目指す（ギズモード・ジャパン）。 🟡"
+      },
+      {
+        "label": "衛星上で動く国産AI半導体",
+        "text": "JAXAと三菱重工の宇宙用プロセッサーは消費電力が約1ワットで、搭載したAI物体検知機は軌道上で船の検知に成功した。耐放射線技術は地上の情報基盤にも役立つという（ニュースイッチ）。 🟡"
+      }
+    ],
+    "links": [
+      {
+        "title": "重機をロボが動かす。建設現場へフィジカルAI導入、人材不足の解決策となるか",
+        "site": "ギズモード・ジャパン（Yahoo!ニュース）",
+        "href": "https://news.yahoo.co.jp/articles/a06dafb3a927962b21058037827bc2f8ca9c4672"
+      },
+      {
+        "title": "国産MPU性能10倍超、誤動作発生率1500年に1度…放射線に強い衛星の“頭脳”がすごい",
+        "site": "ニュースイッチ（Yahoo!ニュース）",
+        "href": "https://news.yahoo.co.jp/articles/83d041cd0107a72706a478830486739fefd6a3ea"
+      }
+    ]
+  },
+  "fun": {
+    "image": {
+      "file": "dracula-0102m.jpg",
+      "alt": "1931年の映画「魔人ドラキュラ」のベラ・ルゴシとヘレン・チャンドラー",
+      "caption": "写真：1931年の映画「魔人ドラキュラ」のベラ・ルゴシとヘレン・チャンドラー（Getty Images／The Verge）",
+      "ratio": "1200/622"
+    },
+    "items": [
+      {
+        "label": "ドラキュラ映画が自由に使える",
+        "text": "2027年になり、1931年公開の映画「魔人ドラキュラ」や「フランケンシュタイン」などが、米国でパブリックドメイン（著作権保護期間の終了）に入った（The Verge）。 🟡"
+      },
+      {
+        "label": "名台詞も使える",
+        "text": "「It's alive!」など、原作小説にはない映画独自の表現も、今後は利用できる素材になる（The Verge）。 🟡"
+      },
+      {
+        "label": "キャラクターも追加",
+        "text": "ぞうのババールが初登場した本や、ミッキーマウスの犬が初めてプルートと呼ばれた短編も対象。商標は引き続き保護される（The Verge）。 🟡"
+      }
+    ],
+    "summaryLabel": "きょうのまとめ",
+    "summary": "①英国が在イラン大使館の職員を一時退避させ、中東の緊張が続いている。②米国の対カナダ自動車関税引き上げと中国の対抗姿勢で、通商摩擦が広がっている。③ロシア・ウクライナの停戦が終わり、関西を含む日本海側では大雪への警戒が続いている。",
+    "links": [
+      {
+        "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+        "site": "The Verge",
+        "href": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein"
+      }
+    ]
+  },
+  "trends": {
+    "caption": "2027年1月2日6時台（日本時間）取得。Xは日本のトレンド、Googleトレンドは日本の急上昇ワード。理由を記事で確認できなかったものは「理由は未確認」。",
+    "columns": [
+      "場所",
+      "ワード",
+      "件数・検索数",
+      "なぜ話題？"
+    ],
+    "rows": [
+      [
+        "X（日本）",
+        "#なんのたね",
+        "4,525件",
+        "理由は未確認"
+      ],
+      [
+        "X（日本）",
+        "#日向坂46_アーカイブ",
+        "15,364件",
+        "理由は未確認"
+      ],
+      [
+        "X（日本）",
+        "#八村倫太郎ANN0",
+        "3,377件",
+        "理由は未確認"
+      ],
+      [
+        "X（日本）",
+        "#木梨の会",
+        "不明",
+        "理由は未確認"
+      ],
+      [
+        "X（日本）",
+        "初夢の日",
+        "13,113件",
+        "理由は未確認"
+      ],
+      [
+        "X（日本）",
+        "箱根駅伝",
+        "28,027件",
+        "第103回箱根駅伝が1月2日・3日に開催される（ケータイ Watch）。"
+      ],
+      [
+        "Googleトレンド（日本）",
+        "大雪情報",
+        "2000+",
+        "日本海側で雪が降り、山沿いを中心に2日も大雪のおそれがある（NHK）。"
+      ],
+      [
+        "Googleトレンド（日本）",
+        "nhk紅白歌合戦",
+        "1000+",
+        "大みそかの第77回NHK紅白歌合戦で、ILLITの歌唱動画が公開15時間後に150万回再生を突破した（スポーツ報知）。"
+      ],
+      [
+        "Googleトレンド（日本）",
+        "イッサム・ジェバリ",
+        "200+",
+        "G大阪のイッサム・ジェバリ選手が2028年夏まで契約を延長していたことが分かった（スポニチアネックス）。"
+      ],
+      [
+        "Googleトレンド（日本）",
+        "丸亀製麺",
+        "200+",
+        "丸亀製麺は1月1日・2日、一部店舗を除いて年始休業で、1月は半額の「釜揚げうどんの日」も実施しない（グルメ Watch）。"
+      ]
+    ],
+    "links": [
+      {
+        "title": "ドコモ、「第103回箱根駅伝」で通信対策強化　5G設備を増強、d払いでの応援施策も",
+        "site": "ケータイ Watch（Yahoo!ニュース）",
+        "href": "https://news.yahoo.co.jp/articles/c89d13b2bee385a73cdc43425c66840a1baed240"
+      },
+      {
+        "title": "強い冬型の気圧配置 大雪や猛吹雪のおそれ 交通影響に警戒を",
+        "site": "NHK",
+        "href": "https://news.web.nhk/newsweb/na/nd-20270101de00177"
+      },
+      {
+        "title": "ILLIT紅白動画再生数トップ　理由は？年末歌番組で「It's Me」カメラワーク話題に　150万回再生を突破",
+        "site": "スポーツ報知（Yahoo!ニュース）",
+        "href": "https://news.yahoo.co.jp/articles/5054a804f748c962ed3468626647e76f4bedc3e9"
+      },
+      {
+        "title": "G大阪FWイッサム・ジェバリが28年夏まで契約延長　母国チュニジアから関心も契約全うする覚悟",
+        "site": "スポニチアネックス（Yahoo!ニュース）",
+        "href": "https://news.yahoo.co.jp/articles/3c03fbe2e7e4446b90ead483a9d05f1693441a72"
+      },
+      {
+        "title": "丸亀製麺、1月1日・2日は一部店舗を除き休業。半額の「釜揚げうどんの日」も1月はお休み",
+        "site": "グルメ Watch",
+        "href": "https://gourmet.watch.impress.co.jp/docs/news/2168834.html"
+      }
+    ]
+  }
+}
