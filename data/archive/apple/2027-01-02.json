@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 1,
+  "edition": {
+    "date": "2027-01-02",
+    "time": "08:00",
+    "label": "2027年1月2日（土）8時台（日本時間）の版。",
+    "updatedAt": "2027-01-02T08:30:00+09:00"
+  },
+  "point": [
+    {
+      "text": "新製品・新OSはなし（iOS 27.3.1のままでOK、まだの人は更新を）。今日からApple初売り（1/5まで・店舗は10時から）。iOS 18未満のiPhoneで使えなくなるアプリが証券・カード・暗号資産・AWA・デリッシュキッチンなどにも拡大し、iPhone X／8世代の買い替え相談が増えそう。Appleのサービスはすべて正常です。"
+    }
+  ],
+  "repair": [
+    {
+      "tag": "🆕",
+      "short": "iOS 18未満で使えないアプリが拡大",
+      "important": true,
+      "headline": "銀行に続き、証券・カード・暗号資産アプリなども1月中にiOS 18未満のiPhoneを切り捨て（MyJCB・Coincheckは1/6、bitFlyerは1/8）",
+      "detail": "年末の不正送金事件（古いiOSの穴をつく攻撃）を受け、野村・楽天証券・SBI証券・MyJCB・Coincheck・bitFlyerなどに加え、AWA、Yahoo!かんたんバックアップ、デリッシュキッチン、餃子の王将アプリも1月中にiOS 18未満のサポートを終えます。iOS 18にできないiPhone X、iPhone 8／8 Plusでは使えなくなります。",
+      "note": "「アプリが開かない」相談は、まず設定→一般→情報でiOSのバージョンを確認。iOS 18以上にできる機種なら更新、iPhone X／8世代なら故障ではなく買い替え案内になりそう。",
+      "links": [
+        {
+          "label": "AAPL Ch.",
+          "href": "https://applech2.com/archives/20270101-ios-18-require-apps.html"
+        }
+      ]
+    },
+    {
+      "tag": "今日から",
+      "short": "Apple初売りスタート（1/5まで）",
+      "headline": "Appleの初売りが今日1月2日〜5日。対象30製品で最大48,000円分のギフトカード、iPhone購入で限定だるまAirTag（先着115,000名）",
+      "detail": "オンラインは0時から、店舗は10時から。だるまのAirTagケース（3,800円）は誰でも買えます。",
+      "note": "店舗は初日から混雑しそう。限定AirTagは昨年は初日でなくなったので、在庫の問い合わせに注意。",
+      "links": [
+        {
+          "label": "ゴリミー",
+          "href": "https://gori.me/apple/apple-news/174420"
+        },
+        {
+          "label": "Apple ニュースルーム",
+          "href": "https://www.apple.com/jp/newsroom/2026/12/apple-celebrates-new-year-in-japan-with-unique-experiences-in-store-and-online/"
+        }
+      ]
+    },
+    {
+      "short": "みずほアプリ、1/3朝8時まで休止",
+      "headline": "みずほ銀行アプリとネットバンキングが1月1日午前2時〜3日午前8時まで休止中",
+      "detail": "システムの安全を守るための予防措置で、この間はスマホやパソコンから残高確認も振り込みもできません。急ぎの振り込みはATMで。アプリの対応iOSも18.7.7以上に引き上げられています。",
+      "note": "「みずほのアプリが開かない」はiPhoneの故障ではない。3日朝8時以降に再確認してもらう。iOS 18.7.7未満なら更新も案内。",
+      "links": [
+        {
+          "label": "MediaDogs",
+          "href": "https://mediadogs.jp/2026/12/29/mizuho-bank-app-newyear-stop/"
+        },
+        {
+          "label": "AAPL Ch.",
+          "href": "https://applech2.com/archives/20261229-mizuho-bank-for-iphone-ios-18-7-7.html"
+        }
+      ]
+    },
+    {
+      "important": true,
+      "short": "2019年15インチMacBook Proが修理終了",
+      "headline": "2019年の15インチMacBook Proが「オブソリート（修理終了）製品」に。タッチバー付き15インチは全機種が修理対象外に",
+      "detail": "Appleが12月31日、2019年の15インチMacBook Proを「ビンテージ（部品があれば修理できる）」から「オブソリート（基本的に修理できない）」へ移しました。2018年モデルは約4カ月前にすでに移っています。ただしMacのノートは、販売終了から最大10年まではバッテリー交換だけ受けられる場合があります（部品の在庫しだい）。",
+      "note": "2019年15インチMacBook Proの持ち込みは、基本的に本体修理を受けられない。バッテリー交換だけは在庫しだいで可能な場合があるので確認を。データ移行・買い替えの相談が増えそう。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete/"
+        },
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete/"
+        }
+      ]
+    },
+    {
+      "short": "三菱UFJ銀行アプリ、1/12からiOS 18必須に",
+      "headline": "三菱UFJ銀行アプリが2027年1月12日以降、iOS 18未満のiPhoneで使えなくなる",
+      "detail": "不正送金対策で、3大メガバンクすべてがiOS 18以上を求める形に。iOS 18にできないiPhone（iPhone X、8/7/6s、SE第1世代など）で「MUFGあんしんパス」を登録している人は、1月12日より前にアプリの［マイページ］→［MUFGあんしんパス・ワンタイムパスワード］→［MUFGあんしんパスの解除］をしておかないと、パソコンからも三菱UFJダイレクトにログインできなくなります。",
+      "note": "古いiPhoneで「銀行アプリが使えない」相談は故障ではなく銀行側の条件。iOS 18にできない機種なら、あんしんパスの解除を先に案内。",
+      "links": [
+        {
+          "label": "AAPL Ch.",
+          "href": "https://applech2.com/archives/20261230-mufj-bank-iphone-app-requires-ios-18-from-january-2027.html"
+        }
+      ]
+    },
+    {
+      "short": "AirPods Pro 3の容量バグ、故障ではない",
+      "headline": "AirPods Pro 3でiPhoneの容量が減る件は、引き続き未修正",
+      "detail": "12月31日の時点でAppleからの修正・発表はありません。くわしくは「窓口に来そうな不具合」へ。",
+      "note": "本体交換や初期化では直らない。今はAirPodsのペアリング解除が唯一の止め方と伝える。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone/"
+        }
+      ]
+    },
+    {
+      "headline": "新しい無償修理プログラム・リコールや修理料金の変更は出ていません",
+      "links": [
+        {
+          "label": "Apple 修理サービスプログラム",
+          "href": "https://support.apple.com/ja-jp/service-programs"
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "short": "AirPods Pro 3でiPhoneの空き容量が減る",
+      "headline": "AirPods Pro 3をつなぐとiPhoneの「システムデータ」が増え続け、空き容量が減る → まだ直っていない（12/31も新しい発表なし）",
+      "detail": "AirPods Pro 3（ファームウェア9B47）をつなぐたび、iPhoneが同じ更新ファイルを何度も溜めこむ不具合（ユーザーの報告）。iOS 27.3.1で初期化しても23分後に再発、Redditでは11分で3.44GB減った例も。MacRumorsはiOS 27.4ベータでも再現。Appleは公式には未対応で、サポートが専門部署へ引き継いだ段階。",
+      "note": "「設定」→「Bluetooth」でAirPodsの登録を解除すると止まり、容量も少しずつ戻る（つなぎ直すと再発）。本体の故障ではないので交換は不要。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone/"
+        },
+        {
+          "label": "AppleInsider",
+          "href": "https://appleinsider.com/articles/26/12/29/airpods-pro-3-firmware-issue-is-filling-up-your-iphones-storage"
+        }
+      ]
+    },
+    {
+      "short": "銀行アプリが古いiOSで動かない（三菱UFJも追加）",
+      "headline": "銀行・決済アプリが古いiOSで使えない → 証券・カード・暗号資産・AWAなどにも拡大（みずほは1/3朝8時までアプリ休止中）",
+      "detail": "三井住友・みずほ・りそな・ゆうちょ・楽天銀行に続き、三菱UFJ銀行も1月12日からiOS 18以上が必要に。楽天ペイも「楽天ペイ残高」を使うにはiOS 18.7.13以上とアプリ9.20.1が必要になりました。さらにみずほ銀行は安全のための予防措置として、1月1日午前2時〜3日午前8時までアプリとネットバンキングを止めています。どれもiPhoneの故障やAppleの不具合ではありません。",
+      "note": "まず「設定」→「一般」→「ソフトウェアアップデート」で最新にできるか確認。できない機種は買い替えの相談に。",
+      "links": [
+        {
+          "label": "AAPL Ch.（一覧）",
+          "href": "https://applech2.com/archives/20270101-ios-18-require-apps.html"
+        },
+        {
+          "label": "ケータイ Watch（楽天ペイ）",
+          "href": "https://k-tai.watch.impress.co.jp/docs/news/2168570.html"
+        },
+        {
+          "label": "MediaDogs（みずほ休止）",
+          "href": "https://mediadogs.jp/2026/12/29/mizuho-bank-app-newyear-stop/"
+        },
+        {
+          "label": "AAPL Ch.（三菱UFJ）",
+          "href": "https://applech2.com/archives/20261230-mufj-bank-iphone-app-requires-ios-18-from-january-2027.html"
+        }
+      ],
+      "tag": "更新"
+    },
+    {
+      "short": "iOS 27.3.1の電池減り・画面切替不調（継続）",
+      "headline": "iOS 27.3.1更新後の電池減り・アプリ切り替えや通知の不調（ユーザーの報告）→ 変わりなし",
+      "detail": "iOS 27.3.1適用後に電池の減りが早い、アプリ切り替え画面が飛ぶ、リマインダー通知がずれるといった少数報告が続いています（Apple未公表）。 Xでは「27.3.1後にAirPods Pro 2が何度も切れる」という投稿もありますが、同じ1人の投稿のみです。",
+      "note": "電池は「設定」→「バッテリー」で最大容量とアプリ別消費を確認し、更新直後なら2〜3日様子見。画面切替は「設定」→「アクセシビリティ」→「動作」→「視差効果を減らす」のオン／オフ切替と再起動を試す。",
+      "links": [
+        {
+          "label": "MacRumors Forums",
+          "href": "https://forums.macrumors.com/threads/apple-releases-ios-27-3-1-with-security-fixes.2497085/"
+        }
+      ]
+    },
+    {
+      "short": "macOS 27.3でLogi Options+等に強い警告",
+      "headline": "macOS 27.3で「Logi Options+」など外部ツールに「データを保護できない」警告（ロジクールが公式案内）",
+      "detail": "macOS 27.3搭載Macでロジクール製マウス・キーボード用ソフト等を入れると強い警告が出る件について、メーカー側が「ウイルスではなくOSの仕様変更」と案内しAppleへ改善を要望中です。",
+      "note": "基本操作だけなら許可不要。カスタムボタン等を使う場合のみ「システム設定」→「プライバシーとセキュリティ」で許可するよう案内。",
+      "links": [
+        {
+          "label": "AAPL Ch.",
+          "href": "https://applech2.com/archives/20261225-logi-options-plus-protection-override-in-macos-27-3.html"
+        },
+        {
+          "label": "ゴリミー",
+          "href": "https://gori.me/macosx/macosx-news/174334"
+        }
+      ]
+    },
+    {
+      "short": "HomePodのSiri AIで家電操作不可（継続）",
+      "headline": "HomePodで「Siri AI」をオンにすると一部の他社製スマート家電が動かなくなる（Apple公式）→ 変わりなし",
+      "detail": "HomePodソフトウェア27.3でSiri AIを有効にすると、一部スマート家電を声で操作できなくなる既知の症状です。",
+      "note": "故障ではない。一時回避として「ホーム」アプリでHomePodの設定から「Siri AI」をオフにするよう案内。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/"
+        }
+      ]
+    },
+    {
+      "short": "モバイル通信が消える・eSIM圏外（継続）",
+      "headline": "モバイル通信が消える・eSIMが切れて「圏外」になる（iOS 27.2〜27.3、ユーザーの報告）→ 変わりなし",
+      "detail": "iPhoneのiOS 27.2以降で通信が突然切れる報告が複数あります（Apple未公表）。",
+      "note": "ハード故障と決める前に機内モードのオン／オフ、再起動、VPNやプライベートリレーをオフ、「設定」→「モバイル通信」→「音声通話とデータ」で5Gスタンドアロンをオフ、「設定」→「一般」→「転送またはiPhoneをリセット」→「リセット」→「ネットワーク設定をリセット」（写真やデータは消えない）を順に試す。",
+      "links": [
+        {
+          "label": "iOS 27 Bug Tracker",
+          "href": "https://www.techbetweenthelines.com/cellular-service-drops-after-ios-2721/"
+        }
+      ]
+    },
+    {
+      "short": "画面無反応・Wi-Fi/5G通信不調（継続）",
+      "headline": "画面をさわっても反応しない（約100件）、Wi-Fi接続中なのに読み込めない・5Gが遅い（iOS 27系）→ 変わりなし",
+      "detail": "iOS 27系でタッチ無反応（約100件の報告）や、Wi-Fiマークは出ているのにアプリがオフライン扱いになる症状が続いています（Apple未公表）。",
+      "note": "強制再起動（音量上→音量下→サイドボタン長押し）とVPN・プライベートリレーのオフ、ネットワーク設定リセット（データは消えない）をまず確認。",
+      "links": [
+        {
+          "label": "iOS 27 Bug Tracker（画面）",
+          "href": "https://www.techbetweenthelines.com/touchscreen-unresponsive-after-ios-27-update/"
+        },
+        {
+          "label": "iOS 27 Bug Tracker（一覧）",
+          "href": "https://www.techbetweenthelines.com/ios-27-problems-and-fixes/"
+        }
+      ]
+    }
+  ],
+  "status": [
+    {
+      "headline": "Appleのサービスはすべて正常です（全66サービス稼働中、1/2 8時台・日本時間に確認）",
+      "links": [
+        {
+          "label": "Apple システム状況",
+          "href": "https://www.apple.com/jp/support/systemstatus/"
+        }
+      ]
+    }
+  ],
+  "official": [
+    {
+      "headline": "この24時間でAppleの新製品発表や新しいOS・ファームウェア配信はありません",
+      "detail": "最新は12月21日（日本では22日）配信のiOS／iPadOS／macOS 27.3.1のままです。Appleのニュースルームもこのところ新しい発表はありません。",
+      "links": [
+        {
+          "label": "Apple セキュリティアップデート",
+          "href": "https://support.apple.com/ja-jp/100100"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "Apple Musicに新年プレイリスト",
+      "headline": "Apple Musicで新年の限定プレイリスト「New Year Starters 2027」。宇多田ヒカル、マカロニえんぴつ、JO1、YAOが選曲（1/28まで）",
+      "detail": "新規登録なら1月6日までの申し込みで3か月無料。Apple TVでは名作映画がレンタル110円（1/13まで）。",
+      "links": [
+        {
+          "label": "ゴリミー",
+          "href": "https://gori.me/apple/apple-news/174398"
+        }
+      ]
+    },
+    {
+      "important": true,
+      "short": "古いiPhoneを狙う攻撃が急増、更新を",
+      "headline": "古いiOSのiPhoneを狙う攻撃「d0wnp0ur」。iOS 27.3以降なら対策済み（引き続き更新を）",
+      "detail": "セキュリティ会社iVerifyなどによると、乗っ取られたWebサイトを開くだけで、パスワードなしでアカウントに入れるログイン情報を盗まれるおそれがある攻撃です。公開された攻撃コードが12月27日から約14時間で実際のサイトに使われ、その後433回も手直しされました。中心のSafariの穴（セキュリティの穴）はiOS 27.3で修正済みですが、約3億5000万台のiPhoneがまだ更新していない見込みです。",
+      "note": "古いiOSのままのお客さまには「設定」→「一般」→「ソフトウェアアップデート」でiOS 27.3.1への更新をすすめる理由になる。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year/"
+        }
+      ]
+    },
+    {
+      "short": "Mac版Officeは1/31までに更新ツールを",
+      "headline": "Mac版のMicrosoft Officeは1月31日までに更新ツール「AutoUpdate 4.87」以上が必要",
+      "detail": "Appleが2月1日に古い証明書の発行元を廃止するため、古い更新ツールのままだとWordやExcelの更新（セキュリティ修正を含む）が届かなくなります。アプリ自体は開けて、期限後でも新しい版を入れ直せます。Mac App Storeから入れたOfficeは関係ありません。確認はWordなどの「ヘルプ」→「更新プログラムのチェック」で。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/31/office-mac-updates-stop-after-january-31/"
+        }
+      ]
+    }
+  ],
+  "buzz": [
+    {
+      "tag": "【噂】",
+      "short": "2027年最初の新製品は2〜3月？",
+      "headline": "【噂】2027年最初の新製品はiPhone 18e、iPhone 18、無印iPad、MacBook Neo、M6 MacBook Airで、2〜3月ごろとの予想（Bloomberg・Gurman氏）",
+      "detail": "iPhone Air 2や新しいiPad Air／Proは少し遅れて3月末〜4月の「第2弾」になる可能性。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2027/01/01/apple-first-2027-products/"
+        }
+      ]
+    },
+    {
+      "tag": "【噂】",
+      "short": "Apple MusicがAIおすすめ中心に？",
+      "headline": "【噂】Apple Musicの「新着」と「ライブラリ」タブを、AIが好みに合わせて選ぶ形に作り替えるテストが見つかる",
+      "detail": "しばらく聴いていない曲を掘り起こす分類なども。iOS 27の中に隠し機能として入っているとのリーク情報で、公開は未定。",
+      "links": [
+        {
+          "label": "AppleInsider",
+          "href": "https://appleinsider.com/articles/27/01/01/possible-apple-music-app-revamp-puts-ai-suggestions-front-and-center"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "海外の直営店3店が一時閉店",
+      "headline": "海外のApple Store 3店（米国2店・英国マンチェスター）が1月中旬から改装で数か月閉店",
+      "detail": "日本の店舗は対象外です。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2027/01/01/three-apple-stores-temporarily-closing/"
+        }
+      ]
+    },
+    {
+      "short": "【噂】将来のiPhoneはカメラボタンが簡単に？",
+      "headline": "【噂】iOS 27.4ベータに、カメラコントロールボタンを「なぞる操作なし」にする準備が見つかる",
+      "detail": "リーカーpdfu氏の発見。ボタンがタッチ操作に対応しているかを確認する仕組みと、軽く押すだけで撮れる隠し設定が入っていた。iPhone 18やiPhone 18eでは押すだけのシンプルなボタンになる可能性。",
+      "links": [
+        {
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models/"
+        }
+      ]
+    }
+  ],
+  "world": [
+    {
+      "headline": "トランプ大統領、カナダ産の車への関税を25%→35%に引き上げ",
+      "detail": "1週間後に発動予定。カナダのカーニー首相は「まったく不当」と反発し、北米の自動車産業への影響が心配されています。トランプ氏は「たぶん合意できる」とも発言。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cxr556j571y1o"
+        }
+      ]
+    },
+    {
+      "headline": "イギリス、イランの大使館の職員を一時退避",
+      "detail": "安全のための「予防的な措置」で、業務はリモートで続けるとのこと。トランプ大統領は「差し迫った攻撃の予定はない」と話しています。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o"
+        }
+      ]
+    },
+    {
+      "headline": "キューバ「アメリカに爆撃された施設のドローンは防衛用」と主張",
+      "detail": "ハバナの軍事施設には空のドローン最大30機・海のドローン50機があったと説明。トランプ氏は「攻撃用の兵器を開発していた」として爆撃を命じたとしています。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo"
+        }
+      ]
+    },
+    {
+      "headline": "高市首相、年頭所感で物価高対策を継続と表明",
+      "detail": "4月から予定している消費税の一時的な引き下げを含め、「切れ目のない物価高対策」を続けると約束しました。",
+      "links": [
+        {
+          "label": "共同通信",
+          "href": "https://english.kyodonews.net/articles/-/95981"
+        }
+      ]
+    },
+    {
+      "headline": "アメリカ、中国製の車の輸入・販売を15年間禁止する法律が成立",
+      "detail": "トランプ大統領が署名。自国の自動車産業を守り、位置情報などのデータが中国メーカーに集まるのを防ぐねらいです。",
+      "links": [
+        {
+          "label": "共同通信",
+          "href": "https://english.kyodonews.net/articles/-/95981"
+        }
+      ]
+    },
+    {
+      "headline": "ガザで新年早々イスラエルの攻撃、18人死亡",
+      "detail": "医療関係者によると、年が明けた直後にガザ市の住宅が砲撃され、子ども2人を含む一家7人が亡くなりました。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"
+        }
+      ]
+    },
+    {
+      "headline": "ロサンゼルスを大嵐、ローズボウルが史上初の延期",
+      "detail": "竜巻警報も出るほどの暴風雨で、元日恒例のアメフトの試合とパレードが100年以上の歴史で初めて天候により延期（土曜に変更）されました。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o"
+        }
+      ]
+    }
+  ],
+  "topPicks": [
+    {
+      "target": "repair-0",
+      "label": "iOS 18未満で使えないアプリが拡大"
+    },
+    {
+      "target": "repair-1",
+      "label": "Apple初売りは今日から1/5まで"
+    },
+    {
+      "target": "official-0",
+      "label": "新OSなし、iOS 27.3.1のままでOK"
+    }
+  ]
+}

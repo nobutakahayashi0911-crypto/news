@@ -1,37 +1,49 @@
 {
   "schemaVersion": 1,
   "edition": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "time": "08:00",
-    "label": "2027年1月1日（金）8時台（日本時間）の版。",
-    "updatedAt": "2027-01-01T08:25:00+09:00"
+    "label": "2027年1月2日（土）8時台（日本時間）の版。",
+    "updatedAt": "2027-01-02T08:30:00+09:00"
   },
   "point": [
     {
-      "text": "新製品・新OSはなし。古いiOSのiPhoneを狙うサイト経由の攻撃が急に増えているので、iOS 27.3.1への更新をすすめる日です。2019年の15インチMacBook Proが修理対象外に、みずほ銀行アプリは1/3朝8時まで休止中（故障ではない）、明日1/2からApple初売り。Appleのサービスはすべて正常です。"
+      "text": "新製品・新OSはなし（iOS 27.3.1のままでOK、まだの人は更新を）。今日からApple初売り（1/5まで・店舗は10時から）。iOS 18未満のiPhoneで使えなくなるアプリが証券・カード・暗号資産・AWA・デリッシュキッチンなどにも拡大し、iPhone X／8世代の買い替え相談が増えそう。Appleのサービスはすべて正常です。"
     }
   ],
   "repair": [
     {
       "tag": "🆕",
+      "short": "iOS 18未満で使えないアプリが拡大",
       "important": true,
-      "short": "2019年15インチMacBook Proが修理終了",
-      "headline": "2019年の15インチMacBook Proが「オブソリート（修理終了）製品」に。タッチバー付き15インチは全機種が修理対象外に",
-      "detail": "Appleが12月31日、2019年の15インチMacBook Proを「ビンテージ（部品があれば修理できる）」から「オブソリート（基本的に修理できない）」へ移しました。2018年モデルは約4カ月前にすでに移っています。ただしMacのノートは、販売終了から最大10年まではバッテリー交換だけ受けられる場合があります（部品の在庫しだい）。",
-      "note": "2019年15インチMacBook Proの持ち込みは、基本的に本体修理を受けられない。バッテリー交換だけは在庫しだいで可能な場合があるので確認を。データ移行・買い替えの相談が増えそう。",
+      "headline": "銀行に続き、証券・カード・暗号資産アプリなども1月中にiOS 18未満のiPhoneを切り捨て（MyJCB・Coincheckは1/6、bitFlyerは1/8）",
+      "detail": "年末の不正送金事件（古いiOSの穴をつく攻撃）を受け、野村・楽天証券・SBI証券・MyJCB・Coincheck・bitFlyerなどに加え、AWA、Yahoo!かんたんバックアップ、デリッシュキッチン、餃子の王将アプリも1月中にiOS 18未満のサポートを終えます。iOS 18にできないiPhone X、iPhone 8／8 Plusでは使えなくなります。",
+      "note": "「アプリが開かない」相談は、まず設定→一般→情報でiOSのバージョンを確認。iOS 18以上にできる機種なら更新、iPhone X／8世代なら故障ではなく買い替え案内になりそう。",
       "links": [
         {
-          "label": "MacRumors",
-          "href": "https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete/"
-        },
-        {
-          "label": "9to5Mac",
-          "href": "https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete/"
+          "label": "AAPL Ch.",
+          "href": "https://applech2.com/archives/20270101-ios-18-require-apps.html"
         }
       ]
     },
     {
-      "tag": "🆕",
+      "tag": "今日から",
+      "short": "Apple初売りスタート（1/5まで）",
+      "headline": "Appleの初売りが今日1月2日〜5日。対象30製品で最大48,000円分のギフトカード、iPhone購入で限定だるまAirTag（先着115,000名）",
+      "detail": "オンラインは0時から、店舗は10時から。だるまのAirTagケース（3,800円）は誰でも買えます。",
+      "note": "店舗は初日から混雑しそう。限定AirTagは昨年は初日でなくなったので、在庫の問い合わせに注意。",
+      "links": [
+        {
+          "label": "ゴリミー",
+          "href": "https://gori.me/apple/apple-news/174420"
+        },
+        {
+          "label": "Apple ニュースルーム",
+          "href": "https://www.apple.com/jp/newsroom/2026/12/apple-celebrates-new-year-in-japan-with-unique-experiences-in-store-and-online/"
+        }
+      ]
+    },
+    {
       "short": "みずほアプリ、1/3朝8時まで休止",
       "headline": "みずほ銀行アプリとネットバンキングが1月1日午前2時〜3日午前8時まで休止中",
       "detail": "システムの安全を守るための予防措置で、この間はスマホやパソコンから残高確認も振り込みもできません。急ぎの振り込みはATMで。アプリの対応iOSも18.7.7以上に引き上げられています。",
@@ -48,23 +60,19 @@
       ]
     },
     {
-      "tag": "明日から",
-      "short": "Apple初売りは1/2〜1/5、来店増に注意",
-      "headline": "Appleの初売りは明日1月2日〜5日。対象30製品でギフトカード最大48,000円分",
-      "detail": "iPhone 17やiPhone Airも新たに対象に。新品のiPhone・iPad・Macを買うとApple Oneが3カ月無料になる特典もあり、初めて設定してから3カ月以内に「設定」の「購入に含まれるサービス」から申し込めます。",
-      "note": "初売り期間はお店が混み、新しい端末のデータ移行や設定の相談も増えそう。Genius Barの予約が取りにくくなる可能性あり。",
+      "important": true,
+      "short": "2019年15インチMacBook Proが修理終了",
+      "headline": "2019年の15インチMacBook Proが「オブソリート（修理終了）製品」に。タッチバー付き15インチは全機種が修理対象外に",
+      "detail": "Appleが12月31日、2019年の15インチMacBook Proを「ビンテージ（部品があれば修理できる）」から「オブソリート（基本的に修理できない）」へ移しました。2018年モデルは約4カ月前にすでに移っています。ただしMacのノートは、販売終了から最大10年まではバッテリー交換だけ受けられる場合があります（部品の在庫しだい）。",
+      "note": "2019年15インチMacBook Proの持ち込みは、基本的に本体修理を受けられない。バッテリー交換だけは在庫しだいで可能な場合があるので確認を。データ移行・買い替えの相談が増えそう。",
       "links": [
         {
-          "label": "Apple Newsroom",
-          "href": "https://www.apple.com/jp/newsroom/2026/12/apple-celebrates-new-year-in-japan-with-unique-experiences-in-store-and-online/"
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete/"
         },
         {
-          "label": "ゴリミー",
-          "href": "https://gori.me/apple/apple-news/174350"
-        },
-        {
-          "label": "iPhone Mania",
-          "href": "https://iphone-mania.jp/apple-611165/"
+          "label": "9to5Mac",
+          "href": "https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete/"
         }
       ]
     },
@@ -120,12 +128,15 @@
       ]
     },
     {
-      "tag": "更新",
       "short": "銀行アプリが古いiOSで動かない（三菱UFJも追加）",
-      "headline": "銀行・決済アプリが古いiOSで使えない（楽天ペイ残高もiOS 18.7.13以上が必要に／みずほは1/3朝8時までアプリ休止中）",
+      "headline": "銀行・決済アプリが古いiOSで使えない → 証券・カード・暗号資産・AWAなどにも拡大（みずほは1/3朝8時までアプリ休止中）",
       "detail": "三井住友・みずほ・りそな・ゆうちょ・楽天銀行に続き、三菱UFJ銀行も1月12日からiOS 18以上が必要に。楽天ペイも「楽天ペイ残高」を使うにはiOS 18.7.13以上とアプリ9.20.1が必要になりました。さらにみずほ銀行は安全のための予防措置として、1月1日午前2時〜3日午前8時までアプリとネットバンキングを止めています。どれもiPhoneの故障やAppleの不具合ではありません。",
       "note": "まず「設定」→「一般」→「ソフトウェアアップデート」で最新にできるか確認。できない機種は買い替えの相談に。",
       "links": [
+        {
+          "label": "AAPL Ch.（一覧）",
+          "href": "https://applech2.com/archives/20270101-ios-18-require-apps.html"
+        },
         {
           "label": "ケータイ Watch（楽天ペイ）",
           "href": "https://k-tai.watch.impress.co.jp/docs/news/2168570.html"
@@ -138,7 +149,8 @@
           "label": "AAPL Ch.（三菱UFJ）",
           "href": "https://applech2.com/archives/20261230-mufj-bank-iphone-app-requires-ios-18-from-january-2027.html"
         }
-      ]
+      ],
+      "tag": "更新"
     },
     {
       "short": "iOS 27.3.1の電池減り・画面切替不調（継続）",
@@ -211,7 +223,7 @@
   ],
   "status": [
     {
-      "headline": "Appleのサービスはすべて正常です（全66サービス稼働中、1/1 8時台・日本時間に確認）",
+      "headline": "Appleのサービスはすべて正常です（全66サービス稼働中、1/2 8時台・日本時間に確認）",
       "links": [
         {
           "label": "Apple システム状況",
@@ -223,7 +235,7 @@
   "official": [
     {
       "headline": "この24時間でAppleの新製品発表や新しいOS・ファームウェア配信はありません",
-      "detail": "最新は12月21日（日本では22日）配信のiOS／iPadOS／macOS 27.3.1のままです。iOS 27.4はベータ版をテスト中。",
+      "detail": "最新は12月21日（日本では22日）配信のiOS／iPadOS／macOS 27.3.1のままです。Appleのニュースルームもこのところ新しい発表はありません。",
       "links": [
         {
           "label": "Apple セキュリティアップデート",
@@ -233,9 +245,20 @@
     },
     {
       "tag": "🆕",
+      "short": "Apple Musicに新年プレイリスト",
+      "headline": "Apple Musicで新年の限定プレイリスト「New Year Starters 2027」。宇多田ヒカル、マカロニえんぴつ、JO1、YAOが選曲（1/28まで）",
+      "detail": "新規登録なら1月6日までの申し込みで3か月無料。Apple TVでは名作映画がレンタル110円（1/13まで）。",
+      "links": [
+        {
+          "label": "ゴリミー",
+          "href": "https://gori.me/apple/apple-news/174398"
+        }
+      ]
+    },
+    {
       "important": true,
       "short": "古いiPhoneを狙う攻撃が急増、更新を",
-      "headline": "古いiOSのiPhoneを狙う攻撃「d0wnp0ur」が急速に改良中。iOS 27.3以降なら対策済み",
+      "headline": "古いiOSのiPhoneを狙う攻撃「d0wnp0ur」。iOS 27.3以降なら対策済み（引き続き更新を）",
       "detail": "セキュリティ会社iVerifyなどによると、乗っ取られたWebサイトを開くだけで、パスワードなしでアカウントに入れるログイン情報を盗まれるおそれがある攻撃です。公開された攻撃コードが12月27日から約14時間で実際のサイトに使われ、その後433回も手直しされました。中心のSafariの穴（セキュリティの穴）はiOS 27.3で修正済みですが、約3億5000万台のiPhoneがまだ更新していない見込みです。",
       "note": "古いiOSのままのお客さまには「設定」→「一般」→「ソフトウェアアップデート」でiOS 27.3.1への更新をすすめる理由になる。",
       "links": [
@@ -246,7 +269,6 @@
       ]
     },
     {
-      "tag": "🆕",
       "short": "Mac版Officeは1/31までに更新ツールを",
       "headline": "Mac版のMicrosoft Officeは1月31日までに更新ツール「AutoUpdate 4.87」以上が必要",
       "detail": "Appleが2月1日に古い証明書の発行元を廃止するため、古い更新ツールのままだとWordやExcelの更新（セキュリティ修正を含む）が届かなくなります。アプリ自体は開けて、期限後でも新しい版を入れ直せます。Mac App Storeから入れたOfficeは関係ありません。確認はWordなどの「ヘルプ」→「更新プログラムのチェック」で。",
@@ -260,18 +282,42 @@
   ],
   "buzz": [
     {
-      "tag": "🆕",
-      "headline": "アメリカでSiriの録音をめぐる9500万ドルの和解金、2回目の支払いが始まる",
-      "detail": "2019年の訴訟（Siriが会話を無断で録音したという訴え）の和解。対象はアメリカの請求者で、Appleは不正を否定しています。日本は対象外です。",
+      "tag": "【噂】",
+      "short": "2027年最初の新製品は2〜3月？",
+      "headline": "【噂】2027年最初の新製品はiPhone 18e、iPhone 18、無印iPad、MacBook Neo、M6 MacBook Airで、2〜3月ごろとの予想（Bloomberg・Gurman氏）",
+      "detail": "iPhone Air 2や新しいiPad Air／Proは少し遅れて3月末〜4月の「第2弾」になる可能性。",
       "links": [
         {
           "label": "MacRumors",
-          "href": "https://www.macrumors.com/2026/12/31/second-payouts-begin-apple-siri-privacy-settlement/"
+          "href": "https://www.macrumors.com/2027/01/01/apple-first-2027-products/"
         }
       ]
     },
     {
       "tag": "【噂】",
+      "short": "Apple MusicがAIおすすめ中心に？",
+      "headline": "【噂】Apple Musicの「新着」と「ライブラリ」タブを、AIが好みに合わせて選ぶ形に作り替えるテストが見つかる",
+      "detail": "しばらく聴いていない曲を掘り起こす分類なども。iOS 27の中に隠し機能として入っているとのリーク情報で、公開は未定。",
+      "links": [
+        {
+          "label": "AppleInsider",
+          "href": "https://appleinsider.com/articles/27/01/01/possible-apple-music-app-revamp-puts-ai-suggestions-front-and-center"
+        }
+      ]
+    },
+    {
+      "tag": "🆕",
+      "short": "海外の直営店3店が一時閉店",
+      "headline": "海外のApple Store 3店（米国2店・英国マンチェスター）が1月中旬から改装で数か月閉店",
+      "detail": "日本の店舗は対象外です。",
+      "links": [
+        {
+          "label": "MacRumors",
+          "href": "https://www.macrumors.com/2027/01/01/three-apple-stores-temporarily-closing/"
+        }
+      ]
+    },
+    {
       "short": "【噂】将来のiPhoneはカメラボタンが簡単に？",
       "headline": "【噂】iOS 27.4ベータに、カメラコントロールボタンを「なぞる操作なし」にする準備が見つかる",
       "detail": "リーカーpdfu氏の発見。ボタンがタッチ操作に対応しているかを確認する仕組みと、軽く押すだけで撮れる隠し設定が入っていた。iPhone 18やiPhone 18eでは押すだけのシンプルなボタンになる可能性。",
@@ -281,124 +327,92 @@
           "href": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models/"
         }
       ]
-    },
-    {
-      "tag": "【噂】",
-      "short": "【噂】iPhone 18は4色？",
-      "headline": "【噂】iPhone 18のカラーはホワイト／ブラック／ピンク／グリーンの4色との噂",
-      "detail": "正式な色の名前は違う可能性があります。",
-      "links": [
-        {
-          "label": "iPhone Mania",
-          "href": "https://iphone-mania.jp/iphone18-611178/"
-        }
-      ]
-    },
-    {
-      "headline": "MacRumorsが「2027年にAppleが出すもの」をまとめ（AIメガネ、iPhone 20、春のiPhone 18など）",
-      "detail": "噂ベースのまとめ記事です。",
-      "links": [
-        {
-          "label": "MacRumors",
-          "href": "https://www.macrumors.com/guide/what-to-expect-from-apple-2027/"
-        }
-      ]
     }
   ],
   "world": [
     {
-      "headline": "ロシアとウクライナ、年末年始の一時停戦が発効",
-      "detail": "日本時間12月31日午前6時すぎに停戦が始まりました。直前にロシアの大規模な攻撃があり、守られるかはまだわかりません。",
+      "headline": "トランプ大統領、カナダ産の車への関税を25%→35%に引き上げ",
+      "detail": "1週間後に発動予定。カナダのカーニー首相は「まったく不当」と反発し、北米の自動車産業への影響が心配されています。トランプ氏は「たぶん合意できる」とも発言。",
       "links": [
         {
-          "label": "NHK",
-          "href": "https://news.web.nhk/newsweb/na/nd-20261231de99566"
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cxr556j571y1o"
         }
       ]
     },
     {
-      "headline": "ロ・ウ、2日間で700人ずつ捕虜を交換",
-      "detail": "12月30・31日に350人ずつ戻り、今回の戦争で最大規模の交換に。さらに500人規模の交換でも合意しています。",
+      "headline": "イギリス、イランの大使館の職員を一時退避",
+      "detail": "安全のための「予防的な措置」で、業務はリモートで続けるとのこと。トランプ大統領は「差し迫った攻撃の予定はない」と話しています。",
       "links": [
         {
-          "label": "RFE/RL",
-          "href": "https://www.rferl.org/a/ukraine-russia-prisoner-exchange-new-years-ceasefire-pows/33931190.html"
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o"
         }
       ]
     },
     {
-      "headline": "米国のキューバ攻撃後、ハバナに軍が展開",
-      "detail": "米国が月曜にハバナの海軍造船所を空爆。木曜には革命広場などに戦車が置かれ、兵士が巡回しました。",
+      "headline": "キューバ「アメリカに爆撃された施設のドローンは防衛用」と主張",
+      "detail": "ハバナの軍事施設には空のドローン最大30機・海のドローン50機があったと説明。トランプ氏は「攻撃用の兵器を開発していた」として爆撃を命じたとしています。",
       "links": [
         {
-          "label": "AP",
-          "href": "https://apnews.com/article/cuba-us-attack-strikes-military-16aac6eb07ca531a96da00db1421c91e"
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo"
         }
       ]
     },
     {
-      "headline": "米国株、売られて2026年の取引を終える",
-      "detail": "大晦日はS&P500が0.9%下落。月ごとでは4か月連続の下げ（2011年以来の長さ）ですが、年間では6.1%の上昇でした。",
-      "links": [
-        {
-          "label": "AP",
-          "href": "https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2"
-        }
-      ]
-    },
-    {
-      "headline": "年始の日本に大雪の恐れ、気象庁が緊急会見",
-      "detail": "元日から日本海側を中心に大雪。1月2〜3日に北陸で100cmの予想も。交通が大きく乱れるおそれがあり、移動に注意を。",
-      "links": [
-        {
-          "label": "The Japan Times",
-          "href": "https://www.japantimes.co.jp/news/2026/12/31/japan/japan-new-year-major-winter-storm/"
-        }
-      ]
-    },
-    {
-      "headline": "コンゴ政府と反政府勢力、1か月の戦闘休止で合意",
-      "detail": "東部で戦闘が激しくなり、ここ数週間で数十万人が避難。人道目的で1か月間戦いを止めると共同で発表しました。",
-      "links": [
-        {
-          "label": "Reuters",
-          "href": "https://www.reuters.com/world/africa/congo-rwanda-backed-rebels-announce-one-month-pause-fighting-east-2026-12-31/"
-        }
-      ]
-    },
-    {
-      "headline": "トランプ大統領、米国からソマリアへの送金を禁止",
-      "detail": "大統領令に署名。在米ソマリア人の家族への仕送りが止まり、生活の支えが断たれる心配が出ています。",
-      "links": [
-        {
-          "label": "Reuters",
-          "href": "https://www.reuters.com/world/us/trump-signs-order-end-money-transfers-somalia-us-white-house-says-2026-12-31/"
-        }
-      ]
-    },
-    {
-      "headline": "中国の習主席、プーチン氏に新年のあいさつ",
-      "detail": "2027年も密に交流すると表明。この1年で中ロの貿易額は過去最高になったと述べました。",
+      "headline": "高市首相、年頭所感で物価高対策を継続と表明",
+      "detail": "4月から予定している消費税の一時的な引き下げを含め、「切れ目のない物価高対策」を続けると約束しました。",
       "links": [
         {
           "label": "共同通信",
-          "href": "https://english.kyodonews.net/articles/-/95922"
+          "href": "https://english.kyodonews.net/articles/-/95981"
+        }
+      ]
+    },
+    {
+      "headline": "アメリカ、中国製の車の輸入・販売を15年間禁止する法律が成立",
+      "detail": "トランプ大統領が署名。自国の自動車産業を守り、位置情報などのデータが中国メーカーに集まるのを防ぐねらいです。",
+      "links": [
+        {
+          "label": "共同通信",
+          "href": "https://english.kyodonews.net/articles/-/95981"
+        }
+      ]
+    },
+    {
+      "headline": "ガザで新年早々イスラエルの攻撃、18人死亡",
+      "detail": "医療関係者によると、年が明けた直後にガザ市の住宅が砲撃され、子ども2人を含む一家7人が亡くなりました。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"
+        }
+      ]
+    },
+    {
+      "headline": "ロサンゼルスを大嵐、ローズボウルが史上初の延期",
+      "detail": "竜巻警報も出るほどの暴風雨で、元日恒例のアメフトの試合とパレードが100年以上の歴史で初めて天候により延期（土曜に変更）されました。",
+      "links": [
+        {
+          "label": "BBC",
+          "href": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o"
         }
       ]
     }
   ],
   "topPicks": [
     {
-      "target": "official-1",
-      "label": "古いiPhoneを狙う攻撃が急増、iOS 27.3.1へ"
-    },
-    {
       "target": "repair-0",
-      "label": "2019年15インチMacBook Proが修理終了に"
+      "label": "iOS 18未満で使えないアプリが拡大"
     },
     {
       "target": "repair-1",
-      "label": "みずほアプリは1/3朝8時まで休止（故障ではない）"
+      "label": "Apple初売りは今日から1/5まで"
+    },
+    {
+      "target": "official-0",
+      "label": "新OSなし、iOS 27.3.1のままでOK"
     }
   ]
 }
